@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:06:06.088Z",
+  "generatedAt": "2026-11-30T01:05:29.822Z",
   "source": {
     "currentSourcesPath": "D:\\a\\TV\\TV\\sources\\current-sources.json",
     "maxSources": 120,
@@ -21,8 +21,8 @@
     "inlineItemsBeforeCompact": 11,
     "coverageGuard": {
       "status": "protected",
-      "checkedAt": "2026-11-29T18:50:40.749Z",
-      "baselineGeneratedAt": "2026-11-29T12:45:58.844Z",
+      "checkedAt": "2026-11-30T00:49:01.723Z",
+      "baselineGeneratedAt": "2026-11-29T18:50:40.443Z",
       "minSourceRetention": 0.9,
       "minGlobalRetention": 0.95,
       "minTotalItems": 1000000,
@@ -39,22 +39,22 @@
       "minSourceIndexRetention": 0.9,
       "minCatalogRetention": 0.95,
       "minExpectedItems": 1000000,
-      "referenceItems": 9066774,
+      "referenceItems": 9068713,
       "protectedPartialIndexes": 0
     }
   },
   "totals": {
     "sources": 91,
     "indexedSources": 91,
-    "items": 9068713,
-    "playableItems": 9053253,
-    "movies": 1792392,
-    "series": 694851,
-    "variety": 131661,
-    "anime": 404693,
-    "short": 1120994,
-    "adult": 4657497,
-    "other": 267036
+    "items": 9069772,
+    "playableItems": 9054312,
+    "movies": 1792391,
+    "series": 694835,
+    "variety": 131649,
+    "anime": 404734,
+    "short": 1121248,
+    "adult": 4658279,
+    "other": 267047
   },
   "filters": {
     "years": [
@@ -290,7 +290,25 @@
       "providerType": "official-public-catalog",
       "indexable": true,
       "indexMode": "chunked-json-gzip",
-      "indexPath": "vod-index/public-blender-open-movies.json.gz"
+      "indexPath": "vod-index/public-blender-open-movies.json.gz",
+      "coverageGuard": {
+        "status": "current",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
+        "observedItemCount": 11,
+        "observedPlayableCount": 11,
+        "baselineItemCount": 11,
+        "baselinePlayableCount": 11,
+        "retention": 1
+      },
+      "publishMode": "static-detail",
+      "detailMode": "chunked-json-gzip",
+      "detailPathPattern": "vod-detail/video-blender-org-public-blender-open-movies/page-{page}.json.gz",
+      "sourceTotalCount": 0,
+      "detailPageCount": 0,
+      "detailExpectedPages": 0,
+      "publishedIndexItemCount": 11,
+      "publishedIndexRetention": 1,
+      "indexCoverageStatus": "verified-index"
     },
     {
       "id": "all-on-demand-sources-天涯资源-https-tyyszy-com-api-php-provide-vod-3",
@@ -596,7 +614,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 200,
         "observedPlayableCount": 200,
         "baselineItemCount": 56247,
@@ -606,7 +624,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 63757,
-      "publishedIndexRetention": 1.0003765710071706,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -750,16 +768,16 @@
           "kind": "adult"
         }
       ],
-      "itemCount": 120695,
-      "playableCount": 120695,
+      "itemCount": 121175,
+      "playableCount": 121175,
       "checks": [
         {
           "label": "最新",
           "ok": true,
           "count": 50,
           "pages": 1,
-          "pagecount": 2511,
-          "total": 125550
+          "pagecount": 2521,
+          "total": 126030
         },
         {
           "label": "中文字幕",
@@ -774,18 +792,18 @@
           "ok": true,
           "count": 1000,
           "pages": 10,
-          "total": 125550
+          "total": 126030
         }
       ],
-      "sourceTotalCount": 125550,
+      "sourceTotalCount": 126030,
       "indexed": true,
       "error": "",
       "detailPageCount": 943,
-      "detailExpectedPages": 1256,
+      "detailExpectedPages": 1261,
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 94409,
@@ -794,8 +812,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 120695,
-      "publishedIndexRetention": 1.0039928461506467,
+      "publishedIndexItemCount": 121175,
+      "publishedIndexRetention": 1.0039769667343303,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -964,16 +982,16 @@
           "kind": "adult"
         }
       ],
-      "itemCount": 59996,
-      "playableCount": 59996,
+      "itemCount": 60128,
+      "playableCount": 60128,
       "checks": [
         {
           "label": "最新",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 3472,
-          "total": 69421
+          "pagecount": 3478,
+          "total": 69553
         },
         {
           "label": "国产",
@@ -1012,42 +1030,42 @@
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 746,
-          "total": 14910
+          "pagecount": 747,
+          "total": 14929
         },
         {
           "label": "国产大制作",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 230,
-          "total": 4596
+          "pagecount": 231,
+          "total": 4609
         },
         {
           "label": "乱伦毁三观",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 316,
-          "total": 6308
+          "pagecount": 317,
+          "total": 6325
         },
         {
           "label": "source-index-gzip",
           "ok": true,
           "count": 1000,
           "pages": 10,
-          "total": 69421
+          "total": 69553
         }
       ],
-      "sourceTotalCount": 69421,
+      "sourceTotalCount": 69553,
       "indexed": true,
       "error": "",
       "detailPageCount": 451,
-      "detailExpectedPages": 695,
+      "detailExpectedPages": 696,
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 45287,
@@ -1056,8 +1074,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 59996,
-      "publishedIndexRetention": 1,
+      "publishedIndexItemCount": 60128,
+      "publishedIndexRetention": 1.0022001466764452,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -1252,7 +1270,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 174104,
@@ -1607,7 +1625,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 133432,
@@ -1617,7 +1635,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 143180,
-      "publishedIndexRetention": 1.0002025832861803,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -1989,7 +2007,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 66319,
@@ -1999,7 +2017,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 67406,
-      "publishedIndexRetention": 1.0000148356946814,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -2266,7 +2284,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 82649,
@@ -2276,7 +2294,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 84274,
-      "publishedIndexRetention": 1.0000118661967652,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -2648,7 +2666,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 33680,
@@ -2882,16 +2900,16 @@
           "kind": "anime"
         }
       ],
-      "itemCount": 150562,
-      "playableCount": 150560,
+      "itemCount": 150578,
+      "playableCount": 150576,
       "checks": [
         {
           "label": "最新",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 8311,
-          "total": 166206
+          "pagecount": 8312,
+          "total": 166224
         },
         {
           "label": "电影片",
@@ -2954,10 +2972,10 @@
           "ok": true,
           "count": 1000,
           "pages": 10,
-          "total": 166208
+          "total": 166224
         }
       ],
-      "sourceTotalCount": 166208,
+      "sourceTotalCount": 166224,
       "indexed": true,
       "error": "",
       "detailPageCount": 6965,
@@ -2965,7 +2983,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 137409,
@@ -2974,8 +2992,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 150562,
-      "publishedIndexRetention": 1.000957332234174,
+      "publishedIndexItemCount": 150578,
+      "publishedIndexRetention": 1.0001062685139677,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -3337,7 +3355,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 64816,
@@ -3347,7 +3365,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 70783,
-      "publishedIndexRetention": 1.0000282561704412,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -3701,7 +3719,7 @@
       "complete": false,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 999,
         "baselineItemCount": 8290,
@@ -3711,7 +3729,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 16457,
-      "publishedIndexRetention": 1.000364719469941,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -4007,8 +4025,8 @@
         {
           "label": "source-index-gzip",
           "ok": true,
-          "count": 900,
-          "pages": 9,
+          "count": 1000,
+          "pages": 10,
           "total": 92601
         }
       ],
@@ -4020,17 +4038,17 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
-        "observedItemCount": 900,
-        "observedPlayableCount": 900,
+        "checkedAt": "2026-11-30T00:49:01.723Z",
+        "observedItemCount": 1000,
+        "observedPlayableCount": 1000,
         "baselineItemCount": 83951,
         "baselinePlayableCount": 83951,
-        "retention": 0.010720539362247025,
+        "retention": 0.011911710402496695,
         "servingBaseline": true
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 88517,
-      "publishedIndexRetention": 1.000011297392562,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -4284,7 +4302,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 97240,
@@ -4294,7 +4312,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 98628,
-      "publishedIndexRetention": 1.000010139211372,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -4622,7 +4640,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 145344,
@@ -4632,7 +4650,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 158524,
-      "publishedIndexRetention": 1.0007007000688075,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -4951,16 +4969,16 @@
           "kind": "anime"
         }
       ],
-      "itemCount": 122875,
-      "playableCount": 122875,
+      "itemCount": 122901,
+      "playableCount": 122901,
       "checks": [
         {
           "label": "最新",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 6323,
-          "total": 126443
+          "pagecount": 6324,
+          "total": 126469
         },
         {
           "label": "电影",
@@ -5023,18 +5041,18 @@
           "ok": true,
           "count": 200,
           "pages": 10,
-          "total": 126443
+          "total": 126469
         }
       ],
-      "sourceTotalCount": 126443,
+      "sourceTotalCount": 126469,
       "indexed": true,
       "error": "",
       "detailPageCount": 5965,
-      "detailExpectedPages": 6323,
+      "detailExpectedPages": 6324,
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 200,
         "observedPlayableCount": 200,
         "baselineItemCount": 118912,
@@ -5043,8 +5061,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 122875,
-      "publishedIndexRetention": 1.0001790758060447,
+      "publishedIndexItemCount": 122901,
+      "publishedIndexRetention": 1.0002115971515768,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -5383,16 +5401,16 @@
           "kind": "movie"
         }
       ],
-      "itemCount": 117598,
-      "playableCount": 117595,
+      "itemCount": 117622,
+      "playableCount": 117619,
       "checks": [
         {
           "label": "最新",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 6313,
-          "total": 126241
+          "pagecount": 6312,
+          "total": 126239
         },
         {
           "label": "电影",
@@ -5407,8 +5425,8 @@
           "ok": true,
           "count": 7,
           "pages": 1,
-          "pagecount": 69,
-          "total": 1369
+          "pagecount": 68,
+          "total": 1343
         },
         {
           "label": "连续剧",
@@ -5463,7 +5481,7 @@
           "ok": true,
           "count": 200,
           "pages": 10,
-          "total": 126241
+          "total": 126239
         }
       ],
       "sourceTotalCount": 126241,
@@ -5474,7 +5492,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 200,
         "observedPlayableCount": 200,
         "baselineItemCount": 111091,
@@ -5483,8 +5501,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 117598,
-      "publishedIndexRetention": 1.0000425195377276,
+      "publishedIndexItemCount": 117622,
+      "publishedIndexRetention": 1.0002040851034881,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -5839,7 +5857,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 999,
         "baselineItemCount": 105877,
@@ -5849,7 +5867,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 114051,
-      "publishedIndexRetention": 1.0000526108115217,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -6176,7 +6194,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 999,
         "baselineItemCount": 106201,
@@ -6186,7 +6204,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 114211,
-      "publishedIndexRetention": 1.0000525371043298,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -6355,8 +6373,8 @@
           "kind": "movie"
         }
       ],
-      "itemCount": 58083,
-      "playableCount": 58073,
+      "itemCount": 58086,
+      "playableCount": 58076,
       "checks": [
         {
           "label": "最新",
@@ -6364,7 +6382,7 @@
           "count": 20,
           "pages": 1,
           "pagecount": 3070,
-          "total": 61386
+          "total": 61389
         },
         {
           "label": "电影",
@@ -6407,22 +6425,14 @@
           "total": 6127
         },
         {
-          "label": "动作片",
-          "ok": true,
-          "count": 20,
-          "pages": 1,
-          "pagecount": 224,
-          "total": 4479
-        },
-        {
           "label": "source-index-gzip",
           "ok": true,
           "count": 200,
           "pages": 10,
-          "total": 61386
+          "total": 61389
         }
       ],
-      "sourceTotalCount": 61386,
+      "sourceTotalCount": 61389,
       "indexed": true,
       "error": "",
       "detailPageCount": 2709,
@@ -6430,7 +6440,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 200,
         "observedPlayableCount": 200,
         "baselineItemCount": 53921,
@@ -6439,8 +6449,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 58083,
-      "publishedIndexRetention": 1.0001033111214421,
+      "publishedIndexItemCount": 58086,
+      "publishedIndexRetention": 1.0000516502246786,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -6762,7 +6772,7 @@
         {
           "label": "source-index-gzip",
           "ok": true,
-          "count": 984,
+          "count": 1000,
           "pages": 10,
           "total": 119655
         }
@@ -6775,17 +6785,17 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
-        "observedItemCount": 984,
-        "observedPlayableCount": 983,
+        "checkedAt": "2026-11-30T00:49:01.723Z",
+        "observedItemCount": 1000,
+        "observedPlayableCount": 999,
         "baselineItemCount": 106013,
         "baselinePlayableCount": 106013,
-        "retention": 0.00928188052408667,
+        "retention": 0.009432805410657184,
         "servingBaseline": true
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 114183,
-      "publishedIndexRetention": 1.0000525499881763,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -7120,7 +7130,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 999,
         "baselineItemCount": 105228,
@@ -7130,7 +7140,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 113281,
-      "publishedIndexRetention": 1.000052968439638,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -7426,8 +7436,8 @@
         {
           "label": "source-index-gzip",
           "ok": true,
-          "count": 900,
-          "pages": 9,
+          "count": 1000,
+          "pages": 10,
           "total": 92601
         }
       ],
@@ -7439,17 +7449,17 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
-        "observedItemCount": 900,
-        "observedPlayableCount": 900,
+        "checkedAt": "2026-11-30T00:49:01.723Z",
+        "observedItemCount": 1000,
+        "observedPlayableCount": 1000,
         "baselineItemCount": 83951,
         "baselinePlayableCount": 83951,
-        "retention": 0.010720539362247025,
+        "retention": 0.011911710402496695,
         "servingBaseline": true
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 88517,
-      "publishedIndexRetention": 1.000011297392562,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -7754,7 +7764,7 @@
       "publishMode": "static-detail",
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 213746,
@@ -7989,16 +7999,16 @@
           "kind": "anime"
         }
       ],
-      "itemCount": 150565,
-      "playableCount": 150563,
+      "itemCount": 150578,
+      "playableCount": 150576,
       "checks": [
         {
           "label": "最新",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 8311,
-          "total": 166207
+          "pagecount": 8312,
+          "total": 166224
         },
         {
           "label": "电影片",
@@ -8061,10 +8071,10 @@
           "ok": true,
           "count": 1000,
           "pages": 10,
-          "total": 166211
+          "total": 166224
         }
       ],
-      "sourceTotalCount": 166211,
+      "sourceTotalCount": 166224,
       "indexed": true,
       "error": "",
       "detailPageCount": 6965,
@@ -8072,7 +8082,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 137409,
@@ -8081,8 +8091,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 150565,
-      "publishedIndexRetention": 1.0009772766557195,
+      "publishedIndexItemCount": 150578,
+      "publishedIndexRetention": 1.0000863414472154,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -8401,16 +8411,16 @@
           "kind": "anime"
         }
       ],
-      "itemCount": 122734,
-      "playableCount": 122618,
+      "itemCount": 122760,
+      "playableCount": 122644,
       "checks": [
         {
           "label": "最新",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 6323,
-          "total": 126443
+          "pagecount": 6324,
+          "total": 126469
         },
         {
           "label": "电影",
@@ -8473,18 +8483,18 @@
           "ok": true,
           "count": 200,
           "pages": 10,
-          "total": 126443
+          "total": 126469
         }
       ],
-      "sourceTotalCount": 126443,
+      "sourceTotalCount": 126469,
       "indexed": true,
       "error": "",
       "detailPageCount": 5965,
-      "detailExpectedPages": 6323,
+      "detailExpectedPages": 6324,
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 200,
         "observedPlayableCount": 200,
         "baselineItemCount": 118763,
@@ -8493,8 +8503,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 122734,
-      "publishedIndexRetention": 1.0001792815698547,
+      "publishedIndexItemCount": 122760,
+      "publishedIndexRetention": 1.0002118402398683,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -8833,16 +8843,16 @@
           "kind": "movie"
         }
       ],
-      "itemCount": 117598,
-      "playableCount": 117595,
+      "itemCount": 117622,
+      "playableCount": 117619,
       "checks": [
         {
           "label": "最新",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 6313,
-          "total": 126241
+          "pagecount": 6312,
+          "total": 126239
         },
         {
           "label": "电影",
@@ -8857,8 +8867,8 @@
           "ok": true,
           "count": 7,
           "pages": 1,
-          "pagecount": 69,
-          "total": 1369
+          "pagecount": 68,
+          "total": 1343
         },
         {
           "label": "连续剧",
@@ -8913,7 +8923,7 @@
           "ok": true,
           "count": 200,
           "pages": 10,
-          "total": 126241
+          "total": 126239
         }
       ],
       "sourceTotalCount": 126241,
@@ -8924,7 +8934,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 200,
         "observedPlayableCount": 200,
         "baselineItemCount": 111091,
@@ -8933,8 +8943,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 117598,
-      "publishedIndexRetention": 1.0000425195377276,
+      "publishedIndexItemCount": 117622,
+      "publishedIndexRetention": 1.0002040851034881,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -9359,7 +9369,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 200,
         "observedPlayableCount": 200,
         "baselineItemCount": 94272,
@@ -9369,7 +9379,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 102897,
-      "publishedIndexRetention": 1.000943579766537,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -9704,7 +9714,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 999,
         "baselineItemCount": 105057,
@@ -9714,7 +9724,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 113073,
-      "publishedIndexRetention": 1.0000530658812916,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -10033,16 +10043,16 @@
           "kind": "anime"
         }
       ],
-      "itemCount": 120877,
-      "playableCount": 120877,
+      "itemCount": 120903,
+      "playableCount": 120903,
       "checks": [
         {
           "label": "最新",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 6226,
-          "total": 124504
+          "pagecount": 6227,
+          "total": 124530
         },
         {
           "label": "电影",
@@ -10105,18 +10115,18 @@
           "ok": true,
           "count": 200,
           "pages": 10,
-          "total": 124504
+          "total": 124530
         }
       ],
-      "sourceTotalCount": 124504,
+      "sourceTotalCount": 124530,
       "indexed": true,
       "error": "",
       "detailPageCount": 5864,
-      "detailExpectedPages": 6226,
+      "detailExpectedPages": 6227,
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 200,
         "observedPlayableCount": 200,
         "baselineItemCount": 116913,
@@ -10125,8 +10135,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 120877,
-      "publishedIndexRetention": 1.000182036324521,
+      "publishedIndexItemCount": 120903,
+      "publishedIndexRetention": 1.0002150946830248,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -10455,16 +10465,16 @@
           "kind": "movie"
         }
       ],
-      "itemCount": 142638,
-      "playableCount": 142636,
+      "itemCount": 142662,
+      "playableCount": 142660,
       "checks": [
         {
           "label": "最新",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 7505,
-          "total": 150088
+          "pagecount": 7506,
+          "total": 150112
         },
         {
           "label": "电影",
@@ -10535,18 +10545,18 @@
           "ok": true,
           "count": 200,
           "pages": 10,
-          "total": 150088
+          "total": 150112
         }
       ],
-      "sourceTotalCount": 150088,
+      "sourceTotalCount": 150112,
       "indexed": true,
       "error": "",
       "detailPageCount": 6910,
-      "detailExpectedPages": 7505,
+      "detailExpectedPages": 7506,
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 200,
         "observedPlayableCount": 200,
         "baselineItemCount": 136168,
@@ -10555,8 +10565,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 142638,
-      "publishedIndexRetention": 1.0000701124603864,
+      "publishedIndexItemCount": 142662,
+      "publishedIndexRetention": 1.0001682581079376,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -10875,16 +10885,16 @@
           "kind": "anime"
         }
       ],
-      "itemCount": 124270,
-      "playableCount": 124270,
+      "itemCount": 124296,
+      "playableCount": 124296,
       "checks": [
         {
           "label": "最新",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 6393,
-          "total": 127856
+          "pagecount": 6395,
+          "total": 127882
         },
         {
           "label": "电影",
@@ -10955,18 +10965,18 @@
           "ok": true,
           "count": 200,
           "pages": 10,
-          "total": 127856
+          "total": 127882
         }
       ],
-      "sourceTotalCount": 127856,
+      "sourceTotalCount": 127882,
       "indexed": true,
       "error": "",
       "detailPageCount": 6032,
-      "detailExpectedPages": 6393,
+      "detailExpectedPages": 6395,
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 200,
         "observedPlayableCount": 200,
         "baselineItemCount": 120304,
@@ -10975,8 +10985,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 124270,
-      "publishedIndexRetention": 1.00017706522439,
+      "publishedIndexItemCount": 124296,
+      "publishedIndexRetention": 1.0002092218556369,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -11295,16 +11305,16 @@
           "kind": "anime"
         }
       ],
-      "itemCount": 122580,
-      "playableCount": 122580,
+      "itemCount": 122606,
+      "playableCount": 122606,
       "checks": [
         {
           "label": "最新",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 6313,
-          "total": 126247
+          "pagecount": 6314,
+          "total": 126273
         },
         {
           "label": "电影",
@@ -11375,18 +11385,18 @@
           "ok": true,
           "count": 200,
           "pages": 10,
-          "total": 126247
+          "total": 126273
         }
       ],
-      "sourceTotalCount": 126247,
+      "sourceTotalCount": 126273,
       "indexed": true,
       "error": "",
       "detailPageCount": 5951,
-      "detailExpectedPages": 6313,
+      "detailExpectedPages": 6314,
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 200,
         "observedPlayableCount": 200,
         "baselineItemCount": 118614,
@@ -11395,8 +11405,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 122580,
-      "publishedIndexRetention": 1.0001795068457384,
+      "publishedIndexItemCount": 122606,
+      "publishedIndexRetention": 1.0002121063795073,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -11676,7 +11686,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 200,
         "observedPlayableCount": 200,
         "baselineItemCount": 98512,
@@ -11853,7 +11863,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 35984,
@@ -12095,7 +12105,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 195864,
@@ -12340,7 +12350,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 217114,
@@ -12582,7 +12592,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 195864,
@@ -12897,7 +12907,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 500,
         "observedPlayableCount": 500,
         "baselineItemCount": 81047,
@@ -13219,7 +13229,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 59970,
@@ -13229,7 +13239,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 66000,
-      "publishedIndexRetention": 1.0002273243919073,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -13515,7 +13525,7 @@
       "complete": false,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 7475,
@@ -13525,7 +13535,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 23838,
-      "publishedIndexRetention": 1.0076936083868786,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -13725,7 +13735,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 125357,
@@ -13895,7 +13905,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 315530,
@@ -14169,7 +14179,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 169363,
@@ -14464,7 +14474,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 240315,
@@ -14638,16 +14648,16 @@
           "kind": "adult"
         }
       ],
-      "itemCount": 56093,
-      "playableCount": 56093,
+      "itemCount": 56114,
+      "playableCount": 56114,
       "checks": [
         {
           "label": "最新",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 2916,
-          "total": 58312
+          "pagecount": 2917,
+          "total": 58333
         },
         {
           "label": "采集教程",
@@ -14662,8 +14672,8 @@
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 1869,
-          "total": 37376
+          "pagecount": 1870,
+          "total": 37397
         },
         {
           "label": "国产传媒",
@@ -14694,10 +14704,10 @@
           "ok": true,
           "count": 1000,
           "pages": 10,
-          "total": 58312
+          "total": 58333
         }
       ],
-      "sourceTotalCount": 58312,
+      "sourceTotalCount": 58333,
       "indexed": true,
       "error": "",
       "detailPageCount": 523,
@@ -14705,7 +14715,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 52936,
@@ -14714,8 +14724,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 56093,
-      "publishedIndexRetention": 1.0006779056284008,
+      "publishedIndexItemCount": 56114,
+      "publishedIndexRetention": 1.0003743782646677,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -14879,24 +14889,24 @@
           "kind": "adult"
         }
       ],
-      "itemCount": 45250,
-      "playableCount": 45250,
+      "itemCount": 45271,
+      "playableCount": 45271,
       "checks": [
         {
           "label": "最新",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 2382,
-          "total": 47632
+          "pagecount": 2383,
+          "total": 47653
         },
         {
           "label": "国产专区",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 1836,
-          "total": 36710
+          "pagecount": 1837,
+          "total": 36731
         },
         {
           "label": "国产厂商",
@@ -14935,10 +14945,10 @@
           "ok": true,
           "count": 1000,
           "pages": 10,
-          "total": 47632
+          "total": 47653
         }
       ],
-      "sourceTotalCount": 47632,
+      "sourceTotalCount": 47653,
       "indexed": true,
       "error": "",
       "detailPageCount": 414,
@@ -14946,7 +14956,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 42082,
@@ -14955,8 +14965,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 45250,
-      "publishedIndexRetention": 1.0008404848270371,
+      "publishedIndexItemCount": 45271,
+      "publishedIndexRetention": 1.00046408839779,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -15055,16 +15065,16 @@
           "kind": "adult"
         }
       ],
-      "itemCount": 145804,
-      "playableCount": 145804,
+      "itemCount": 145932,
+      "playableCount": 145932,
       "checks": [
         {
           "label": "最新",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 7739,
-          "total": 154761
+          "pagecount": 7745,
+          "total": 154889
         },
         {
           "label": "视频1区",
@@ -15079,16 +15089,16 @@
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 1898,
-          "total": 37958
+          "pagecount": 1899,
+          "total": 37977
         },
         {
           "label": "华语AV",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 334,
-          "total": 6671
+          "pagecount": 335,
+          "total": 6684
         },
         {
           "label": "黑料吃瓜",
@@ -15096,25 +15106,25 @@
           "count": 20,
           "pages": 1,
           "pagecount": 260,
-          "total": 5187
+          "total": 5188
         },
         {
           "label": "source-index-gzip",
           "ok": true,
           "count": 1000,
           "pages": 10,
-          "total": 154761
+          "total": 154889
         }
       ],
-      "sourceTotalCount": 154761,
+      "sourceTotalCount": 154889,
       "indexed": true,
       "error": "",
       "detailPageCount": 1310,
-      "detailExpectedPages": 1548,
+      "detailExpectedPages": 1549,
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 131147,
@@ -15123,8 +15133,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 145804,
-      "publishedIndexRetention": 1,
+      "publishedIndexItemCount": 145932,
+      "publishedIndexRetention": 1.0008778908671916,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -15201,7 +15211,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 7450,
@@ -15211,7 +15221,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 7715,
-      "publishedIndexRetention": 1.0003890041493777,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -15843,7 +15853,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 120936,
@@ -15853,7 +15863,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 127599,
-      "publishedIndexRetention": 1.0001567656118955,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -16154,7 +16164,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 94984,
@@ -16164,7 +16174,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 112733,
-      "publishedIndexRetention": 1.0018128660167602,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -16363,7 +16373,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 184660,
@@ -16467,7 +16477,7 @@
       "detailPathPattern": "vod-detail/jyzyapi-com-current-vod-url-金鹰点播-https-jyzyapi-com-provide-vod-60/page-{page}.json.gz",
       "coverageGuard": {
         "status": "current",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 999,
         "baselineItemCount": 1000,
@@ -16668,7 +16678,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 267244,
@@ -16997,16 +17007,16 @@
           "kind": "anime"
         }
       ],
-      "itemCount": 122580,
-      "playableCount": 122580,
+      "itemCount": 122606,
+      "playableCount": 122606,
       "checks": [
         {
           "label": "最新",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 6313,
-          "total": 126247
+          "pagecount": 6314,
+          "total": 126273
         },
         {
           "label": "电影",
@@ -17077,18 +17087,18 @@
           "ok": true,
           "count": 200,
           "pages": 10,
-          "total": 126247
+          "total": 126273
         }
       ],
-      "sourceTotalCount": 126247,
+      "sourceTotalCount": 126273,
       "indexed": true,
       "error": "",
       "detailPageCount": 5951,
-      "detailExpectedPages": 6313,
+      "detailExpectedPages": 6314,
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 200,
         "observedPlayableCount": 200,
         "baselineItemCount": 118614,
@@ -17097,8 +17107,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 122580,
-      "publishedIndexRetention": 1.0001795068457384,
+      "publishedIndexItemCount": 122606,
+      "publishedIndexRetention": 1.0002121063795073,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -17417,8 +17427,8 @@
           "kind": "anime"
         }
       ],
-      "itemCount": 122865,
-      "playableCount": 122865,
+      "itemCount": 122867,
+      "playableCount": 122867,
       "checks": [
         {
           "label": "最新",
@@ -17426,7 +17436,7 @@
           "count": 20,
           "pages": 1,
           "pagecount": 6324,
-          "total": 126461
+          "total": 126463
         },
         {
           "label": "电影",
@@ -17489,10 +17499,10 @@
           "ok": true,
           "count": 200,
           "pages": 10,
-          "total": 126461
+          "total": 126463
         }
       ],
-      "sourceTotalCount": 126461,
+      "sourceTotalCount": 126463,
       "indexed": true,
       "error": "",
       "detailPageCount": 5962,
@@ -17500,7 +17510,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 200,
         "observedPlayableCount": 200,
         "baselineItemCount": 118906,
@@ -17509,8 +17519,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 122865,
-      "publishedIndexRetention": 1.0001790903836605,
+      "publishedIndexItemCount": 122867,
+      "publishedIndexRetention": 1.0000162780287307,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -17734,16 +17744,16 @@
           "kind": "anime"
         }
       ],
-      "itemCount": 150569,
-      "playableCount": 150567,
+      "itemCount": 150582,
+      "playableCount": 150580,
       "checks": [
         {
           "label": "最新",
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 8311,
-          "total": 166207
+          "pagecount": 8312,
+          "total": 166224
         },
         {
           "label": "电影片",
@@ -17806,10 +17816,10 @@
           "ok": true,
           "count": 1000,
           "pages": 10,
-          "total": 166211
+          "total": 166224
         }
       ],
-      "sourceTotalCount": 166211,
+      "sourceTotalCount": 166224,
       "indexed": true,
       "error": "",
       "detailPageCount": 6965,
@@ -17817,7 +17827,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 137412,
@@ -17826,8 +17836,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 150569,
-      "publishedIndexRetention": 1.0009772506681203,
+      "publishedIndexItemCount": 150582,
+      "publishedIndexRetention": 1.0000863391534778,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -18182,7 +18192,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 999,
         "baselineItemCount": 105113,
@@ -18192,7 +18202,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 113131,
-      "publishedIndexRetention": 1.0000530386740332,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -18494,7 +18504,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 79219,
@@ -18504,7 +18514,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 85391,
-      "publishedIndexRetention": 1.0000117109731819,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -18553,8 +18563,8 @@
           "kind": "movie"
         }
       ],
-      "itemCount": 1294,
-      "playableCount": 1294,
+      "itemCount": 1296,
+      "playableCount": 1296,
       "sourceTotalCount": 3685,
       "indexed": true,
       "checks": [
@@ -18565,10 +18575,10 @@
         {
           "label": "spider-qixing-snapshot",
           "ok": true,
-          "count": 1203,
-          "playable": 1203,
-          "rawRows": 46647,
-          "uniqueRows": 1203,
+          "count": 1198,
+          "playable": 1198,
+          "rawRows": 42615,
+          "uniqueRows": 1198,
           "failedDetails": 0,
           "pageLimitMode": "until-empty-or-short-page",
           "maxCategoryPageSafetyLimit": 200,
@@ -18736,842 +18746,7 @@
             {
               "category": "七星劇場",
               "page": 33,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 34,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 35,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 36,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 37,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 38,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 39,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 40,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 41,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 42,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 43,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 44,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 45,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 46,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 47,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 48,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 49,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 50,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 51,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 52,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 53,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 54,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 55,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 56,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 57,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 58,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 59,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 60,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 61,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 62,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 63,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 64,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 65,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 66,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 67,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 68,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 69,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 70,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 71,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 72,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 73,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 74,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 75,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 76,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 77,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 78,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 79,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 80,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 81,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 82,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 83,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 84,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 85,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 86,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 87,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 88,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 89,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 90,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 91,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 92,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 93,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 94,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 95,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 96,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 97,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 98,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 99,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 100,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 101,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 102,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 103,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 104,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 105,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 106,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 107,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 108,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 109,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 110,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 111,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 112,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 113,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 114,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 115,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 116,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 117,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 118,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 119,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 120,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 121,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 122,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 123,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 124,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 125,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 126,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 127,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 128,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 129,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 130,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 131,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 132,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 133,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 134,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 135,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 136,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 137,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 138,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 139,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 140,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 141,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 142,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 143,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 144,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 145,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 146,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 147,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 148,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 149,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 150,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 151,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 152,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 153,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 154,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 155,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 156,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 157,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 158,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 159,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 160,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 161,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 162,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 163,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 164,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 165,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 166,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 167,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 168,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 169,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 170,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 171,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 172,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 173,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 174,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 175,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 176,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 177,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 178,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 179,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 180,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 181,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 182,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 183,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 184,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 185,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 186,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 187,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 188,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 189,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 190,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 191,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 192,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 193,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 194,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 195,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 196,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 197,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 198,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 199,
-              "count": 24
-            },
-            {
-              "category": "七星劇場",
-              "page": 200,
-              "count": 24
+              "count": 0
             },
             {
               "category": "七星新劇",
@@ -20883,9 +20058,9 @@
         {
           "label": "source-index-gzip",
           "ok": true,
-          "count": 1203,
-          "pages": 16,
-          "total": 1203
+          "count": 1198,
+          "pages": 15,
+          "total": 1198
         }
       ],
       "error": "",
@@ -20895,7 +20070,7 @@
       "detailExpectedPages": 47,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 1208,
@@ -20904,8 +20079,8 @@
         "servingBaseline": true
       },
       "publishMode": "static-detail",
-      "publishedIndexItemCount": 1294,
-      "publishedIndexRetention": 1,
+      "publishedIndexItemCount": 1296,
+      "publishedIndexRetention": 1.001545595054096,
       "indexCoverageStatus": "merged-incremental-index",
       "complete": true,
       "refreshCategories": [],
@@ -21268,7 +20443,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 64823,
@@ -21278,7 +20453,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 70815,
-      "publishedIndexRetention": 1.000014121501398,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -21498,7 +20673,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 260222,
@@ -21820,7 +20995,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 59970,
@@ -21830,7 +21005,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 66000,
-      "publishedIndexRetention": 1.0002273243919073,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": [],
       "generalOnly": false,
@@ -22066,7 +21241,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 100841,
@@ -22170,7 +21345,7 @@
       "detailPathPattern": "vod-detail/api-wsyzy-net-current-vod-url-无水印资源-https-api-wsyzy-net-api-php-provide-vod-78/page-{page}.json.gz",
       "coverageGuard": {
         "status": "current",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 200,
         "observedPlayableCount": 200,
         "baselineItemCount": 200,
@@ -22272,7 +21447,7 @@
       "detailPathPattern": "vod-detail/caiji-jjzyapi-com-current-vod-url-吉吉资源-https-caiji-jjzyapi-com-api-php-provide-v/page-{page}.json.gz",
       "coverageGuard": {
         "status": "current",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 1000,
@@ -22327,8 +21502,8 @@
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 2715,
-          "total": 54290
+          "pagecount": 2716,
+          "total": 54313
         },
         {
           "label": "剧情片",
@@ -22343,8 +21518,8 @@
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 190,
-          "total": 3792
+          "pagecount": 191,
+          "total": 3805
         },
         {
           "label": "韩国剧",
@@ -22359,22 +21534,22 @@
           "ok": true,
           "count": 200,
           "pages": 10,
-          "total": 54290
+          "total": 54313
         }
       ],
-      "sourceTotalCount": 54290,
+      "sourceTotalCount": 54313,
       "indexed": true,
       "error": "",
       "complete": false,
       "detailPageCount": 10,
-      "detailExpectedPages": 2715,
+      "detailExpectedPages": 2716,
       "indexMode": "chunked-json-gzip",
       "indexPath": "vod-index/caiji-diyizy-net-current-vod-url-第一资源-https-caiji-diyizy-net-api-php-provide-vod.json.gz",
       "detailMode": "chunked-json-gzip",
       "detailPathPattern": "vod-detail/caiji-diyizy-net-current-vod-url-第一资源-https-caiji-diyizy-net-api-php-provide-vod/page-{page}.json.gz",
       "coverageGuard": {
         "status": "current",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 200,
         "observedPlayableCount": 200,
         "baselineItemCount": 200,
@@ -22452,8 +21627,8 @@
           "ok": true,
           "count": 20,
           "pages": 1,
-          "pagecount": 6320,
-          "total": 126392
+          "pagecount": 6321,
+          "total": 126418
         },
         {
           "label": "爽文短剧",
@@ -22484,10 +21659,10 @@
           "ok": true,
           "count": 200,
           "pages": 10,
-          "total": 126392
+          "total": 126418
         }
       ],
-      "sourceTotalCount": 126392,
+      "sourceTotalCount": 126418,
       "indexed": true,
       "error": "",
       "indexPath": "vod-index/api-okzyw-net-current-vod-local-聚玩-ok資源-https-api-okzyw-net-api-php-provide-vod-.json.gz",
@@ -22495,12 +21670,12 @@
       "complete": false,
       "preservedIdentityFrom": "current-vod-url-聚玩-ok資源-https-api-okzyw-net-api-php-provide-vod-81",
       "detailPageCount": 10,
-      "detailExpectedPages": 6320,
+      "detailExpectedPages": 6321,
       "detailMode": "chunked-json-gzip",
       "detailPathPattern": "vod-detail/api-okzyw-net-current-vod-local-聚玩-ok資源-https-api-okzyw-net-api-php-provide-vod-/page-{page}.json.gz",
       "coverageGuard": {
         "status": "current",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 200,
         "observedPlayableCount": 200,
         "baselineItemCount": 200,
@@ -22607,7 +21782,7 @@
       "detailPathPattern": "vod-detail/taopianapi-com-current-vod-local-聚玩-淘片資源-https-taopianapi-com-cjapi-mc-vod-json-/page-{page}.json.gz",
       "coverageGuard": {
         "status": "current",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 300,
         "observedPlayableCount": 300,
         "baselineItemCount": 300,
@@ -22679,7 +21854,7 @@
       "publishMode": "static-detail",
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 1000,
         "observedPlayableCount": 1000,
         "baselineItemCount": 105113,
@@ -22689,7 +21864,7 @@
       },
       "preservedFromPublicCatalog": true,
       "publishedIndexItemCount": 113131,
-      "publishedIndexRetention": 1.0000530386740332,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index"
     },
     {
@@ -22988,7 +22163,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 78922,
@@ -22998,7 +22173,7 @@
       },
       "publishMode": "static-detail",
       "publishedIndexItemCount": 85094,
-      "publishedIndexRetention": 1.000011751847978,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index",
       "refreshCategories": []
     },
@@ -23045,7 +22220,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 105605,
@@ -23055,7 +22230,7 @@
       },
       "preservedFromPublicCatalog": true,
       "publishedIndexItemCount": 113614,
-      "publishedIndexRetention": 1.0000528131821702,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index"
     },
     {
@@ -23118,7 +22293,7 @@
       "publishMode": "static-detail",
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 66990,
@@ -23127,7 +22302,7 @@
         "servingBaseline": true
       },
       "publishedIndexItemCount": 71628,
-      "publishedIndexRetention": 1.0000139612157426,
+      "publishedIndexRetention": 1,
       "indexCoverageStatus": "merged-incremental-index"
     },
     {
@@ -23300,7 +22475,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 24040,
@@ -23482,7 +22657,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 22919,
@@ -23664,7 +22839,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 22753,
@@ -30068,7 +29243,7 @@
       "categories": [],
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 670,
@@ -30166,7 +29341,7 @@
       "indexCoverageStatus": "merged-incremental-index",
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 20,
@@ -32839,7 +32014,7 @@
       "indexCoverageStatus": "merged-incremental-index",
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 60,
@@ -38693,7 +37868,7 @@
       "indexCoverageStatus": "merged-incremental-index",
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 105,
@@ -45015,7 +44190,7 @@
       "indexCoverageStatus": "merged-incremental-index",
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 80,
@@ -51413,7 +50588,7 @@
       "categories": [],
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 191,
@@ -51764,7 +50939,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 132042,
@@ -51947,7 +51122,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 260166,
@@ -52208,7 +51383,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 18194,
@@ -52467,7 +51642,7 @@
       "complete": false,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 1909,
@@ -52705,7 +51880,7 @@
       "error": "",
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 94510,
@@ -52782,7 +51957,7 @@
       "publishMode": "static-detail",
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 47164,
@@ -52854,7 +52029,7 @@
       "publishMode": "static-detail",
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 169221,
@@ -53108,7 +52283,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 314150,
@@ -53166,7 +52341,7 @@
       "complete": true,
       "coverageGuard": {
         "status": "preserved-baseline",
-        "checkedAt": "2026-11-29T18:50:40.749Z",
+        "checkedAt": "2026-11-30T00:49:01.723Z",
         "observedItemCount": 0,
         "observedPlayableCount": 0,
         "baselineItemCount": 95069,
