@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01T07:41:13.580Z",
+  "checkedAt": "2026-12-01T12:54:42.890Z",
   "inputs": {
     "catalogPath": "D:\\a\\TV\\TV\\docs\\data\\iphone-vod-catalog.json",
     "livePath": "D:\\a\\TV\\TV\\docs\\data\\live-channels.json"
@@ -7,8 +7,8 @@
   "summary": {
     "sources": {
       "total": 91,
-      "ok": 75,
-      "failed": 16
+      "ok": 76,
+      "failed": 15
     },
     "posters": {
       "total": 11,
@@ -21,9 +21,9 @@
     },
     "live": {
       "total": 123,
-      "ok": 47,
-      "failed": 76,
-      "qualityOk": 47,
+      "ok": 123,
+      "failed": 0,
+      "qualityOk": 123,
       "probeReliable": true,
       "ignoredFailures": 0
     }
@@ -31,29 +31,16 @@
   "failed": [
     {
       "kind": "source",
-      "id": "all-on-demand-sources-辣椒资源-https-pz-v88-qzz-io-url-https-apilj-com-api-php-provide-vod-53",
-      "name": "如意资源｜追劇",
+      "id": "all-on-demand-sources-黄色仓库-av-https-hsckzy-vip-api-php-provide-vod-89",
+      "name": "黄色仓库(旧)｜18+",
       "type": 1,
-      "url": "https://pz.v88.qzz.io/?url=https://cj.rycjapi.com/api.php/provide/vod",
+      "url": "https://hsckzy.vip/api.php/provide/vod/",
       "indexed": true,
-      "adult": false,
+      "adult": true,
       "ok": false,
-      "status": 520,
-      "elapsedMs": 5849,
+      "status": 523,
+      "elapsedMs": 266,
       "error": "ac=list returned no source categories"
-    },
-    {
-      "kind": "source",
-      "id": "all-on-demand-sources-如意资源-https-pz-v88-qzz-io-url-https-cj-rycjapi-com-api-php-provide-vod-25",
-      "name": "如意资源｜追劇",
-      "type": 1,
-      "url": "https://pz.v88.qzz.io/?url=https://cj.rycjapi.com/api.php/provide/vod",
-      "indexed": true,
-      "adult": false,
-      "ok": false,
-      "status": 0,
-      "elapsedMs": 8017,
-      "error": "The operation was aborted due to timeout"
     },
     {
       "kind": "source",
@@ -65,7 +52,7 @@
       "adult": true,
       "ok": false,
       "status": 0,
-      "elapsedMs": 36,
+      "elapsedMs": 137,
       "error": "fetch failed"
     },
     {
@@ -91,7 +78,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 73,
+      "elapsedMs": 106,
       "error": "spider api=Failed to parse URL from csp_XYQHiker; ext=206"
     },
     {
@@ -104,7 +91,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 460,
+      "elapsedMs": 370,
       "error": "spider api=Failed to parse URL from csp_XBPQ; ext=206"
     },
     {
@@ -117,7 +104,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 150,
+      "elapsedMs": 153,
       "error": "spider api=Failed to parse URL from csp_XYQHiker; ext=206"
     },
     {
@@ -130,7 +117,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 0,
+      "elapsedMs": 1,
       "error": "spider api=Failed to parse URL from csp_AppGet; ext=undefined"
     },
     {
@@ -156,7 +143,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 194,
+      "elapsedMs": 306,
       "error": "fetch failed"
     },
     {
@@ -169,7 +156,7 @@
       "adult": true,
       "ok": false,
       "status": 0,
-      "elapsedMs": 86,
+      "elapsedMs": 94,
       "error": "fetch failed"
     },
     {
@@ -182,7 +169,7 @@
       "adult": true,
       "ok": false,
       "status": 0,
-      "elapsedMs": 36,
+      "elapsedMs": 74,
       "error": "fetch failed"
     },
     {
@@ -195,7 +182,7 @@
       "adult": false,
       "ok": false,
       "status": 403,
-      "elapsedMs": 77,
+      "elapsedMs": 90,
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
@@ -208,7 +195,7 @@
       "adult": false,
       "ok": false,
       "status": 403,
-      "elapsedMs": 71,
+      "elapsedMs": 35,
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
@@ -221,7 +208,7 @@
       "adult": true,
       "ok": false,
       "status": 502,
-      "elapsedMs": 413,
+      "elapsedMs": 373,
       "error": "Unexpected token '<', \"<html>\r\n<h\"... is not valid JSON"
     },
     {
@@ -234,1299 +221,7 @@
       "adult": true,
       "ok": false,
       "status": 0,
-      "elapsedMs": 3035,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube新聞台-001-三立inews-web",
-      "name": "001 三立iNEWS",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=pF507BLtbqU",
-      "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 152,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube新聞台-002-寰宇新聞台-web",
-      "name": "002 寰宇新聞台",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=Ej3LQM_lTEw",
-      "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 159,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube新聞台-003-東森財經新聞-web",
-      "name": "003 東森財經新聞",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=1I2iq41Akmo",
-      "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 175,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube新聞台-005-中視新聞-web",
-      "name": "005 中視新聞",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=TCnaIE_SAtM",
-      "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 165,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube新聞台-008-三立新聞台-web",
-      "name": "008 三立新聞台",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=QsGswQvRmtU",
-      "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 159,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube新聞台-009-tvbs-news-24小時直播-web",
-      "name": "009 TVBS NEWS 24小時直播",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=m_dhMSvUCIc",
-      "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 150,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube新聞台-011-鳳凰衛視資訊台-web",
-      "name": "011 鳳凰衛視資訊台",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=fN9uYWCjQaw",
-      "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 165,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube新聞台-013-鏡新聞-web",
-      "name": "013 鏡新聞",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=5n0y6b0Q25o",
-      "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 118,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube新聞台-014-tvbs-news-web",
-      "name": "014 TVBS NEWS",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=jMGAopbbmEE",
-      "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 102,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube新聞台-015-tvbs選新聞-web",
-      "name": "015 TVBS選新聞",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=72d-gkakiek",
-      "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 104,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube新聞台-017-倪珍24小時播新聞-web",
-      "name": "017 倪珍24小時播新聞",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=RRybv1kEnCU",
-      "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 133,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube新聞台-018-公視新聞網-web",
-      "name": "018 公視新聞網",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=quwqlazU-c8",
-      "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 105,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube新聞台-020-華視公眾安全資訊觀測站-web",
-      "name": "020 華視公眾安全資訊觀測站",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=meHTKm4XBS8",
-      "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 123,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube新聞台-021-東森新聞-51-頻道-24-小時直播-web",
-      "name": "021 東森新聞 51 頻道 24 小時直播",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=V1p33hqPrUk",
-      "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 82,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube新聞台-024-cna-live-web",
-      "name": "024 CNA LIVE",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=XWq5kBlakcQ",
-      "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 94,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube購物台-026-momo購物一台-web",
-      "name": "026 momo購物一台",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=_pZQ1Lk0xMA",
-      "group": "YouTube購物台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 95,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube購物台-027-momo購物二台-web",
-      "name": "027 momo購物二台",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=xbNWkUyxQGM",
-      "group": "YouTube購物台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 191,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube購物台-028-東森購物台ch60-web",
-      "name": "028 東森購物台CH60",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=2IGZjBPTPT8",
-      "group": "YouTube購物台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 113,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube購物台-029-東森購物台ch46-web",
-      "name": "029 東森購物台CH46",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=tUvQg2HgIbs",
-      "group": "YouTube購物台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 111,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube購物台-030-東森購物台ch47-web",
-      "name": "030 東森購物台CH47",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=vZHktiRowRg",
-      "group": "YouTube購物台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 108,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube購物台-031-東森購物台ch34-web",
-      "name": "031 東森購物台CH34",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=J3t9N0vciPI",
-      "group": "YouTube購物台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 102,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube購物台-032-美好購物1台-web",
-      "name": "032 美好購物1台",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=8TBJDKRcg6c",
-      "group": "YouTube購物台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 114,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube購物台-033-美好購物2台-web",
-      "name": "033 美好購物2台",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=MHoyggBaFW4",
-      "group": "YouTube購物台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 85,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube綜合娛樂-034-信大電視台-web",
-      "name": "034 信大電視台",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=3MakY86sYn8",
-      "group": "YouTube綜合娛樂",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 117,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube綜合娛樂-035-中天亞洲台-web",
-      "name": "035 中天亞洲台",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=fdHutVy5SUM",
-      "group": "YouTube綜合娛樂",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 95,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube綜合娛樂-038-中天2台-web",
-      "name": "038 中天2台",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=6LNCDdQpv-w",
-      "group": "YouTube綜合娛樂",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 91,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube綜合娛樂-039-大陸尋奇-web",
-      "name": "039 大陸尋奇",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=Kc5OXLZ9NEw",
-      "group": "YouTube綜合娛樂",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 101,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube綜合娛樂-040-豬哥會社-web",
-      "name": "040 豬哥會社",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=v8MUGB4vst8",
-      "group": "YouTube綜合娛樂",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 122,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube綜合娛樂-041-gtv-drama-八大劇樂部-web",
-      "name": "041 GTV DRAMA 八大劇樂部",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=6UQA6Qp0Bks",
-      "group": "YouTube綜合娛樂",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 109,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube綜合娛樂-044-東森綜合2台頻道-24-小時直播-web",
-      "name": "044 東森綜合2台頻道 24 小時直播",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=cimbpAZUjzw",
-      "group": "YouTube綜合娛樂",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 100,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube國際新聞-046-dw-news-web",
-      "name": "046 DW News",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=LuKwFajn37U",
-      "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 82,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube國際新聞-047-al-jazeera-arabic-web",
-      "name": "047 Al Jazeera Arabic",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=N8xxOD0nT1Y",
-      "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 100,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube國際新聞-048-abc-news-web",
-      "name": "048 ABC News",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=IkKbZ_TC9Tc",
-      "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 122,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube國際新聞-049-live-now-web",
-      "name": "049 LIVE NOW",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=vNVp6bxkL1c",
-      "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 103,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube國際新聞-050-haberturk-tv-web",
-      "name": "050 Haberturk TV",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=s4KIyYkwiM0",
-      "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 93,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube國際新聞-051-gb-news-web",
-      "name": "051 GB News",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=grQjlyyQsn4",
-      "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 93,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube國際新聞-052-sky-news-web",
-      "name": "052 Sky News",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=paEJskVBz_M",
-      "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 126,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube國際新聞-054-france-24-english-web",
-      "name": "054 FRANCE 24 English",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=HvZt-nh9sGg",
-      "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 81,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube國際新聞-055-nbc-news-web",
-      "name": "055 NBC News",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=fDYFTkFJtdM",
-      "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 80,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube國際新聞-057-crux-web",
-      "name": "057 CRUX",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=LLWrwAKROfY",
-      "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 103,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube國際新聞-059-tv5-news-web",
-      "name": "059 TV5 News",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=EMNH8Gg8BzM",
-      "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 105,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube國際新聞-060-taiwanplus-web",
-      "name": "060 TaiwanPlus",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=Vrs-AeKZIEg",
-      "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 109,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube亞洲新聞-061-malaimurasu-tv-24x7-web",
-      "name": "061 Malaimurasu Tv 24X7",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=vpZ5af6irzA",
-      "group": "YouTube亞洲新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 105,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube亞洲新聞-064-astro-awani-web",
-      "name": "064 Astro AWANI",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=mkVyNaGee8A",
-      "group": "YouTube亞洲新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 100,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube亞洲新聞-065-india-today-web",
-      "name": "065 India Today",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=Y9lhb97xlhY",
-      "group": "YouTube亞洲新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 106,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube亞洲新聞-066-news18-india-web",
-      "name": "066 News18 India",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=o6OP0iB5zvE",
-      "group": "YouTube亞洲新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 92,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube亞洲新聞-067-mediaonetv-live-web",
-      "name": "067 MediaoneTV Live",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=-8d8-c0yvyU",
-      "group": "YouTube亞洲新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 107,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube亞洲新聞-068-tbs-news-web",
-      "name": "068 TBS NEWS",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=d8Rm7OKE9mA",
-      "group": "YouTube亞洲新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 107,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube亞洲新聞-070-malayalam-news-web",
-      "name": "070 Malayalam News",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=1wECsnGZcfc",
-      "group": "YouTube亞洲新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 118,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube亞洲新聞-072-htb北海道ニュース-web",
-      "name": "072 HTB北海道ニュース",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=tvgbZZYS4Nk",
-      "group": "YouTube亞洲新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 89,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube亞洲新聞-075-times-now-web",
-      "name": "075 TIMES NOW",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=6lrvdOedqgk",
-      "group": "YouTube亞洲新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 114,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube兒童動畫-078-yoyo-tv-web",
-      "name": "078 YOYO TV",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=KbG88GiZmBI",
-      "group": "YouTube兒童動畫",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 102,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube兒童動畫-081-talkingfriendstvmini-web",
-      "name": "081 TalkingFriendsTVMini",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=FxmuSm_wgng",
-      "group": "YouTube兒童動畫",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 121,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube兒童動畫-082-dave-and-ava-web",
-      "name": "082 Dave and Ava",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=NU-7Xmj514E",
-      "group": "YouTube兒童動畫",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 120,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube兒童動畫-083-tayo-the-little-bus-web",
-      "name": "083 Tayo the Little Bus",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=wgFPP9dRO-w",
-      "group": "YouTube兒童動畫",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 93,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube兒童動畫-084-disney-junio-web",
-      "name": "084 Disney Junio",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=k7iNXiw1zL4",
-      "group": "YouTube兒童動畫",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 79,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube文化紀實-085-tokyo-walk-web",
-      "name": "085 Tokyo Walk",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=pcPhqxOUv8A",
-      "group": "YouTube文化紀實",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 110,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube文化紀實-087-mit台灣誌-web",
-      "name": "087 MIT台灣誌",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=DxvKbRgUXc8",
-      "group": "YouTube文化紀實",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 83,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube文化紀實-088-大愛二臺hd-web",
-      "name": "088 大愛二臺HD",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=QDxRJP-wfeI",
-      "group": "YouTube文化紀實",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 106,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube文化紀實-089-國會頻道1-web",
-      "name": "089 國會頻道１",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=UQnVkK1kcDI",
-      "group": "YouTube文化紀實",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 110,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube文化紀實-091-佛光山人間衛視-web",
-      "name": "091 佛光山人間衛視",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=kyjN8rvSnio",
-      "group": "YouTube文化紀實",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 84,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube音樂體育風景-092-the-k-pop-web",
-      "name": "092 THE K-POP",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=JVocS7Yftw8",
-      "group": "YouTube音樂體育風景",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 115,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube音樂體育風景-094-earthtv-web",
-      "name": "094 earthTV",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=r1K7DyQn3jg",
-      "group": "YouTube音樂體育風景",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 102,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube音樂體育風景-095-best-of-mlb-web",
-      "name": "095 Best of MLB",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=wKiClrFLjZs",
-      "group": "YouTube音樂體育風景",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 98,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube韓綜娛樂-096-sbs-running-man-web",
-      "name": "096 SBS Running Man",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=lDcWeklf6DI",
-      "group": "YouTube韓綜娛樂",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 98,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube台灣節目-097-飢餓遊戲-web",
-      "name": "097 飢餓遊戲",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=6TsaEYaKueE",
-      "group": "YouTube台灣節目",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 103,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube互動娛樂-098-inquizex-web",
-      "name": "098 InquizeX",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=Sa0UpjTdJT4",
-      "group": "YouTube互動娛樂",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 161,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube動漫台-099-anileap-動漫歌曲24小時-web",
-      "name": "099 Anileap 動漫歌曲24小時",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=4FBW3mkdKOs",
-      "group": "YouTube動漫台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 128,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube動漫台-101-muse-葬送的芙莉蓮馬拉松-web",
-      "name": "101 Muse 葬送的芙莉蓮馬拉松",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=PxAQgmdBgug",
-      "group": "YouTube動漫台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 113,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube動漫台-106-muse-我們這一家馬拉松-web",
-      "name": "106 Muse 我們這一家馬拉松",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=e1gbvCkwxFE",
-      "group": "YouTube動漫台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 194,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube動漫台-107-muse-新哆啦a夢馬拉松-web",
-      "name": "107 Muse 新哆啦A夢馬拉松",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=gnDok9gtopw",
-      "group": "YouTube動漫台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 123,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube動漫台-108-muse-蠟筆小新馬拉松-web",
-      "name": "108 Muse 蠟筆小新馬拉松",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=ENnjj7jQ23g",
-      "group": "YouTube動漫台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 107,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube電影劇集-120-filmrise-cheaters-劇集直播-web",
-      "name": "120 FilmRise Cheaters 劇集直播",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=1z_V6alJa2U",
-      "group": "YouTube電影劇集",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 103,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube電影劇集-121-filmrise-dick-van-dyke劇集直播-web",
-      "name": "121 FilmRise Dick Van Dyke劇集直播",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=Y0vqwbt0A0w",
-      "group": "YouTube電影劇集",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 88,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube電影劇集-124-filmrise-cheaters全集-web",
-      "name": "124 FilmRise Cheaters全集",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=4oqyCiX-93Q",
-      "group": "YouTube電影劇集",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 115,
-      "error": "fetch failed"
-    },
-    {
-      "kind": "live",
-      "id": "youtube電影劇集-125-shout-mst3k-電影劇場-web",
-      "name": "125 Shout MST3K 電影劇場",
-      "type": "youtube",
-      "url": "https://www.youtube.com/watch?v=DcXiauXqrPM",
-      "group": "YouTube電影劇集",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "status": 0,
-      "elapsedMs": 111,
+      "elapsedMs": 3057,
       "error": "fetch failed"
     }
   ],
@@ -1554,7 +249,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 246,
+      "elapsedMs": 277,
       "error": ""
     },
     {
@@ -1567,7 +262,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 998,
+      "elapsedMs": 1080,
       "error": ""
     },
     {
@@ -1580,7 +275,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 850,
+      "elapsedMs": 1091,
       "error": ""
     },
     {
@@ -1593,7 +288,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 404,
+      "elapsedMs": 155,
       "error": ""
     },
     {
@@ -1606,7 +301,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 937,
+      "elapsedMs": 1385,
       "error": ""
     },
     {
@@ -1619,7 +314,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 225,
+      "elapsedMs": 406,
       "error": ""
     },
     {
@@ -1632,7 +327,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 233,
+      "elapsedMs": 246,
       "error": ""
     },
     {
@@ -1645,7 +340,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 774,
+      "elapsedMs": 1913,
       "error": ""
     },
     {
@@ -1658,7 +353,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 765,
+      "elapsedMs": 729,
       "error": ""
     },
     {
@@ -1671,7 +366,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 369,
+      "elapsedMs": 333,
       "error": ""
     },
     {
@@ -1684,7 +379,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 175,
+      "elapsedMs": 196,
       "error": ""
     },
     {
@@ -1697,7 +392,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 360,
+      "elapsedMs": 687,
       "error": ""
     },
     {
@@ -1710,7 +405,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 209,
+      "elapsedMs": 114,
       "error": ""
     },
     {
@@ -1723,7 +418,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 488,
+      "elapsedMs": 277,
       "error": ""
     },
     {
@@ -1736,7 +431,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 49,
+      "elapsedMs": 66,
       "error": ""
     },
     {
@@ -1749,7 +444,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 152,
+      "elapsedMs": 106,
       "error": ""
     },
     {
@@ -1762,7 +457,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 104,
+      "elapsedMs": 606,
       "error": ""
     },
     {
@@ -1775,7 +470,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 651,
+      "elapsedMs": 410,
       "error": ""
     },
     {
@@ -1788,7 +483,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 300,
+      "elapsedMs": 122,
       "error": ""
     },
     {
@@ -1801,7 +496,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 140,
+      "elapsedMs": 100,
       "error": ""
     },
     {
@@ -1814,7 +509,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 132,
+      "elapsedMs": 195,
       "error": ""
     },
     {
@@ -1827,7 +522,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 539,
+      "elapsedMs": 515,
       "error": ""
     },
     {
@@ -1838,10 +533,10 @@
       "url": "https://pz.v88.qzz.io/?url=https://cj.rycjapi.com/api.php/provide/vod",
       "indexed": true,
       "adult": false,
-      "ok": false,
-      "status": 520,
-      "elapsedMs": 5849,
-      "error": "ac=list returned no source categories"
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 861,
+      "error": ""
     },
     {
       "kind": "source",
@@ -1853,7 +548,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 729,
+      "elapsedMs": 636,
       "error": ""
     },
     {
@@ -1866,7 +561,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 347,
+      "elapsedMs": 241,
       "error": ""
     },
     {
@@ -1879,7 +574,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 273,
+      "elapsedMs": 106,
       "error": ""
     },
     {
@@ -1892,7 +587,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 627,
+      "elapsedMs": 374,
       "error": ""
     },
     {
@@ -1905,7 +600,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 125,
+      "elapsedMs": 102,
       "error": ""
     },
     {
@@ -1918,7 +613,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 273,
+      "elapsedMs": 270,
       "error": ""
     },
     {
@@ -1931,7 +626,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 68,
+      "elapsedMs": 71,
       "error": ""
     },
     {
@@ -1944,7 +639,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 263,
+      "elapsedMs": 246,
       "error": ""
     },
     {
@@ -1957,7 +652,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 266,
+      "elapsedMs": 270,
       "error": ""
     },
     {
@@ -1970,7 +665,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 338,
+      "elapsedMs": 461,
       "error": ""
     },
     {
@@ -1983,7 +678,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 235,
+      "elapsedMs": 890,
       "error": ""
     },
     {
@@ -1996,7 +691,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1385,
+      "elapsedMs": 193,
       "error": ""
     },
     {
@@ -2009,7 +704,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 559,
+      "elapsedMs": 509,
       "error": ""
     },
     {
@@ -2022,7 +717,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1488,
+      "elapsedMs": 272,
       "error": ""
     },
     {
@@ -2035,7 +730,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 318,
+      "elapsedMs": 202,
       "error": ""
     },
     {
@@ -2048,7 +743,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 101,
+      "elapsedMs": 193,
       "error": ""
     },
     {
@@ -2061,7 +756,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 400,
+      "elapsedMs": 449,
       "error": ""
     },
     {
@@ -2074,7 +769,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 133,
+      "elapsedMs": 379,
       "error": ""
     },
     {
@@ -2087,7 +782,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1094,
+      "elapsedMs": 1217,
       "error": ""
     },
     {
@@ -2100,7 +795,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 634,
+      "elapsedMs": 639,
       "error": ""
     },
     {
@@ -2113,7 +808,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 360,
+      "elapsedMs": 328,
       "error": ""
     },
     {
@@ -2126,7 +821,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 198,
+      "elapsedMs": 292,
       "error": ""
     },
     {
@@ -2139,7 +834,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 153,
+      "elapsedMs": 246,
       "error": ""
     },
     {
@@ -2152,7 +847,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 956,
+      "elapsedMs": 1174,
       "error": ""
     },
     {
@@ -2165,7 +860,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 144,
+      "elapsedMs": 205,
       "error": ""
     },
     {
@@ -2178,7 +873,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1062,
+      "elapsedMs": 390,
       "error": ""
     },
     {
@@ -2191,7 +886,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 298,
+      "elapsedMs": 280,
       "error": ""
     },
     {
@@ -2204,7 +899,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 39,
+      "elapsedMs": 85,
       "error": ""
     },
     {
@@ -2217,7 +912,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 956,
+      "elapsedMs": 858,
       "error": ""
     },
     {
@@ -2230,7 +925,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 216,
+      "elapsedMs": 187,
       "error": ""
     },
     {
@@ -2243,7 +938,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 301,
+      "elapsedMs": 388,
       "error": ""
     },
     {
@@ -2256,7 +951,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 442,
+      "elapsedMs": 363,
       "error": ""
     },
     {
@@ -2269,7 +964,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 541,
+      "elapsedMs": 236,
       "error": ""
     },
     {
@@ -2282,7 +977,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1405,
+      "elapsedMs": 1132,
       "error": ""
     },
     {
@@ -2295,7 +990,7 @@
       "adult": false,
       "ok": true,
       "status": 206,
-      "elapsedMs": 222,
+      "elapsedMs": 294,
       "error": ""
     },
     {
@@ -2308,7 +1003,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1122,
+      "elapsedMs": 897,
       "error": ""
     },
     {
@@ -2321,7 +1016,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1193,
+      "elapsedMs": 1007,
       "error": ""
     },
     {
@@ -2332,10 +1027,10 @@
       "url": "https://hsckzy.vip/api.php/provide/vod/",
       "indexed": true,
       "adult": true,
-      "ok": true,
-      "status": 200,
-      "elapsedMs": 244,
-      "error": ""
+      "ok": false,
+      "status": 523,
+      "elapsedMs": 266,
+      "error": "ac=list returned no source categories"
     },
     {
       "kind": "source",
@@ -2347,7 +1042,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1055,
+      "elapsedMs": 1147,
       "error": ""
     },
     {
@@ -2360,7 +1055,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 310,
+      "elapsedMs": 248,
       "error": ""
     },
     {
@@ -2373,7 +1068,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 2572,
+      "elapsedMs": 1084,
       "error": ""
     },
     {
@@ -2386,7 +1081,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 270,
+      "elapsedMs": 229,
       "error": ""
     },
     {
@@ -2399,7 +1094,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 237,
+      "elapsedMs": 240,
       "error": ""
     },
     {
@@ -2412,7 +1107,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 571,
+      "elapsedMs": 442,
       "error": ""
     },
     {
@@ -2425,7 +1120,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 815,
+      "elapsedMs": 229,
       "error": ""
     },
     {
@@ -2436,10 +1131,10 @@
       "url": "https://pz.v88.qzz.io/?url=https://cj.rycjapi.com/api.php/provide/vod",
       "indexed": true,
       "adult": false,
-      "ok": false,
-      "status": 0,
-      "elapsedMs": 8017,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 937,
+      "error": ""
     },
     {
       "kind": "source",
@@ -2451,7 +1146,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 269,
+      "elapsedMs": 155,
       "error": ""
     },
     {
@@ -2464,7 +1159,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1903,
+      "elapsedMs": 1174,
       "error": ""
     },
     {
@@ -2477,7 +1172,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 396,
+      "elapsedMs": 246,
       "error": ""
     },
     {
@@ -2490,7 +1185,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 349,
+      "elapsedMs": 203,
       "error": ""
     },
     {
@@ -2503,7 +1198,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 301,
+      "elapsedMs": 305,
       "error": ""
     },
     {
@@ -2516,7 +1211,7 @@
       "adult": true,
       "ok": false,
       "status": 0,
-      "elapsedMs": 36,
+      "elapsedMs": 137,
       "error": "fetch failed"
     },
     {
@@ -2542,7 +1237,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 73,
+      "elapsedMs": 106,
       "error": "spider api=Failed to parse URL from csp_XYQHiker; ext=206"
     },
     {
@@ -2555,7 +1250,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 460,
+      "elapsedMs": 370,
       "error": "spider api=Failed to parse URL from csp_XBPQ; ext=206"
     },
     {
@@ -2568,7 +1263,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 150,
+      "elapsedMs": 153,
       "error": "spider api=Failed to parse URL from csp_XYQHiker; ext=206"
     },
     {
@@ -2581,7 +1276,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 0,
+      "elapsedMs": 1,
       "error": "spider api=Failed to parse URL from csp_AppGet; ext=undefined"
     },
     {
@@ -2607,7 +1302,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 194,
+      "elapsedMs": 306,
       "error": "fetch failed"
     },
     {
@@ -2620,7 +1315,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 956,
+      "elapsedMs": 864,
       "error": ""
     },
     {
@@ -2633,7 +1328,7 @@
       "adult": true,
       "ok": false,
       "status": 0,
-      "elapsedMs": 86,
+      "elapsedMs": 94,
       "error": "fetch failed"
     },
     {
@@ -2646,7 +1341,7 @@
       "adult": true,
       "ok": false,
       "status": 0,
-      "elapsedMs": 36,
+      "elapsedMs": 74,
       "error": "fetch failed"
     },
     {
@@ -2659,7 +1354,7 @@
       "adult": false,
       "ok": false,
       "status": 403,
-      "elapsedMs": 77,
+      "elapsedMs": 90,
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
@@ -2672,7 +1367,7 @@
       "adult": false,
       "ok": false,
       "status": 403,
-      "elapsedMs": 71,
+      "elapsedMs": 35,
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
@@ -2685,7 +1380,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 2188,
+      "elapsedMs": 1414,
       "error": ""
     },
     {
@@ -2698,7 +1393,7 @@
       "adult": true,
       "ok": false,
       "status": 502,
-      "elapsedMs": 413,
+      "elapsedMs": 373,
       "error": "Unexpected token '<', \"<html>\r\n<h\"... is not valid JSON"
     },
     {
@@ -2711,7 +1406,7 @@
       "adult": true,
       "ok": false,
       "status": 0,
-      "elapsedMs": 3035,
+      "elapsedMs": 3057,
       "error": "fetch failed"
     },
     {
@@ -2732,7 +1427,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 200,
-      "elapsedMs": 377,
+      "elapsedMs": 622,
       "error": ""
     },
     {
@@ -2753,7 +1448,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 200,
-      "elapsedMs": 372,
+      "elapsedMs": 603,
       "error": ""
     },
     {
@@ -2774,7 +1469,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 379,
+      "elapsedMs": 590,
       "error": ""
     },
     {
@@ -2795,7 +1490,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 357,
+      "elapsedMs": 608,
       "error": ""
     },
     {
@@ -2816,7 +1511,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 398,
+      "elapsedMs": 584,
       "error": ""
     },
     {
@@ -2837,7 +1532,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 392,
+      "elapsedMs": 613,
       "error": ""
     },
     {
@@ -2858,7 +1553,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 361,
+      "elapsedMs": 581,
       "error": ""
     },
     {
@@ -2879,7 +1574,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 365,
+      "elapsedMs": 598,
       "error": ""
     },
     {
@@ -2900,7 +1595,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 400,
+      "elapsedMs": 594,
       "error": ""
     },
     {
@@ -2921,7 +1616,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 381,
+      "elapsedMs": 589,
       "error": ""
     },
     {
@@ -2942,7 +1637,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 384,
+      "elapsedMs": 606,
       "error": ""
     },
     {
@@ -2952,15 +1647,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=pF507BLtbqU",
       "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 152,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 129,
+      "error": ""
     },
     {
       "kind": "live",
@@ -2969,15 +1664,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=Ej3LQM_lTEw",
       "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 159,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 140,
+      "error": ""
     },
     {
       "kind": "live",
@@ -2986,15 +1681,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=1I2iq41Akmo",
       "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 175,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 159,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3010,7 +1705,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 155,
+      "elapsedMs": 152,
       "error": ""
     },
     {
@@ -3020,15 +1715,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=TCnaIE_SAtM",
       "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 165,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 144,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3044,7 +1739,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 156,
+      "elapsedMs": 141,
       "error": ""
     },
     {
@@ -3061,7 +1756,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 166,
+      "elapsedMs": 135,
       "error": ""
     },
     {
@@ -3071,15 +1766,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=QsGswQvRmtU",
       "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 159,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 139,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3088,15 +1783,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=m_dhMSvUCIc",
       "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 150,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 155,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3112,7 +1807,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 157,
+      "elapsedMs": 146,
       "error": ""
     },
     {
@@ -3122,15 +1817,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=fN9uYWCjQaw",
       "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 165,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 136,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3146,7 +1841,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 262,
+      "elapsedMs": 147,
       "error": ""
     },
     {
@@ -3156,15 +1851,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=5n0y6b0Q25o",
       "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 118,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 75,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3173,15 +1868,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=jMGAopbbmEE",
       "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 102,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 82,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3190,15 +1885,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=72d-gkakiek",
       "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 104,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 82,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3214,7 +1909,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 196,
+      "elapsedMs": 82,
       "error": ""
     },
     {
@@ -3224,15 +1919,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=RRybv1kEnCU",
       "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 133,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 90,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3241,15 +1936,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=quwqlazU-c8",
       "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 105,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 84,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3265,7 +1960,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 101,
+      "elapsedMs": 78,
       "error": ""
     },
     {
@@ -3275,15 +1970,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=meHTKm4XBS8",
       "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 123,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 81,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3292,15 +1987,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=V1p33hqPrUk",
       "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 82,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 100,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3316,7 +2011,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 115,
+      "elapsedMs": 104,
       "error": ""
     },
     {
@@ -3326,15 +2021,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=XWq5kBlakcQ",
       "group": "YouTube新聞台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 94,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 80,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3350,7 +2045,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 117,
+      "elapsedMs": 87,
       "error": ""
     },
     {
@@ -3360,15 +2055,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=_pZQ1Lk0xMA",
       "group": "YouTube購物台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 95,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 74,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3377,15 +2072,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=xbNWkUyxQGM",
       "group": "YouTube購物台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 191,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 76,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3394,15 +2089,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=2IGZjBPTPT8",
       "group": "YouTube購物台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 113,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 71,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3411,15 +2106,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=tUvQg2HgIbs",
       "group": "YouTube購物台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 111,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 93,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3428,15 +2123,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=vZHktiRowRg",
       "group": "YouTube購物台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 108,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 78,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3445,15 +2140,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=J3t9N0vciPI",
       "group": "YouTube購物台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 102,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 82,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3462,15 +2157,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=8TBJDKRcg6c",
       "group": "YouTube購物台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 114,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 79,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3479,15 +2174,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=MHoyggBaFW4",
       "group": "YouTube購物台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 85,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 86,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3496,15 +2191,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=3MakY86sYn8",
       "group": "YouTube綜合娛樂",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 117,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 81,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3513,15 +2208,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=fdHutVy5SUM",
       "group": "YouTube綜合娛樂",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 95,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 81,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3537,7 +2232,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 109,
+      "elapsedMs": 78,
       "error": ""
     },
     {
@@ -3554,7 +2249,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 107,
+      "elapsedMs": 79,
       "error": ""
     },
     {
@@ -3564,15 +2259,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=6LNCDdQpv-w",
       "group": "YouTube綜合娛樂",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 91,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 83,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3581,15 +2276,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=Kc5OXLZ9NEw",
       "group": "YouTube綜合娛樂",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 101,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 77,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3598,15 +2293,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=v8MUGB4vst8",
       "group": "YouTube綜合娛樂",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 122,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 77,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3615,15 +2310,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=6UQA6Qp0Bks",
       "group": "YouTube綜合娛樂",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 109,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 76,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3639,7 +2334,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 105,
+      "elapsedMs": 96,
       "error": ""
     },
     {
@@ -3656,7 +2351,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 114,
+      "elapsedMs": 86,
       "error": ""
     },
     {
@@ -3666,15 +2361,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=cimbpAZUjzw",
       "group": "YouTube綜合娛樂",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 100,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 78,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3690,7 +2385,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 91,
+      "elapsedMs": 92,
       "error": ""
     },
     {
@@ -3700,15 +2395,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=LuKwFajn37U",
       "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 82,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 79,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3717,15 +2412,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=N8xxOD0nT1Y",
       "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 100,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 89,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3734,15 +2429,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=IkKbZ_TC9Tc",
       "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 122,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 81,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3751,15 +2446,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=vNVp6bxkL1c",
       "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 103,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 85,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3768,15 +2463,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=s4KIyYkwiM0",
       "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 93,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 84,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3785,15 +2480,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=grQjlyyQsn4",
       "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 93,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 86,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3802,15 +2497,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=paEJskVBz_M",
       "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 126,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 74,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3826,7 +2521,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 75,
+      "elapsedMs": 88,
       "error": ""
     },
     {
@@ -3836,15 +2531,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=HvZt-nh9sGg",
       "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 81,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 89,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3853,15 +2548,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=fDYFTkFJtdM",
       "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 80,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 87,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3877,7 +2572,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 108,
+      "elapsedMs": 87,
       "error": ""
     },
     {
@@ -3887,15 +2582,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=LLWrwAKROfY",
       "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 103,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 98,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3911,7 +2606,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 118,
+      "elapsedMs": 81,
       "error": ""
     },
     {
@@ -3921,15 +2616,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=EMNH8Gg8BzM",
       "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 105,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 70,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3938,15 +2633,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=Vrs-AeKZIEg",
       "group": "YouTube國際新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 109,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 76,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3955,15 +2650,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=vpZ5af6irzA",
       "group": "YouTube亞洲新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 105,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 84,
+      "error": ""
     },
     {
       "kind": "live",
@@ -3979,7 +2674,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 110,
+      "elapsedMs": 88,
       "error": ""
     },
     {
@@ -3996,7 +2691,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 102,
+      "elapsedMs": 82,
       "error": ""
     },
     {
@@ -4006,15 +2701,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=mkVyNaGee8A",
       "group": "YouTube亞洲新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 100,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 76,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4023,15 +2718,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=Y9lhb97xlhY",
       "group": "YouTube亞洲新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 106,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 86,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4040,15 +2735,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=o6OP0iB5zvE",
       "group": "YouTube亞洲新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 92,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 85,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4057,15 +2752,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=-8d8-c0yvyU",
       "group": "YouTube亞洲新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 107,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 88,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4074,15 +2769,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=d8Rm7OKE9mA",
       "group": "YouTube亞洲新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 107,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 81,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4098,7 +2793,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 81,
+      "elapsedMs": 87,
       "error": ""
     },
     {
@@ -4108,15 +2803,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=1wECsnGZcfc",
       "group": "YouTube亞洲新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 118,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 74,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4132,7 +2827,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 92,
+      "elapsedMs": 88,
       "error": ""
     },
     {
@@ -4142,15 +2837,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=tvgbZZYS4Nk",
       "group": "YouTube亞洲新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
+      "status": 200,
       "elapsedMs": 89,
-      "error": "fetch failed"
+      "error": ""
     },
     {
       "kind": "live",
@@ -4166,7 +2861,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 122,
+      "elapsedMs": 78,
       "error": ""
     },
     {
@@ -4183,7 +2878,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 98,
+      "elapsedMs": 84,
       "error": ""
     },
     {
@@ -4193,15 +2888,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=6lrvdOedqgk",
       "group": "YouTube亞洲新聞",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 114,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 68,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4217,7 +2912,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 104,
+      "elapsedMs": 85,
       "error": ""
     },
     {
@@ -4234,7 +2929,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 105,
+      "elapsedMs": 74,
       "error": ""
     },
     {
@@ -4244,15 +2939,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=KbG88GiZmBI",
       "group": "YouTube兒童動畫",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 102,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 89,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4268,7 +2963,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 108,
+      "elapsedMs": 79,
       "error": ""
     },
     {
@@ -4285,7 +2980,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 102,
+      "elapsedMs": 71,
       "error": ""
     },
     {
@@ -4295,15 +2990,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=FxmuSm_wgng",
       "group": "YouTube兒童動畫",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 121,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 80,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4312,15 +3007,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=NU-7Xmj514E",
       "group": "YouTube兒童動畫",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 120,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 81,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4329,15 +3024,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=wgFPP9dRO-w",
       "group": "YouTube兒童動畫",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 93,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 83,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4346,15 +3041,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=k7iNXiw1zL4",
       "group": "YouTube兒童動畫",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 79,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 83,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4363,15 +3058,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=pcPhqxOUv8A",
       "group": "YouTube文化紀實",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 110,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 90,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4387,7 +3082,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 118,
+      "elapsedMs": 89,
       "error": ""
     },
     {
@@ -4397,15 +3092,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=DxvKbRgUXc8",
       "group": "YouTube文化紀實",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 83,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 85,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4414,15 +3109,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=QDxRJP-wfeI",
       "group": "YouTube文化紀實",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 106,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 88,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4431,15 +3126,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=UQnVkK1kcDI",
       "group": "YouTube文化紀實",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 110,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 99,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4448,15 +3143,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=kyjN8rvSnio",
       "group": "YouTube文化紀實",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 84,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 74,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4465,15 +3160,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=JVocS7Yftw8",
       "group": "YouTube音樂體育風景",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 115,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 86,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4489,7 +3184,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 94,
+      "elapsedMs": 85,
       "error": ""
     },
     {
@@ -4499,15 +3194,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=r1K7DyQn3jg",
       "group": "YouTube音樂體育風景",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 102,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 76,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4516,15 +3211,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=wKiClrFLjZs",
       "group": "YouTube音樂體育風景",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 98,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 79,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4533,15 +3228,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=lDcWeklf6DI",
       "group": "YouTube韓綜娛樂",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 98,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 80,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4550,15 +3245,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=6TsaEYaKueE",
       "group": "YouTube台灣節目",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 103,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 83,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4567,15 +3262,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=Sa0UpjTdJT4",
       "group": "YouTube互動娛樂",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 161,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 83,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4584,15 +3279,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=4FBW3mkdKOs",
       "group": "YouTube動漫台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 128,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 90,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4601,15 +3296,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=PxAQgmdBgug",
       "group": "YouTube動漫台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 113,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 79,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4625,7 +3320,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 98,
+      "elapsedMs": 81,
       "error": ""
     },
     {
@@ -4642,7 +3337,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 105,
+      "elapsedMs": 72,
       "error": ""
     },
     {
@@ -4659,7 +3354,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 133,
+      "elapsedMs": 84,
       "error": ""
     },
     {
@@ -4669,15 +3364,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=e1gbvCkwxFE",
       "group": "YouTube動漫台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 194,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 79,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4686,15 +3381,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=gnDok9gtopw",
       "group": "YouTube動漫台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 123,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 87,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4703,15 +3398,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=ENnjj7jQ23g",
       "group": "YouTube動漫台",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 107,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 71,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4720,15 +3415,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=1z_V6alJa2U",
       "group": "YouTube電影劇集",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 103,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 75,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4737,15 +3432,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=Y0vqwbt0A0w",
       "group": "YouTube電影劇集",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 88,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 78,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4761,7 +3456,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 145,
+      "elapsedMs": 80,
       "error": ""
     },
     {
@@ -4778,7 +3473,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 115,
+      "elapsedMs": 78,
       "error": ""
     },
     {
@@ -4788,15 +3483,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=4oqyCiX-93Q",
       "group": "YouTube電影劇集",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 115,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 77,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4805,15 +3500,15 @@
       "type": "youtube",
       "url": "https://www.youtube.com/watch?v=DcXiauXqrPM",
       "group": "YouTube電影劇集",
-      "ok": false,
-      "qualityOk": false,
-      "qualityLabel": "direct",
+      "ok": true,
+      "qualityOk": true,
+      "qualityLabel": "text/html; charset=utf-8",
       "maxHeight": 0,
       "maxBandwidth": 0,
       "variants": 0,
-      "status": 0,
-      "elapsedMs": 111,
-      "error": "fetch failed"
+      "status": 200,
+      "elapsedMs": 78,
+      "error": ""
     },
     {
       "kind": "live",
@@ -4829,7 +3524,7 @@
       "maxBandwidth": 6221313,
       "variants": 10,
       "status": 200,
-      "elapsedMs": 242,
+      "elapsedMs": 602,
       "error": ""
     },
     {
@@ -4846,7 +3541,7 @@
       "maxBandwidth": 6221313,
       "variants": 10,
       "status": 200,
-      "elapsedMs": 149,
+      "elapsedMs": 621,
       "error": ""
     },
     {
@@ -4863,7 +3558,7 @@
       "maxBandwidth": 6221313,
       "variants": 10,
       "status": 200,
-      "elapsedMs": 151,
+      "elapsedMs": 747,
       "error": ""
     },
     {
@@ -4880,7 +3575,7 @@
       "maxBandwidth": 6221313,
       "variants": 10,
       "status": 200,
-      "elapsedMs": 896,
+      "elapsedMs": 1156,
       "error": ""
     },
     {
@@ -4897,7 +3592,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 135,
+      "elapsedMs": 193,
       "error": ""
     },
     {
@@ -4914,7 +3609,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 558,
+      "elapsedMs": 188,
       "error": ""
     },
     {
@@ -4931,7 +3626,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 69,
+      "elapsedMs": 183,
       "error": ""
     },
     {
@@ -4948,7 +3643,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 135,
+      "elapsedMs": 179,
       "error": ""
     },
     {
@@ -4965,7 +3660,7 @@
       "maxBandwidth": 4540800,
       "variants": 4,
       "status": 200,
-      "elapsedMs": 1160,
+      "elapsedMs": 928,
       "error": ""
     },
     {
@@ -4982,7 +3677,7 @@
       "maxBandwidth": 7003216,
       "variants": 3,
       "status": 200,
-      "elapsedMs": 633,
+      "elapsedMs": 1089,
       "error": ""
     },
     {
@@ -4999,7 +3694,7 @@
       "maxBandwidth": 3256000,
       "variants": 4,
       "status": 200,
-      "elapsedMs": 1374,
+      "elapsedMs": 2032,
       "error": ""
     },
     {
@@ -5016,7 +3711,7 @@
       "maxBandwidth": 3256000,
       "variants": 4,
       "status": 200,
-      "elapsedMs": 612,
+      "elapsedMs": 4001,
       "error": ""
     },
     {
@@ -5033,7 +3728,7 @@
       "maxBandwidth": 11545600,
       "variants": 5,
       "status": 200,
-      "elapsedMs": 763,
+      "elapsedMs": 1123,
       "error": ""
     }
   ]
