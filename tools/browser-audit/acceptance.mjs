@@ -57,9 +57,23 @@ async function closePlayer() {
 async function search(text) { await page.evaluate(query => window.YingshiVoice.execute('SEARCH', query), text); }
 try {
   await check('startup-cloud-only', async () => {
-    if (!device) await page.goto('https://sylong7708.github.io/TV/docs/iphone/index.html?qa=acceptance', { waitUntil: 'domcontentloaded', timeout: 45000 });
+    const [catalogResponse] = await Promise.all([
+      page.waitForResponse(res => new URL(res.url()).pathname.endsWith('/iphone-vod-catalog.json') && res.ok(), { timeout: 60000 }),
+      page.goto('https://sylong7708.github.io/TV/docs/iphone/index.html?qa=acceptance', { waitUntil: 'domcontentloaded', timeout: 45000 })
+    ]);
+    const catalog = await catalogResponse.json();
     await page.waitForFunction(() => window.YingshiDiagnostics?.snapshot()?.ready, undefined, { timeout: 60000 });
-    const info = await page.evaluate(() => window.YingshiDiagnostics.snapshot()); assert.equal(info.sources, 83); assert.ok(info.indexedRecords > 1e6); return info;
+    const info = await page.evaluate(() => window.YingshiDiagnostics.snapshot());
+    const ids = new Set(catalog.sources.map(source => source.id));
+    assert.ok(ids.size >= 83 && !ids.has(undefined), 'published source coverage below original baseline');
+    assert.equal(ids.size, catalog.sources.length);
+    assert.equal(catalog.totals.sources, ids.size);
+    assert.equal(info.sources, ids.size);
+    assert.equal(info.catalogGeneratedAt, catalog.generatedAt);
+    assert.equal(info.cloudDataOnly, true);
+    assert.equal(info.indexedRecords, catalog.totals.items);
+    assert.ok(info.indexedRecords > 1e6);
+    return info;
   });
   for (const tab of ['home', 'movie', 'series', 'short', 'anime', 'variety', 'rank', 'live']) await check(`category-${tab}`, async () => {
     await page.locator(`[data-tab="${tab}"]`).click(); await page.waitForTimeout(200);

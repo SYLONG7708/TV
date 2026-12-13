@@ -35,8 +35,9 @@ async function check(name,action){
 }
 async function tap(selector){
   const locator=typeof selector==='string'?page.locator(selector).first():selector;
-  await locator.scrollIntoViewIfNeeded();
+  // Locator.click re-resolves during a grid refresh and scrolls automatically.
   if(!device) return locator.click();
+  await locator.scrollIntoViewIfNeeded();
   const b=await locator.boundingBox(),dpr=await page.evaluate(()=>devicePixelRatio); assert.ok(b,'missing tap target');
   await command(['shell','input','tap',String(Math.round((b.x+b.width/2)*dpr)),String(Math.round((b.y+b.height/2)*dpr))]);
 }
@@ -52,11 +53,11 @@ async function openMovie(){
   await tap('#screen [data-open-detail]'); await tap('#detailBody [data-episode]');return playing();
 }
 async function headerVisible(){
-  const details=await page.locator('#playerSheet .player-window-button').evaluateAll(nodes=>nodes.map(n=>{
+  const details=await page.locator('#playerSheet .player-window-button:is(#playerExpand,[data-close-player])').evaluateAll(nodes=>nodes.map(n=>{
     const b=n.getBoundingClientRect(),hit=document.elementFromPoint(b.x+b.width/2,b.y+b.height/2);
-    return {text:n.textContent,x:b.x,y:b.y,w:b.width,h:b.height,within:b.x>=0&&b.y>=0&&b.right<=innerWidth+1&&b.bottom<=innerHeight+1,hit:n===hit||n.contains(hit)};
+    return {action:n.id || n.getAttributeNames().find(k=>k==="data-close-player"),text:n.textContent,x:b.x,y:b.y,w:b.width,h:b.height,within:b.x>=0&&b.y>=0&&b.right<=innerWidth+1&&b.bottom<=innerHeight+1,hit:n===hit||n.contains(hit)};
   }));
-  assert.equal(details.length,2);assert.ok(details.every(x=>x.within&&x.hit&&x.w>=44&&x.h>=44),'header exit controls clipped or covered: '+JSON.stringify(details));return details;
+  assert.deepEqual(details.map(x=>x.action).sort(),['data-close-player','playerExpand']);assert.ok(details.every(x=>x.within&&x.hit&&x.w>=44&&x.h>=44),'header exit controls clipped or covered: '+JSON.stringify(details));return details;
 }
 async function gridCheck(){
   const info=await page.evaluate(()=>({viewport:[innerWidth,innerHeight],width:document.documentElement.scrollWidth,cards:[...document.querySelectorAll('.poster-card')].map(n=>{
@@ -165,7 +166,10 @@ try{
     await openMovie();await page.locator('#playerExpand').focus();const focus=[];
     for(let i=0;i<32;i++){await page.keyboard.press('Tab');focus.push(await page.evaluate(()=>Boolean(document.activeElement.closest('#playerSheet'))));}
     assert.ok(focus.every(Boolean),'keyboard focus escaped the dialog');await page.locator('#playerExpand').focus();await page.keyboard.press('Enter');await waitExpanded(true);
-    await page.keyboard.press('Escape');await waitExpanded(false);await page.keyboard.press('Escape');await page.waitForFunction(()=>!document.querySelector('#playerSheet.is-open'));
+    // The view model expands before Chromium finishes its fullscreen transition.
+    // Confirm browser entry before sending Escape or the transition races that key.
+    await page.waitForFunction(()=>document.fullscreenElement===document.querySelector('#playerSheet .sheet-panel'));
+    await page.keyboard.press('Escape');await waitExpanded(false);await headerVisible();await page.keyboard.press('Escape');await page.waitForFunction(()=>!document.querySelector('#playerSheet.is-open'));
     return {tabSteps:32,escapeRestoresThenCloses:true};
   });
   if(device)await check('remote-focus-remains-in-player-and-adjusts-settings',async()=>{
