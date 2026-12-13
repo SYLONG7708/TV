@@ -31,10 +31,13 @@ jobs:
             docs/data/iphone-vod-catalog.json
             sources/title-aliases.json
             tools/**
+            mobile/yingshi-car/app/src/main/java/tw/com/sylong/tvcar/SourceMedia*.java
             tests/*
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '24'
+      - name: Install locked source adapter dependencies
+        run: npm ci --prefix tools/source-adapters --ignore-scripts --no-audit --no-fund
       - name: Verify application behavior before network diagnosis
         run: node --test tests/*.test.mjs
 
