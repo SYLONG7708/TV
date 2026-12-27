@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T06:47:11.502Z",
+  "checkedAt": "2026-12-27T12:56:19.384Z",
   "inputs": {
     "catalogPath": "D:\\a\\TV\\TV\\docs\\data\\iphone-vod-catalog.json",
     "livePath": "D:\\a\\TV\\TV\\docs\\data\\live-channels.json"
@@ -7,17 +7,17 @@
   "summary": {
     "sources": {
       "total": 91,
-      "ok": 73,
-      "failed": 18
+      "ok": 74,
+      "failed": 17
     },
     "posters": {
-      "total": 81,
-      "ok": 70,
-      "titleOk": 81,
-      "posterOk": 81,
-      "playOk": 71,
-      "qualityOk": 70,
-      "failed": 11
+      "total": 11,
+      "ok": 11,
+      "titleOk": 11,
+      "posterOk": 11,
+      "playOk": 11,
+      "qualityOk": 11,
+      "failed": 0
     },
     "live": {
       "total": 123,
@@ -31,16 +31,29 @@
   "failed": [
     {
       "kind": "source",
-      "id": "all-on-demand-sources-小鸡资源-https-api-xiaojizy-live-provide-vod-46",
-      "name": "小鸡资源｜追劇",
+      "id": "all-on-demand-sources-豆豆资源-https-api-douapi-cc-api-php-provide-vod-55",
+      "name": "豆豆资源｜追劇",
       "type": 1,
-      "url": "https://api.xiaojizy.live/provide/vod/",
+      "url": "https://api.douapi.cc/api.php/provide/vod/",
       "indexed": true,
       "adult": true,
       "ok": false,
       "status": 200,
-      "elapsedMs": 901,
-      "error": "ac=list returned no source categories"
+      "elapsedMs": 3161,
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "kind": "source",
+      "id": "all-on-demand-sources-滴滴资源-https-api-ddapi-cc-api-php-provide-vod-56",
+      "name": "滴滴资源｜追劇",
+      "type": 1,
+      "url": "https://api.ddapi.cc/api.php/provide/vod/",
+      "indexed": true,
+      "adult": true,
+      "ok": false,
+      "status": 200,
+      "elapsedMs": 2535,
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
       "kind": "source",
@@ -65,21 +78,8 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 83,
+      "elapsedMs": 63,
       "error": "spider api=Failed to parse URL from csp_XYQHiker; ext=206"
-    },
-    {
-      "kind": "source",
-      "id": "all-on-demand-sources-爱奇艺-https-iqiyizyapi-com-api-php-provide-vod-1",
-      "name": "爱奇艺｜追劇",
-      "type": 1,
-      "url": "https://iqiyizyapi.com/api.php/provide/vod/",
-      "indexed": true,
-      "adult": false,
-      "ok": false,
-      "status": 0,
-      "elapsedMs": 8001,
-      "error": "The operation was aborted due to timeout"
     },
     {
       "kind": "source",
@@ -91,7 +91,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 448,
+      "elapsedMs": 491,
       "error": "spider api=Failed to parse URL from csp_XBPQ; ext=206"
     },
     {
@@ -104,21 +104,8 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 80,
+      "elapsedMs": 72,
       "error": "spider api=Failed to parse URL from csp_XYQHiker; ext=206"
-    },
-    {
-      "kind": "source",
-      "id": "all-on-demand-sources-猫眼资源-https-api-maoyanapi-top-api-php-provide-vod-7",
-      "name": "猫眼资源｜追劇",
-      "type": 1,
-      "url": "https://api.maoyanapi.top/api.php/provide/vod/",
-      "indexed": true,
-      "adult": false,
-      "ok": false,
-      "status": 500,
-      "elapsedMs": 751,
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
       "kind": "source",
@@ -130,7 +117,7 @@
       "adult": true,
       "ok": false,
       "status": 0,
-      "elapsedMs": 72,
+      "elapsedMs": 15,
       "error": "fetch failed"
     },
     {
@@ -169,7 +156,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 90,
+      "elapsedMs": 51,
       "error": "fetch failed"
     },
     {
@@ -182,8 +169,8 @@
       "adult": true,
       "ok": false,
       "status": 200,
-      "elapsedMs": 735,
-      "error": "Unexpected token '<', \"<!-- 72402\"... is not valid JSON"
+      "elapsedMs": 519,
+      "error": "Unexpected token '<', \"<!-- 48059\"... is not valid JSON"
     },
     {
       "kind": "source",
@@ -195,8 +182,8 @@
       "adult": true,
       "ok": false,
       "status": 200,
-      "elapsedMs": 625,
-      "error": "Unexpected token '<', \"<!-- 31025\"... is not valid JSON"
+      "elapsedMs": 515,
+      "error": "Unexpected token '<', \"<!-- 32185\"... is not valid JSON"
     },
     {
       "kind": "source",
@@ -208,7 +195,7 @@
       "adult": false,
       "ok": false,
       "status": 403,
-      "elapsedMs": 202,
+      "elapsedMs": 83,
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
@@ -221,7 +208,7 @@
       "adult": false,
       "ok": false,
       "status": 403,
-      "elapsedMs": 47,
+      "elapsedMs": 58,
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
@@ -234,7 +221,7 @@
       "adult": false,
       "ok": false,
       "status": 403,
-      "elapsedMs": 51,
+      "elapsedMs": 116,
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
@@ -247,7 +234,7 @@
       "adult": true,
       "ok": false,
       "status": 502,
-      "elapsedMs": 435,
+      "elapsedMs": 456,
       "error": "Unexpected token '<', \"<html>\r\n<h\"... is not valid JSON"
     },
     {
@@ -260,239 +247,8 @@
       "adult": true,
       "ok": false,
       "status": 0,
-      "elapsedMs": 2379,
+      "elapsedMs": 3036,
       "error": "fetch failed"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112576-1",
-      "name": "听见你的爱",
-      "type": "series",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261224-1/55ebaf5d349909f8b036d5cb4810e2e0.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 668,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112840-1",
-      "name": "洗冤除暴大提刑",
-      "type": "movie",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/31ed45bd6f0909e5b7c74d6a52747957.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 451,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-72872-1",
-      "name": "我家娘子竟然是女帝",
-      "type": "anime",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20250309-1/709bc8f99be55114e9ff6c6697e12f5e.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 430,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112836-1",
-      "name": "神医下山-鼎镇八方",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/10db3c5cebe8b4247efc935eac49ae7b.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 419,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112835-1",
-      "name": "别惹我-真离婚你全家都得慌",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/ca836cdf40fb5d453781c69c78c1f153.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 425,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112825-1",
-      "name": "真理玩家 AI",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/9cb8f1c99623814e9df68d50cbd02c07.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 392,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112822-1",
-      "name": "手握系统回村当渔夫 AI",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/9ff742a9beee0334635a413205de3876.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 411,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-79226-1",
-      "name": "声色的犬马",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20250905-1/1e62a2c2acbd82c7f3f6da6e82612d2f.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 405,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-81429-1",
-      "name": "欲姬少女",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20251001-1/c84ce5c4e096c72f1ba5628bf87f8398.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": false,
-      "qualityLabel": "354p",
-      "maxHeight": 354,
-      "maxBandwidth": 906000,
-      "variants": 1,
-      "ok": false,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 425,
-      "error": "play quality probe failed"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-81428-1",
-      "name": "淫行",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20251001-1/df222a74fb27a315a1a80b6bbf2c933b.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 405,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-111537-1",
-      "name": "干一票大的",
-      "type": "movie",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261208-1/5e6334492a576f5450df90fa94a7cd2a.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 421,
-      "error": "The operation was aborted due to timeout"
     }
   ],
   "rows": [
@@ -519,7 +275,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 273,
+      "elapsedMs": 250,
       "error": ""
     },
     {
@@ -532,7 +288,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 860,
+      "elapsedMs": 848,
       "error": ""
     },
     {
@@ -545,7 +301,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 848,
+      "elapsedMs": 810,
       "error": ""
     },
     {
@@ -558,7 +314,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 384,
+      "elapsedMs": 177,
       "error": ""
     },
     {
@@ -571,7 +327,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 882,
+      "elapsedMs": 891,
       "error": ""
     },
     {
@@ -584,7 +340,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 339,
+      "elapsedMs": 375,
       "error": ""
     },
     {
@@ -597,7 +353,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 279,
+      "elapsedMs": 303,
       "error": ""
     },
     {
@@ -610,7 +366,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 957,
+      "elapsedMs": 1812,
       "error": ""
     },
     {
@@ -623,7 +379,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 348,
+      "elapsedMs": 428,
       "error": ""
     },
     {
@@ -636,7 +392,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 136,
+      "elapsedMs": 275,
       "error": ""
     },
     {
@@ -649,7 +405,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 297,
+      "elapsedMs": 942,
       "error": ""
     },
     {
@@ -662,7 +418,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 207,
+      "elapsedMs": 220,
       "error": ""
     },
     {
@@ -675,7 +431,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 485,
+      "elapsedMs": 548,
       "error": ""
     },
     {
@@ -688,7 +444,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 230,
+      "elapsedMs": 256,
       "error": ""
     },
     {
@@ -701,7 +457,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 165,
+      "elapsedMs": 154,
       "error": ""
     },
     {
@@ -714,7 +470,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 146,
+      "elapsedMs": 221,
       "error": ""
     },
     {
@@ -727,7 +483,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 456,
+      "elapsedMs": 707,
       "error": ""
     },
     {
@@ -740,7 +496,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 154,
+      "elapsedMs": 319,
       "error": ""
     },
     {
@@ -753,7 +509,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 110,
+      "elapsedMs": 180,
       "error": ""
     },
     {
@@ -766,7 +522,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 100,
+      "elapsedMs": 215,
       "error": ""
     },
     {
@@ -779,7 +535,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 318,
+      "elapsedMs": 380,
       "error": ""
     },
     {
@@ -792,7 +548,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 980,
+      "elapsedMs": 1388,
       "error": ""
     },
     {
@@ -805,7 +561,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 821,
+      "elapsedMs": 929,
       "error": ""
     },
     {
@@ -818,7 +574,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 223,
+      "elapsedMs": 241,
       "error": ""
     },
     {
@@ -831,7 +587,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 294,
+      "elapsedMs": 259,
       "error": ""
     },
     {
@@ -844,7 +600,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 466,
+      "elapsedMs": 641,
       "error": ""
     },
     {
@@ -857,7 +613,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 228,
+      "elapsedMs": 149,
       "error": ""
     },
     {
@@ -870,7 +626,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 210,
+      "elapsedMs": 308,
       "error": ""
     },
     {
@@ -883,7 +639,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 73,
+      "elapsedMs": 109,
       "error": ""
     },
     {
@@ -896,7 +652,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 261,
+      "elapsedMs": 291,
       "error": ""
     },
     {
@@ -909,7 +665,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 241,
+      "elapsedMs": 255,
       "error": ""
     },
     {
@@ -922,7 +678,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 329,
+      "elapsedMs": 334,
       "error": ""
     },
     {
@@ -935,7 +691,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 191,
+      "elapsedMs": 680,
       "error": ""
     },
     {
@@ -948,7 +704,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 137,
+      "elapsedMs": 229,
       "error": ""
     },
     {
@@ -961,7 +717,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 571,
+      "elapsedMs": 637,
       "error": ""
     },
     {
@@ -974,7 +730,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 131,
+      "elapsedMs": 309,
       "error": ""
     },
     {
@@ -985,10 +741,10 @@
       "url": "https://api.xiaojizy.live/provide/vod/",
       "indexed": true,
       "adult": true,
-      "ok": false,
+      "ok": true,
       "status": 200,
-      "elapsedMs": 901,
-      "error": "ac=list returned no source categories"
+      "elapsedMs": 1054,
+      "error": ""
     },
     {
       "kind": "source",
@@ -1000,7 +756,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 110,
+      "elapsedMs": 151,
       "error": ""
     },
     {
@@ -1013,7 +769,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 413,
+      "elapsedMs": 475,
       "error": ""
     },
     {
@@ -1026,7 +782,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 135,
+      "elapsedMs": 169,
       "error": ""
     },
     {
@@ -1039,7 +795,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 287,
+      "elapsedMs": 1008,
       "error": ""
     },
     {
@@ -1052,7 +808,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 949,
+      "elapsedMs": 1389,
       "error": ""
     },
     {
@@ -1065,7 +821,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 384,
+      "elapsedMs": 375,
       "error": ""
     },
     {
@@ -1076,10 +832,10 @@
       "url": "https://api.douapi.cc/api.php/provide/vod/",
       "indexed": true,
       "adult": true,
-      "ok": true,
+      "ok": false,
       "status": 200,
-      "elapsedMs": 159,
-      "error": ""
+      "elapsedMs": 3161,
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
       "kind": "source",
@@ -1089,10 +845,10 @@
       "url": "https://api.ddapi.cc/api.php/provide/vod/",
       "indexed": true,
       "adult": true,
-      "ok": true,
+      "ok": false,
       "status": 200,
-      "elapsedMs": 154,
-      "error": ""
+      "elapsedMs": 2535,
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
       "kind": "source",
@@ -1104,7 +860,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 921,
+      "elapsedMs": 873,
       "error": ""
     },
     {
@@ -1117,7 +873,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 172,
+      "elapsedMs": 167,
       "error": ""
     },
     {
@@ -1130,7 +886,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 508,
+      "elapsedMs": 619,
       "error": ""
     },
     {
@@ -1143,7 +899,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 352,
+      "elapsedMs": 372,
       "error": ""
     },
     {
@@ -1156,7 +912,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 52,
+      "elapsedMs": 68,
       "error": ""
     },
     {
@@ -1169,7 +925,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1001,
+      "elapsedMs": 1086,
       "error": ""
     },
     {
@@ -1182,7 +938,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 209,
+      "elapsedMs": 287,
       "error": ""
     },
     {
@@ -1195,7 +951,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 258,
+      "elapsedMs": 224,
       "error": ""
     },
     {
@@ -1208,7 +964,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 428,
+      "elapsedMs": 559,
       "error": ""
     },
     {
@@ -1221,7 +977,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 258,
+      "elapsedMs": 299,
       "error": ""
     },
     {
@@ -1234,7 +990,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1246,
+      "elapsedMs": 1335,
       "error": ""
     },
     {
@@ -1247,7 +1003,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 3467,
+      "elapsedMs": 794,
       "error": ""
     },
     {
@@ -1260,7 +1016,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1316,
+      "elapsedMs": 1040,
       "error": ""
     },
     {
@@ -1273,7 +1029,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 345,
+      "elapsedMs": 176,
       "error": ""
     },
     {
@@ -1286,7 +1042,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1088,
+      "elapsedMs": 856,
       "error": ""
     },
     {
@@ -1299,7 +1055,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 381,
+      "elapsedMs": 548,
       "error": ""
     },
     {
@@ -1312,7 +1068,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1170,
+      "elapsedMs": 1284,
       "error": ""
     },
     {
@@ -1325,7 +1081,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 273,
+      "elapsedMs": 314,
       "error": ""
     },
     {
@@ -1338,7 +1094,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 228,
+      "elapsedMs": 264,
       "error": ""
     },
     {
@@ -1351,7 +1107,98 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 550,
+      "elapsedMs": 584,
+      "error": ""
+    },
+    {
+      "kind": "source",
+      "id": "all-on-demand-sources-豪华资源-https-pz-v88-qzz-io-url-https-hhzyapi-com-api-php-provide-vod-26",
+      "name": "豪华资源｜追劇",
+      "type": 1,
+      "url": "https://pz.v88.qzz.io/?url=https://hhzyapi.com/api.php/provide/vod",
+      "indexed": true,
+      "adult": false,
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 280,
+      "error": ""
+    },
+    {
+      "kind": "source",
+      "id": "all-on-demand-sources-如意资源-https-pz-v88-qzz-io-url-https-cj-rycjapi-com-api-php-provide-vod-25",
+      "name": "如意资源｜追劇",
+      "type": 1,
+      "url": "https://pz.v88.qzz.io/?url=https://cj.rycjapi.com/api.php/provide/vod",
+      "indexed": true,
+      "adult": false,
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 1320,
+      "error": ""
+    },
+    {
+      "kind": "source",
+      "id": "all-on-demand-sources-金鹰点播-https-jinyingzy-com-api-php-provide-vod-19",
+      "name": "金鹰点播｜追劇",
+      "type": 1,
+      "url": "https://jinyingzy.com/api.php/provide/vod/",
+      "indexed": true,
+      "adult": false,
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 294,
+      "error": ""
+    },
+    {
+      "kind": "source",
+      "id": "all-on-demand-sources-美少女-https-www-msnii-com-api-json-php-64",
+      "name": "美少女｜追劇",
+      "type": 1,
+      "url": "https://www.msnii.com/api/json.php",
+      "indexed": true,
+      "adult": true,
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 433,
+      "error": ""
+    },
+    {
+      "kind": "source",
+      "id": "all-on-demand-sources-黄avzy-https-www-pgxdy-com-api-json-php-65",
+      "name": "黄AVZY｜追劇",
+      "type": 1,
+      "url": "https://www.pgxdy.com/api/json.php",
+      "indexed": true,
+      "adult": true,
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 765,
+      "error": ""
+    },
+    {
+      "kind": "source",
+      "id": "all-on-demand-sources-白嫖资源-https-www-kxgav-com-api-json-php-66",
+      "name": "白嫖资源｜追劇",
+      "type": 1,
+      "url": "https://www.kxgav.com/api/json.php",
+      "indexed": true,
+      "adult": true,
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 884,
+      "error": ""
+    },
+    {
+      "kind": "source",
+      "id": "all-on-demand-sources-爱奇艺-https-iqiyizyapi-com-api-php-provide-vod-1",
+      "name": "爱奇艺｜追劇",
+      "type": 1,
+      "url": "https://iqiyizyapi.com/api.php/provide/vod/",
+      "indexed": true,
+      "adult": false,
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 1892,
       "error": ""
     },
     {
@@ -1377,99 +1224,8 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 83,
+      "elapsedMs": 63,
       "error": "spider api=Failed to parse URL from csp_XYQHiker; ext=206"
-    },
-    {
-      "kind": "source",
-      "id": "all-on-demand-sources-豪华资源-https-pz-v88-qzz-io-url-https-hhzyapi-com-api-php-provide-vod-26",
-      "name": "豪华资源｜追劇",
-      "type": 1,
-      "url": "https://pz.v88.qzz.io/?url=https://hhzyapi.com/api.php/provide/vod",
-      "indexed": true,
-      "adult": false,
-      "ok": true,
-      "status": 200,
-      "elapsedMs": 306,
-      "error": ""
-    },
-    {
-      "kind": "source",
-      "id": "all-on-demand-sources-如意资源-https-pz-v88-qzz-io-url-https-cj-rycjapi-com-api-php-provide-vod-25",
-      "name": "如意资源｜追劇",
-      "type": 1,
-      "url": "https://pz.v88.qzz.io/?url=https://cj.rycjapi.com/api.php/provide/vod",
-      "indexed": true,
-      "adult": false,
-      "ok": true,
-      "status": 200,
-      "elapsedMs": 436,
-      "error": ""
-    },
-    {
-      "kind": "source",
-      "id": "all-on-demand-sources-金鹰点播-https-jinyingzy-com-api-php-provide-vod-19",
-      "name": "金鹰点播｜追劇",
-      "type": 1,
-      "url": "https://jinyingzy.com/api.php/provide/vod/",
-      "indexed": true,
-      "adult": false,
-      "ok": true,
-      "status": 200,
-      "elapsedMs": 137,
-      "error": ""
-    },
-    {
-      "kind": "source",
-      "id": "all-on-demand-sources-美少女-https-www-msnii-com-api-json-php-64",
-      "name": "美少女｜追劇",
-      "type": 1,
-      "url": "https://www.msnii.com/api/json.php",
-      "indexed": true,
-      "adult": true,
-      "ok": true,
-      "status": 200,
-      "elapsedMs": 286,
-      "error": ""
-    },
-    {
-      "kind": "source",
-      "id": "all-on-demand-sources-黄avzy-https-www-pgxdy-com-api-json-php-65",
-      "name": "黄AVZY｜追劇",
-      "type": 1,
-      "url": "https://www.pgxdy.com/api/json.php",
-      "indexed": true,
-      "adult": true,
-      "ok": true,
-      "status": 200,
-      "elapsedMs": 469,
-      "error": ""
-    },
-    {
-      "kind": "source",
-      "id": "all-on-demand-sources-白嫖资源-https-www-kxgav-com-api-json-php-66",
-      "name": "白嫖资源｜追劇",
-      "type": 1,
-      "url": "https://www.kxgav.com/api/json.php",
-      "indexed": true,
-      "adult": true,
-      "ok": true,
-      "status": 200,
-      "elapsedMs": 271,
-      "error": ""
-    },
-    {
-      "kind": "source",
-      "id": "all-on-demand-sources-爱奇艺-https-iqiyizyapi-com-api-php-provide-vod-1",
-      "name": "爱奇艺｜追劇",
-      "type": 1,
-      "url": "https://iqiyizyapi.com/api.php/provide/vod/",
-      "indexed": true,
-      "adult": false,
-      "ok": false,
-      "status": 0,
-      "elapsedMs": 8001,
-      "error": "The operation was aborted due to timeout"
     },
     {
       "kind": "source",
@@ -1481,7 +1237,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 448,
+      "elapsedMs": 491,
       "error": "spider api=Failed to parse URL from csp_XBPQ; ext=206"
     },
     {
@@ -1494,7 +1250,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 80,
+      "elapsedMs": 72,
       "error": "spider api=Failed to parse URL from csp_XYQHiker; ext=206"
     },
     {
@@ -1505,10 +1261,10 @@
       "url": "https://api.maoyanapi.top/api.php/provide/vod/",
       "indexed": true,
       "adult": false,
-      "ok": false,
-      "status": 500,
-      "elapsedMs": 751,
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 725,
+      "error": ""
     },
     {
       "kind": "source",
@@ -1520,7 +1276,7 @@
       "adult": false,
       "ok": true,
       "status": 206,
-      "elapsedMs": 215,
+      "elapsedMs": 3482,
       "error": ""
     },
     {
@@ -1533,7 +1289,7 @@
       "adult": true,
       "ok": false,
       "status": 0,
-      "elapsedMs": 72,
+      "elapsedMs": 15,
       "error": "fetch failed"
     },
     {
@@ -1572,7 +1328,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 90,
+      "elapsedMs": 51,
       "error": "fetch failed"
     },
     {
@@ -1585,7 +1341,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 998,
+      "elapsedMs": 1038,
       "error": ""
     },
     {
@@ -1598,8 +1354,8 @@
       "adult": true,
       "ok": false,
       "status": 200,
-      "elapsedMs": 735,
-      "error": "Unexpected token '<', \"<!-- 72402\"... is not valid JSON"
+      "elapsedMs": 519,
+      "error": "Unexpected token '<', \"<!-- 48059\"... is not valid JSON"
     },
     {
       "kind": "source",
@@ -1611,8 +1367,8 @@
       "adult": true,
       "ok": false,
       "status": 200,
-      "elapsedMs": 625,
-      "error": "Unexpected token '<', \"<!-- 31025\"... is not valid JSON"
+      "elapsedMs": 515,
+      "error": "Unexpected token '<', \"<!-- 32185\"... is not valid JSON"
     },
     {
       "kind": "source",
@@ -1624,7 +1380,7 @@
       "adult": false,
       "ok": false,
       "status": 403,
-      "elapsedMs": 202,
+      "elapsedMs": 83,
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
@@ -1637,7 +1393,7 @@
       "adult": false,
       "ok": false,
       "status": 403,
-      "elapsedMs": 47,
+      "elapsedMs": 58,
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
@@ -1650,7 +1406,7 @@
       "adult": false,
       "ok": false,
       "status": 403,
-      "elapsedMs": 51,
+      "elapsedMs": 116,
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
@@ -1663,7 +1419,7 @@
       "adult": true,
       "ok": false,
       "status": 502,
-      "elapsedMs": 435,
+      "elapsedMs": 456,
       "error": "Unexpected token '<', \"<html>\r\n<h\"... is not valid JSON"
     },
     {
@@ -1676,7 +1432,7 @@
       "adult": true,
       "ok": false,
       "status": 0,
-      "elapsedMs": 2379,
+      "elapsedMs": 3036,
       "error": "fetch failed"
     },
     {
@@ -1697,7 +1453,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 200,
-      "elapsedMs": 364,
+      "elapsedMs": 303,
       "error": ""
     },
     {
@@ -1718,7 +1474,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 200,
-      "elapsedMs": 347,
+      "elapsedMs": 299,
       "error": ""
     },
     {
@@ -1739,7 +1495,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 367,
+      "elapsedMs": 335,
       "error": ""
     },
     {
@@ -1760,7 +1516,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 343,
+      "elapsedMs": 314,
       "error": ""
     },
     {
@@ -1781,7 +1537,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 374,
+      "elapsedMs": 309,
       "error": ""
     },
     {
@@ -1802,7 +1558,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 356,
+      "elapsedMs": 302,
       "error": ""
     },
     {
@@ -1823,7 +1579,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 350,
+      "elapsedMs": 328,
       "error": ""
     },
     {
@@ -1844,7 +1600,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 369,
+      "elapsedMs": 314,
       "error": ""
     },
     {
@@ -1865,7 +1621,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 381,
+      "elapsedMs": 303,
       "error": ""
     },
     {
@@ -1886,7 +1642,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 376,
+      "elapsedMs": 328,
       "error": ""
     },
     {
@@ -1907,1477 +1663,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 385,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112575-1",
-      "name": "紫色大丽花",
-      "type": "series",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261224-1/0f81fc8ddc8bf5e20cc8e0f06fff4bf1.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "808p",
-      "maxHeight": 808,
-      "maxBandwidth": 787000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 661,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112576-1",
-      "name": "听见你的爱",
-      "type": "series",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261224-1/55ebaf5d349909f8b036d5cb4810e2e0.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 668,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112659-1",
-      "name": "和平精英：加油特种兵！",
-      "type": "series",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261225-1/f153d7bdb7b6560d470e76832ad51374.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 1533000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 656,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-111725-1",
-      "name": "北派笔记第二季",
-      "type": "series",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261211-1/73aff152df6adfd9217ee31cf10a4549.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "818p",
-      "maxHeight": 818,
-      "maxBandwidth": 1097000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 655,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-107019-1",
-      "name": "学生会也有洞！",
-      "type": "anime",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261004-1/3c7a9d45378b1d58ff39cd7145056664.webp",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 1073000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 780,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-97271-1",
-      "name": "笑动剧场2026",
-      "type": "variety",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20260514-1/9a968350d45ebf7ab5f8209d886bfde6.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 1208000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 659,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112709-1",
-      "name": "向野的我们",
-      "type": "variety",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261225-1/0f17577f69a20fae37716f0a6500d57b.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 1691000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 645,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112842-1",
-      "name": "万相之王",
-      "type": "anime",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/693014d8834b71cae0ee6770f4cc2665.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "800p",
-      "maxHeight": 800,
-      "maxBandwidth": 2183000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 414,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-97132-1",
-      "name": "群英会2026",
-      "type": "variety",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20260512-1/77a77d21175ad144108e74c4a42e94bb.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 1086000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 395,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112841-1",
-      "name": "请原地结婚",
-      "type": "variety",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/6ea96df8915fe3ab0f73a4d0b2fa38e1.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 1089000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 398,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112666-1",
-      "name": "两个她",
-      "type": "series",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261225-1/4b5deddac4a8eb4e6bfedada8fec7d25.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "800p",
-      "maxHeight": 800,
-      "maxBandwidth": 1147000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 405,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-97209-1",
-      "name": "金牌调解2026",
-      "type": "variety",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20260513-1/7581bf94a2225276e27a009e27646e81.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 706000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 397,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112532-1",
-      "name": "今天好好吃",
-      "type": "variety",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261223-1/e43b780fecac34ce8b131015dd59b7aa.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 1721000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 409,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-97337-1",
-      "name": "欢乐集结号2026",
-      "type": "variety",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20260515-1/969644d049347742d8ad8d69ee488b4b.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 2201000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 515,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-72884-1",
-      "name": "只有我能用召唤术",
-      "type": "anime",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20250309-1/e32d68f7b56d0df464e4b57da203c3f2.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "720p",
-      "maxHeight": 720,
-      "maxBandwidth": 1073000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 504,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112840-1",
-      "name": "洗冤除暴大提刑",
-      "type": "movie",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/31ed45bd6f0909e5b7c74d6a52747957.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 451,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-64921-1",
-      "name": "武神主宰",
-      "type": "anime",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20240930-1/f73dc0a342f08926f1c3f5b97f9d4ba1.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 2118000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 452,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-111932-1",
-      "name": "乌托的幻境",
-      "type": "anime",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261214-1/eb024dfec21286a1142be4b9bde472a8.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "904p",
-      "maxHeight": 904,
-      "maxBandwidth": 1316000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 431,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-72872-1",
-      "name": "我家娘子竟然是女帝",
-      "type": "anime",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20250309-1/709bc8f99be55114e9ff6c6697e12f5e.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 430,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-72980-1",
-      "name": "我带超市穿到古代养丞相",
-      "type": "anime",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20250314-1/34973b66a9e912c6175391aa31d1c079.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "720p",
-      "maxHeight": 720,
-      "maxBandwidth": 1393000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 408,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112839-1",
-      "name": "班主任姐姐她专治不服",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/2cdb36db4e58b1c5a808cd5ffa53db88.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1280p",
-      "maxHeight": 1280,
-      "maxBandwidth": 666000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 410,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112838-1",
-      "name": "下山挖井3",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/6516d6008c62b2781c852aaf7ea7df78.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1280p",
-      "maxHeight": 1280,
-      "maxBandwidth": 786000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 404,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112837-1",
-      "name": "老祖等到99岁-系统终于通信号",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/8c11aa587ff90768131b137ee09d7d50.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1280p",
-      "maxHeight": 1280,
-      "maxBandwidth": 765000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 420,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112836-1",
-      "name": "神医下山-鼎镇八方",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/10db3c5cebe8b4247efc935eac49ae7b.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 419,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112835-1",
-      "name": "别惹我-真离婚你全家都得慌",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/ca836cdf40fb5d453781c69c78c1f153.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 425,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112834-1",
-      "name": "穿进游戏后我成了最强牛马",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/1ab97af7e29a961a782c252bfd84696c.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1280p",
-      "maxHeight": 1280,
-      "maxBandwidth": 698000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 400,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112833-1",
-      "name": "那个男人太无敌",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/baa28b666505fa5822608d5e1d0f310c.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1280p",
-      "maxHeight": 1280,
-      "maxBandwidth": 708000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 399,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112832-1",
-      "name": "我逆袭而上-成为龙皇",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/2b5b1474080bc6d4045aa60e11bcad48.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1280p",
-      "maxHeight": 1280,
-      "maxBandwidth": 647000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 398,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112831-1",
-      "name": "谁也别想让我赔一分钱 AI",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/7365503c438d71c3319c48567ca222d2.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1280p",
-      "maxHeight": 1280,
-      "maxBandwidth": 668000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 423,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112830-1",
-      "name": "异界邪少 AI",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/ac4079b92a1c7fd005f249e10e403cad.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1280p",
-      "maxHeight": 1280,
-      "maxBandwidth": 755000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 415,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112829-1",
-      "name": "天降毒妃-退婚后我碰瓷了战神王爷 漫剧",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/0b12248797d7d37b8cfa2cf0822dce33.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1280p",
-      "maxHeight": 1280,
-      "maxBandwidth": 676000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 432,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112828-1",
-      "name": "我的夫君是上古真神 漫剧",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/ca37f39333fe12185e069ede7c9c34db.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1280p",
-      "maxHeight": 1280,
-      "maxBandwidth": 811000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 426,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112827-1",
-      "name": "大帝起步-我的宗门横扫万古 AI",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/e0f63a807547750f8695bcb6c88d3a94.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1280p",
-      "maxHeight": 1280,
-      "maxBandwidth": 902000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 420,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112826-1",
-      "name": "你们刻苦修炼，那我专心养爹 AI",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/4e08f116d1b4e62e47b5e32dd5223ede.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1280p",
-      "maxHeight": 1280,
-      "maxBandwidth": 1265000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 419,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112825-1",
-      "name": "真理玩家 AI",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/9cb8f1c99623814e9df68d50cbd02c07.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 392,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112824-1",
-      "name": "红楼：什么朝廷鹰犬，我来当逆神 AI",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/fa56936fc6e93808d064e7b9acefc466.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1280p",
-      "maxHeight": 1280,
-      "maxBandwidth": 1102000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 409,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112823-1",
-      "name": "萧府弃女，竟是玄学顶流门主 AI",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/72a58347f928fe1f05f395e238b57826.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1280p",
-      "maxHeight": 1280,
-      "maxBandwidth": 919000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 400,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112822-1",
-      "name": "手握系统回村当渔夫 AI",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/9ff742a9beee0334635a413205de3876.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 411,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112821-1",
-      "name": "卖艺拉二胡，修为自动拉满 AI",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/f67a1137bfc58ca17c1021e5f5714cb9.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1280p",
-      "maxHeight": 1280,
-      "maxBandwidth": 1103000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 405,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112820-1",
-      "name": "穿越荒年，我成了东北猎人王 AI",
-      "type": "short",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261227-1/408599ad050756bf8fa9784efba4f0f9.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1280p",
-      "maxHeight": 1280,
-      "maxBandwidth": 1107000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 423,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-90799-1",
-      "name": "世界中心",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20260206-1/1c4a8d32d34c1904ef487bbbaff961b4.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "720p",
-      "maxHeight": 720,
-      "maxBandwidth": 2525000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 411,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-90798-1",
-      "name": "三千年的渴望",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20260206-1/6f2d6a8107501af5d95f1453cb2ae649.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 2864000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 389,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-90797-1",
-      "name": "人皮高跟鞋",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20260206-1/d0bfd87178f9797cb8f14a4b94850719.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 5039000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 397,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-90634-1",
-      "name": "初夜洞房档案",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20260204-1/ba957369d863e3ed5b8e087c9ec7da57.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "680p",
-      "maxHeight": 680,
-      "maxBandwidth": 2338000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 428,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-90636-1",
-      "name": "人间炼狱之淫间道",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20260204-1/6a5edb5fb580497e1a8f346a72067392.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "672p",
-      "maxHeight": 672,
-      "maxBandwidth": 1648000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 394,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-90635-1",
-      "name": "激烈的竞争",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20260204-1/5a545fa08658bcdd0d5f5a6c6747cf0e.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 3756000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 432,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-10947-1",
-      "name": "五十度黑",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20231129-6/0348605a95b85b4f35609dfc93e7a485.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 1819000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 406,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-79226-1",
-      "name": "声色的犬马",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20250905-1/1e62a2c2acbd82c7f3f6da6e82612d2f.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 405,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-13160-1",
-      "name": "密爱",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20231206-1/656e52d3702528aae67afd8e73d045c2.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 5129000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 432,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-13467-1",
-      "name": "烈性摔跤",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20231129-3/aab27db189f4ca0cd63ecb399ff1f73e.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 3620000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 427,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-10972-1",
-      "name": "兽性新人类2失忆性行为",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20260119-1/ba7305ab511457c3856c46a6212dfa65.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 4854000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 404,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-11298-1",
-      "name": "空中塞车1999",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20231204-1/3c0112e6cc9f0162c99dbe74282b2944.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "812p",
-      "maxHeight": 812,
-      "maxBandwidth": 980000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 406,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-14575-1",
-      "name": "正牌韋小寶之奉旨溝女",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20231129-2/6d309ce893a1cb9ab971f429c38baf5a.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 1107000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 430,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-10696-1",
-      "name": "可疑的服务员",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20231129-6/8ff25147c7f186c67deb3a7b8fba2f98.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "540p",
-      "maxHeight": 540,
-      "maxBandwidth": 2745000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 393,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-81429-1",
-      "name": "欲姬少女",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20251001-1/c84ce5c4e096c72f1ba5628bf87f8398.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": false,
-      "qualityLabel": "354p",
-      "maxHeight": 354,
-      "maxBandwidth": 906000,
-      "variants": 1,
-      "ok": false,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 425,
-      "error": "play quality probe failed"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-81428-1",
-      "name": "淫行",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20251001-1/df222a74fb27a315a1a80b6bbf2c933b.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 405,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-81427-1",
-      "name": "淫荡的女巫",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20251001-1/d090f75f04dbc703fb1de2354707d97a.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "536p",
-      "maxHeight": 536,
-      "maxBandwidth": 2672000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 405,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-81426-1",
-      "name": "医生",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20251001-1/8641163472da89012327a6ee6bb88787.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "646p",
-      "maxHeight": 646,
-      "maxBandwidth": 1596000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 423,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-81425-1",
-      "name": "艳舞女郎",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20251001-1/2cc9fe05aa0ba6863c765111144f6b6e.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "540p",
-      "maxHeight": 540,
-      "maxBandwidth": 1094000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 406,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-13261-1",
-      "name": "性之教典48式",
-      "type": "adult",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20231129-4/310df0d14111112789c7ac205536936c.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "560p",
-      "maxHeight": 560,
-      "maxBandwidth": 1737000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 402,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112640-1",
-      "name": "无名火之歃血同盟粤语",
-      "type": "movie",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261225-1/3ede964d8512d85384d31f88ec72a7a9.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "800p",
-      "maxHeight": 800,
-      "maxBandwidth": 1030000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 400,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112639-1",
-      "name": "无名火之歃血同盟国语",
-      "type": "movie",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261225-1/cc64c500ec8672bf50e03dbb35b46213.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "800p",
-      "maxHeight": 800,
-      "maxBandwidth": 1031000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 409,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112559-1",
-      "name": "山海异兽录",
-      "type": "movie",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261223-1/f359c6171e7c31a2a4e2fe13811ae85b.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "824p",
-      "maxHeight": 824,
-      "maxBandwidth": 1135000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 409,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112420-1",
-      "name": "飞鲨",
-      "type": "movie",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261221-1/0d2f52b43e6cd334ff8636da3d44fee5.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "816p",
-      "maxHeight": 816,
-      "maxBandwidth": 1158000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 416,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-112139-1",
-      "name": "复仇者联盟5",
-      "type": "movie",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261217-1/c6d2f2e37f32838bb2a9bacd05d4980e.webp",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 2558000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 523,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-111813-1",
-      "name": "特种兵王之机械战警",
-      "type": "movie",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261213-1/5bfb5a15d9a5926fa5609000d5c6b80d.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "816p",
-      "maxHeight": 816,
-      "maxBandwidth": 1186000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 411,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-111537-1",
-      "name": "干一票大的",
-      "type": "movie",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261208-1/5e6334492a576f5450df90fa94a7cd2a.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": false,
-      "qualityOk": false,
-      "qualityLabel": "",
-      "maxHeight": 0,
-      "maxBandwidth": 0,
-      "variants": 0,
-      "ok": false,
-      "status": 206,
-      "playStatus": 0,
-      "elapsedMs": 421,
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-111123-1",
-      "name": "蛇窝",
-      "type": "movie",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261203-1/1080612db0d4c1f9b1d3d899433a48c8.jpg",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "800p",
-      "maxHeight": 800,
-      "maxBandwidth": 1130000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 417,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-110439-1",
-      "name": "街头霸王2026",
-      "type": "movie",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261122-1/3f1a972ab35fea9f683b0b9acbae34a6.webp",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 5194000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 522,
-      "error": ""
-    },
-    {
-      "kind": "poster",
-      "id": "all-on-demand-sources-cj-360资源-https-360zy-com-api-php-provide-vod-84-110380-1",
-      "name": "替补悍警",
-      "type": "movie",
-      "url": "https://www.imgzy360.com:7788/upload/vod/20261121-1/b7a2bc46483dca8712d4ec2c2ac41365.webp",
-      "sourceName": "360丨短剧｜追劇",
-      "titleOk": true,
-      "posterOk": true,
-      "playOk": true,
-      "qualityOk": true,
-      "qualityLabel": "1080p",
-      "maxHeight": 1080,
-      "maxBandwidth": 1603000,
-      "variants": 1,
-      "ok": true,
-      "status": 206,
-      "playStatus": 200,
-      "elapsedMs": 529,
+      "elapsedMs": 319,
       "error": ""
     },
     {
@@ -3394,7 +1680,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 130,
+      "elapsedMs": 248,
       "error": ""
     },
     {
@@ -3411,7 +1697,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 135,
+      "elapsedMs": 205,
       "error": ""
     },
     {
@@ -3428,7 +1714,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 135,
+      "elapsedMs": 264,
       "error": ""
     },
     {
@@ -3445,7 +1731,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 134,
+      "elapsedMs": 182,
       "error": ""
     },
     {
@@ -3462,7 +1748,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 130,
+      "elapsedMs": 177,
       "error": ""
     },
     {
@@ -3479,7 +1765,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 137,
+      "elapsedMs": 201,
       "error": ""
     },
     {
@@ -3496,7 +1782,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 148,
+      "elapsedMs": 185,
       "error": ""
     },
     {
@@ -3513,7 +1799,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 125,
+      "elapsedMs": 190,
       "error": ""
     },
     {
@@ -3530,7 +1816,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 121,
+      "elapsedMs": 200,
       "error": ""
     },
     {
@@ -3547,7 +1833,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 145,
+      "elapsedMs": 204,
       "error": ""
     },
     {
@@ -3564,7 +1850,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 137,
+      "elapsedMs": 190,
       "error": ""
     },
     {
@@ -3581,7 +1867,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 139,
+      "elapsedMs": 206,
       "error": ""
     },
     {
@@ -3598,7 +1884,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 96,
+      "elapsedMs": 102,
       "error": ""
     },
     {
@@ -3615,7 +1901,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 90,
+      "elapsedMs": 372,
       "error": ""
     },
     {
@@ -3632,7 +1918,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 99,
+      "elapsedMs": 117,
       "error": ""
     },
     {
@@ -3649,7 +1935,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 101,
+      "elapsedMs": 95,
       "error": ""
     },
     {
@@ -3666,7 +1952,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 94,
+      "elapsedMs": 159,
       "error": ""
     },
     {
@@ -3683,7 +1969,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 87,
+      "elapsedMs": 95,
       "error": ""
     },
     {
@@ -3700,7 +1986,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 96,
+      "elapsedMs": 102,
       "error": ""
     },
     {
@@ -3717,7 +2003,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 101,
+      "elapsedMs": 113,
       "error": ""
     },
     {
@@ -3734,7 +2020,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 93,
+      "elapsedMs": 88,
       "error": ""
     },
     {
@@ -3751,7 +2037,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 82,
+      "elapsedMs": 135,
       "error": ""
     },
     {
@@ -3768,7 +2054,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 83,
+      "elapsedMs": 77,
       "error": ""
     },
     {
@@ -3785,7 +2071,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 88,
+      "elapsedMs": 132,
       "error": ""
     },
     {
@@ -3802,7 +2088,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 89,
+      "elapsedMs": 157,
       "error": ""
     },
     {
@@ -3819,7 +2105,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 101,
+      "elapsedMs": 112,
       "error": ""
     },
     {
@@ -3836,7 +2122,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 89,
+      "elapsedMs": 106,
       "error": ""
     },
     {
@@ -3853,7 +2139,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 100,
+      "elapsedMs": 93,
       "error": ""
     },
     {
@@ -3870,7 +2156,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 96,
+      "elapsedMs": 111,
       "error": ""
     },
     {
@@ -3887,7 +2173,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 127,
+      "elapsedMs": 121,
       "error": ""
     },
     {
@@ -3904,7 +2190,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 95,
+      "elapsedMs": 107,
       "error": ""
     },
     {
@@ -3921,7 +2207,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 94,
+      "elapsedMs": 117,
       "error": ""
     },
     {
@@ -3938,7 +2224,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 173,
+      "elapsedMs": 130,
       "error": ""
     },
     {
@@ -3972,7 +2258,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 82,
+      "elapsedMs": 95,
       "error": ""
     },
     {
@@ -3989,7 +2275,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 86,
+      "elapsedMs": 194,
       "error": ""
     },
     {
@@ -4006,7 +2292,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 102,
+      "elapsedMs": 163,
       "error": ""
     },
     {
@@ -4023,7 +2309,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 110,
+      "elapsedMs": 149,
       "error": ""
     },
     {
@@ -4040,7 +2326,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 102,
+      "elapsedMs": 176,
       "error": ""
     },
     {
@@ -4057,7 +2343,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 110,
+      "elapsedMs": 138,
       "error": ""
     },
     {
@@ -4074,7 +2360,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 96,
+      "elapsedMs": 131,
       "error": ""
     },
     {
@@ -4091,7 +2377,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 97,
+      "elapsedMs": 91,
       "error": ""
     },
     {
@@ -4108,7 +2394,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 84,
+      "elapsedMs": 117,
       "error": ""
     },
     {
@@ -4125,7 +2411,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 88,
+      "elapsedMs": 105,
       "error": ""
     },
     {
@@ -4142,7 +2428,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 74,
+      "elapsedMs": 118,
       "error": ""
     },
     {
@@ -4159,7 +2445,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 114,
+      "elapsedMs": 136,
       "error": ""
     },
     {
@@ -4176,7 +2462,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 84,
+      "elapsedMs": 136,
       "error": ""
     },
     {
@@ -4193,7 +2479,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 114,
+      "elapsedMs": 139,
       "error": ""
     },
     {
@@ -4210,7 +2496,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 100,
+      "elapsedMs": 121,
       "error": ""
     },
     {
@@ -4227,7 +2513,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 102,
+      "elapsedMs": 105,
       "error": ""
     },
     {
@@ -4244,7 +2530,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 85,
+      "elapsedMs": 125,
       "error": ""
     },
     {
@@ -4261,7 +2547,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 110,
+      "elapsedMs": 104,
       "error": ""
     },
     {
@@ -4278,7 +2564,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 88,
+      "elapsedMs": 118,
       "error": ""
     },
     {
@@ -4295,7 +2581,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 91,
+      "elapsedMs": 136,
       "error": ""
     },
     {
@@ -4312,7 +2598,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 100,
+      "elapsedMs": 127,
       "error": ""
     },
     {
@@ -4329,7 +2615,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 91,
+      "elapsedMs": 115,
       "error": ""
     },
     {
@@ -4346,7 +2632,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 78,
+      "elapsedMs": 79,
       "error": ""
     },
     {
@@ -4363,7 +2649,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 74,
+      "elapsedMs": 107,
       "error": ""
     },
     {
@@ -4380,7 +2666,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 107,
+      "elapsedMs": 109,
       "error": ""
     },
     {
@@ -4397,7 +2683,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 99,
+      "elapsedMs": 118,
       "error": ""
     },
     {
@@ -4414,7 +2700,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 90,
+      "elapsedMs": 117,
       "error": ""
     },
     {
@@ -4431,7 +2717,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 92,
+      "elapsedMs": 169,
       "error": ""
     },
     {
@@ -4448,7 +2734,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 71,
+      "elapsedMs": 121,
       "error": ""
     },
     {
@@ -4465,7 +2751,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 86,
+      "elapsedMs": 121,
       "error": ""
     },
     {
@@ -4482,7 +2768,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 102,
+      "elapsedMs": 111,
       "error": ""
     },
     {
@@ -4499,7 +2785,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 98,
+      "elapsedMs": 111,
       "error": ""
     },
     {
@@ -4516,7 +2802,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 108,
+      "elapsedMs": 125,
       "error": ""
     },
     {
@@ -4533,7 +2819,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 92,
+      "elapsedMs": 187,
       "error": ""
     },
     {
@@ -4550,7 +2836,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 92,
+      "elapsedMs": 119,
       "error": ""
     },
     {
@@ -4567,7 +2853,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 115,
+      "elapsedMs": 175,
       "error": ""
     },
     {
@@ -4584,7 +2870,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 66,
+      "elapsedMs": 112,
       "error": ""
     },
     {
@@ -4601,7 +2887,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 101,
+      "elapsedMs": 132,
       "error": ""
     },
     {
@@ -4618,7 +2904,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 84,
+      "elapsedMs": 118,
       "error": ""
     },
     {
@@ -4635,7 +2921,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 114,
+      "elapsedMs": 84,
       "error": ""
     },
     {
@@ -4652,7 +2938,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 93,
+      "elapsedMs": 104,
       "error": ""
     },
     {
@@ -4669,7 +2955,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 88,
+      "elapsedMs": 87,
       "error": ""
     },
     {
@@ -4686,7 +2972,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 104,
+      "elapsedMs": 156,
       "error": ""
     },
     {
@@ -4703,7 +2989,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 85,
+      "elapsedMs": 98,
       "error": ""
     },
     {
@@ -4720,7 +3006,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 86,
+      "elapsedMs": 88,
       "error": ""
     },
     {
@@ -4737,7 +3023,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 87,
+      "elapsedMs": 121,
       "error": ""
     },
     {
@@ -4754,7 +3040,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 85,
+      "elapsedMs": 147,
       "error": ""
     },
     {
@@ -4771,7 +3057,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 80,
+      "elapsedMs": 133,
       "error": ""
     },
     {
@@ -4788,7 +3074,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 80,
+      "elapsedMs": 116,
       "error": ""
     },
     {
@@ -4805,7 +3091,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 98,
+      "elapsedMs": 99,
       "error": ""
     },
     {
@@ -4822,7 +3108,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 112,
+      "elapsedMs": 107,
       "error": ""
     },
     {
@@ -4839,7 +3125,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 102,
+      "elapsedMs": 107,
       "error": ""
     },
     {
@@ -4856,7 +3142,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 77,
+      "elapsedMs": 145,
       "error": ""
     },
     {
@@ -4873,7 +3159,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 108,
+      "elapsedMs": 92,
       "error": ""
     },
     {
@@ -4890,7 +3176,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 87,
+      "elapsedMs": 95,
       "error": ""
     },
     {
@@ -4907,7 +3193,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 100,
+      "elapsedMs": 91,
       "error": ""
     },
     {
@@ -4924,7 +3210,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 97,
+      "elapsedMs": 98,
       "error": ""
     },
     {
@@ -4941,7 +3227,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 93,
+      "elapsedMs": 127,
       "error": ""
     },
     {
@@ -4958,7 +3244,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 96,
+      "elapsedMs": 115,
       "error": ""
     },
     {
@@ -4975,7 +3261,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 82,
+      "elapsedMs": 198,
       "error": ""
     },
     {
@@ -4992,7 +3278,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 83,
+      "elapsedMs": 127,
       "error": ""
     },
     {
@@ -5009,7 +3295,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 104,
+      "elapsedMs": 93,
       "error": ""
     },
     {
@@ -5026,7 +3312,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 121,
+      "elapsedMs": 97,
       "error": ""
     },
     {
@@ -5043,7 +3329,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 87,
+      "elapsedMs": 110,
       "error": ""
     },
     {
@@ -5060,7 +3346,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 94,
+      "elapsedMs": 159,
       "error": ""
     },
     {
@@ -5077,7 +3363,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 93,
+      "elapsedMs": 104,
       "error": ""
     },
     {
@@ -5094,7 +3380,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 110,
+      "elapsedMs": 113,
       "error": ""
     },
     {
@@ -5111,7 +3397,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 93,
+      "elapsedMs": 121,
       "error": ""
     },
     {
@@ -5128,7 +3414,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 88,
+      "elapsedMs": 141,
       "error": ""
     },
     {
@@ -5145,7 +3431,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 92,
+      "elapsedMs": 102,
       "error": ""
     },
     {
@@ -5162,7 +3448,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 82,
+      "elapsedMs": 126,
       "error": ""
     },
     {
@@ -5179,7 +3465,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 79,
+      "elapsedMs": 145,
       "error": ""
     },
     {
@@ -5196,7 +3482,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 89,
+      "elapsedMs": 166,
       "error": ""
     },
     {
@@ -5213,7 +3499,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 194,
+      "elapsedMs": 108,
       "error": ""
     },
     {
@@ -5230,7 +3516,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 143,
+      "elapsedMs": 141,
       "error": ""
     },
     {
@@ -5247,7 +3533,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 290,
+      "elapsedMs": 103,
       "error": ""
     },
     {
@@ -5264,7 +3550,7 @@
       "maxBandwidth": 6221313,
       "variants": 10,
       "status": 200,
-      "elapsedMs": 159,
+      "elapsedMs": 95,
       "error": ""
     },
     {
@@ -5281,7 +3567,7 @@
       "maxBandwidth": 6221313,
       "variants": 10,
       "status": 200,
-      "elapsedMs": 438,
+      "elapsedMs": 182,
       "error": ""
     },
     {
@@ -5298,7 +3584,7 @@
       "maxBandwidth": 6221313,
       "variants": 10,
       "status": 200,
-      "elapsedMs": 139,
+      "elapsedMs": 241,
       "error": ""
     },
     {
@@ -5315,7 +3601,7 @@
       "maxBandwidth": 6221313,
       "variants": 10,
       "status": 200,
-      "elapsedMs": 878,
+      "elapsedMs": 420,
       "error": ""
     },
     {
@@ -5332,7 +3618,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 430,
+      "elapsedMs": 596,
       "error": ""
     },
     {
@@ -5349,7 +3635,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 174,
+      "elapsedMs": 120,
       "error": ""
     },
     {
@@ -5366,7 +3652,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 95,
+      "elapsedMs": 208,
       "error": ""
     },
     {
@@ -5383,7 +3669,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 262,
+      "elapsedMs": 190,
       "error": ""
     },
     {
@@ -5400,7 +3686,7 @@
       "maxBandwidth": 4540800,
       "variants": 4,
       "status": 200,
-      "elapsedMs": 428,
+      "elapsedMs": 705,
       "error": ""
     },
     {
@@ -5417,7 +3703,7 @@
       "maxBandwidth": 7003216,
       "variants": 3,
       "status": 200,
-      "elapsedMs": 646,
+      "elapsedMs": 1105,
       "error": ""
     },
     {
@@ -5434,7 +3720,7 @@
       "maxBandwidth": 3256000,
       "variants": 4,
       "status": 200,
-      "elapsedMs": 1324,
+      "elapsedMs": 1576,
       "error": ""
     },
     {
@@ -5451,7 +3737,7 @@
       "maxBandwidth": 3256000,
       "variants": 4,
       "status": 200,
-      "elapsedMs": 574,
+      "elapsedMs": 523,
       "error": ""
     },
     {
@@ -5468,7 +3754,7 @@
       "maxBandwidth": 11545600,
       "variants": 5,
       "status": 200,
-      "elapsedMs": 674,
+      "elapsedMs": 986,
       "error": ""
     }
   ]
