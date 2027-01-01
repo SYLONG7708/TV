@@ -7,7 +7,9 @@ export function startupVariants(episode) {
   // large 1080p/4K initial range on a tethered car connection. Other genuine
   // variants remain selectable and available for automatic fallback.
   const preferred = variants.filter(row => Number(row.height) > 0 && Number(row.height) <= 720).sort((a, b) => b.height - a.height)[0] || variants[0];
-  return [preferred, ...variants.filter(row => row.url !== preferred.url)];
+  const rows = [preferred, ...variants.filter(row => row.url !== preferred.url)];
+  if (/^https:\/\//i.test(episode?.url || '') && !rows.some(row => row.url === episode.url)) rows.push({ url: episode.url });
+  return rows;
 }
 export function signalKey(value) {
   let url;
@@ -62,6 +64,10 @@ export function createSignalPriority({ storage, now = Date.now } = {}) {
   try { history = JSON.parse(storage?.getItem(SIGNAL_HISTORY_KEY) || '{}'); } catch {}
   if (!history || typeof history !== 'object' || Array.isArray(history)) history = {};
   let cloud = { signals: {}, sources: {} };
+  const recentOrigins = new Map();
+  function originOf(row) {
+    try { return new URL(row.url || row.sampleUrl).origin; } catch { return ''; }
+  }
   function persist() {
     history = Object.fromEntries(Object.entries(history).filter(([, row]) => row && now() - row.updated < 7 * 864e5)
       .sort((a, b) => b[1].updated - a[1].updated).slice(0, 300));
@@ -70,6 +76,12 @@ export function createSignalPriority({ storage, now = Date.now } = {}) {
   function record(candidate, event, detail = {}) {
     const key = signalKey(candidate.embedUrl || candidate.url);
     if (!key) return;
+    const origin = !candidate.embedUrl && originOf(candidate);
+    if (origin && (event === 'playing' || event === 'unreachable')) {
+      if (recentOrigins.size >= 100) recentOrigins.delete(recentOrigins.keys().next().value);
+      recentOrigins.set(origin, { at: now(), ok: event === 'playing' });
+    }
+    if (event === 'unreachable') event = 'failure';
     const row = history[key] || { successes: 0, failures: 0, stalls: 0 };
     if (event === 'playing') {
       row.successes++; row.lastSuccess = now(); row.failures = 0;
@@ -84,17 +96,19 @@ export function createSignalPriority({ storage, now = Date.now } = {}) {
     cloud = Number.isFinite(age) && age >= -300000 && age < 36 * 36e5 ? report : { signals: {}, sources: {} };
   }
   function evidence(candidate) {
-    const key = signalKey(candidate.embedUrl || candidate.url);
+    const key = signalKey(candidate.embedUrl || candidate.url || candidate.sampleUrl);
     return { local: history[key] || {}, remote: cloud.signals?.[key] || {}, source: cloud.sources?.[candidate.sourceId] || {} };
   }
   function score(candidate) {
     const { local, remote, source } = evidence(candidate);
     let value = candidate.embedUrl ? -20 : 0;
-    if (now() - (local.lastSuccess || 0) < 2 * 864e5) {
+    const recent = recentOrigins.get(originOf(candidate));
+    if (recent && now() - recent.at < 5 * 60e3) value += recent.ok ? 24 : -70;
+    if (local.lastSuccess && now() - local.lastSuccess < 2 * 864e5) {
       value += 100 - Math.min(30, Number(local.startupMs || 0) / 400);
       value += Math.min(6, Number(local.height || 0) / 360);
     }
-    if (now() - (local.lastFailure || 0) < 10 * 60e3) value -= 150 + Math.min(3, local.failures || 0) * 20;
+    if (local.lastFailure && local.lastFailure >= (local.lastSuccess || 0) && now() - local.lastFailure < 10 * 60e3) value -= 150 + Math.min(3, local.failures || 0) * 20;
     if (now() - (local.lastStall || 0) < 60 * 60e3) value -= Math.min(30, (local.stalls || 0) * 5);
     if (remote.verified === true) value += 35 - Math.min(20, Number(remote.elapsedMs || 0) / 500);
     if (remote.status === 'failed') value -= 60;
@@ -106,7 +120,8 @@ export function createSignalPriority({ storage, now = Date.now } = {}) {
   function rank(candidates) {
     const seen = new Set();
     return candidates.filter(candidate => {
-      const key = signalKey(candidate.embedUrl || candidate.url);
+      // Keep distinct items even when they share a first episode or hash.
+      const key = candidate.embedUrl || candidate.url;
       const id = key || `item:${candidate.itemId || candidate.id || ''}`;
       if (seen.has(id)) return false;
       seen.add(id); return true;

@@ -29,7 +29,7 @@ export function subtitleToVtt(text) {
 function readStored(storage, key, fallback) {
   try { return JSON.parse(storage?.getItem(key) || 'null') || fallback; } catch { return fallback; }
 }
-export function createPlayerController({ video, frame, panel, controls, status, hint, getHls = () => window.Hls, onEpisode = () => {}, onFailure = () => {}, onEvidence = () => {}, onRetry, onIntent = () => {}, storage }) {
+export function createPlayerController({ video, frame, panel, controls, status, hint, getHls = () => window.Hls, onEpisode = () => {}, onFailure = () => {}, onSlow = () => {}, hasStandby = () => false, onEvidence = () => {}, onRetry, onIntent = () => {}, storage }) {
   try { storage ??= window.localStorage; } catch { storage = null; }
   const $ = id => panel.querySelector(`#${id}`);
   const settings = { volume: 1, muted: false, rate: 1, remember: false, ...readStored(storage, PLAYER_SETTINGS_KEY, {}) };
@@ -38,6 +38,8 @@ export function createPlayerController({ video, frame, panel, controls, status, 
   let hls = null, entry = null, generation = 0, readyTimer = null, recoveryTimer = null;
   let recoveries = 0, mediaRecoveries = 0, localTrack = null, localUrl = '', subtitleChoice = 'off';
   let pendingSeek = 0, lastSave = 0, dragging = false, fatal = false;
+  let seekStarted = null, rateBeforeLoad = 1, selectedLevel = -1, lastHeight = 0;
+  let stalls = 0, firstFrameMs = 0, warmTimer = null;
   let startedAt = 0, hasStarted = false, userPaused = false, stallTimer = null, youtube = null;
   let lastMediaTime = -1, lastProgressAt = 0, stableProgress = 0, evidenceSent = false, lastGoodPosition = 0;
   const blueM = createBlueMLiveResolver({ bridge: window.CarBridge, events: window });
@@ -51,7 +53,7 @@ export function createPlayerController({ video, frame, panel, controls, status, 
   const isDirect = () => Boolean(entry && !entry.embedUrl);
   const isCurrent = token => Boolean(entry && generation === token);
   function saveProgress() {
-    if (!settings.remember || !entry?.key || !isDirect() || !Number.isFinite(video.duration)) return;
+    if (!settings.remember || !entry?.key || !isDirect() || !Number.isFinite(video.duration) || !hasStarted || pendingSeek) return;
     const rows = readStored(storage, PLAYER_PROGRESS_KEY, {});
     if (video.currentTime > 5 && video.duration - video.currentTime > 8) rows[entry.key] = { time: video.currentTime, updated: Date.now() };
     else delete rows[entry.key];
@@ -63,7 +65,7 @@ export function createPlayerController({ video, frame, panel, controls, status, 
     localUrl = '';
   }
   function stop(preserveBlueM = false,preserveSource = false) {
-    saveProgress(); generation++;
+    clearTimeout(warmTimer); saveProgress(); generation++; seekStarted = null; selectedLevel = -1;
     if (preserveBlueM !== true) { blueMOperation?.close(); blueMOperation = null; blueMUrl = ''; }
     if (!preserveSource) { sourceOperation?.close();sourceOperation=null;sourceUrl=''; }
     clearTimeout(stallTimer); stallTimer = null;
@@ -101,7 +103,7 @@ export function createPlayerController({ video, frame, panel, controls, status, 
     const levels = hls?.levels || [];
     const variants = !hls ? entry.variants || [] : [];
     const qualityRows = levels.length ? [[-1, '自動（依網路調整）'], ...levels.map((level, i) => [i, `${level.height ? level.height + 'p' : '畫質 ' + (i + 1)}${level.bitrate ? ` · ${(level.bitrate / 1e6).toFixed(1)} Mbps` : ''}`])] : variants.length ? variants.map((v, i) => [`mp4:${i}`, v.label || `${v.height}p`]) : [[-1, '由片源／裝置決定']];
-    fill($('playerQuality'), qualityRows, variants.length ? `mp4:${Math.max(0, variants.findIndex(v => v.url === entry.url))}` : hls?.autoLevelEnabled !== false ? -1 : hls.currentLevel);
+    fill($('playerQuality'), qualityRows, variants.length ? `mp4:${Math.max(0, variants.findIndex(v => v.url === entry.url))}` : selectedLevel);
     $('playerQuality').disabled = Math.max(levels.length, variants.length) < 2;
     const audio = hls?.audioTracks || Array.from(video.audioTracks || []);
     fill($('playerAudio'), audio.length ? audio.map((track, i) => [i, track.name || track.label || track.lang || track.language || `音軌 ${i + 1}`]) : [[-1, '片源預設音軌']], hls ? hls.audioTrack : Math.max(0, audio.findIndex(track => track.enabled)));
@@ -139,7 +141,7 @@ export function createPlayerController({ video, frame, panel, controls, status, 
     if (!isDirect()) return false;
     const target = seekTarget(time, video.seekable, video.duration);
     let applied = false;
-    if (target !== null) { try { clearTimeout(stallTimer);stallTimer=null;lastProgressAt=performance.now();video.currentTime = target; lastGoodPosition = target; applied = true; } catch { say('此片源暫時無法跳轉，請稍後再試。'); } }
+    if (target !== null) { try { clearTimeout(stallTimer);stallTimer=null;lastProgressAt=performance.now();video.currentTime = target; lastGoodPosition = target; lastMediaTime = -1; applied = true; } catch { say('此片源暫時無法跳轉，請稍後再試。'); } }
     syncTransport();
     return applied;
   }
@@ -156,7 +158,7 @@ export function createPlayerController({ video, frame, panel, controls, status, 
   }
   function fail(message, detail = {}) {
     if (!entry || fatal || (userPaused && !detail.allowPaused)) return;
-    fatal = true; say(message); $('playerRetry').hidden = false;
+    clearTimeout(warmTimer); fatal = true; say(message); $('playerRetry').hidden = false;
     clearTimeout(readyTimer); clearTimeout(recoveryTimer);
     clearTimeout(stallTimer);
     hls?.stopLoad();
@@ -186,7 +188,9 @@ export function createPlayerController({ video, frame, panel, controls, status, 
   function observedPlaying(height = video.videoHeight) {
     if (!entry) return;
     clearTimeout(readyTimer); clearTimeout(stallTimer); userPaused = false; onIntent('play');
-    hasStarted = true;
+    clearTimeout(warmTimer);
+    if (!hasStarted) firstFrameMs = Math.round(performance.now() - startedAt);
+    hasStarted = true; lastProgressAt = performance.now();
     fatal = false; $('playerRetry').hidden = true; say(entry.backend === 'blue-m' ? '藍色 M 內播・播放中' : '播放中');
   }
   function ensureYouTube() {
@@ -208,6 +212,7 @@ export function createPlayerController({ video, frame, panel, controls, status, 
     startedAt = performance.now(); hasStarted = false; userPaused = !autoplay;
     lastProgressAt = startedAt; lastMediaTime = -1; stableProgress = 0; evidenceSent = false; lastGoodPosition = resumeTime || 0;
     subtitleChoice = 'off'; pendingSeek = resumeTime || 0; dragging = false;
+    firstFrameMs = 0; stalls = 0; lastHeight = 0; rateBeforeLoad = settings.rate;
     document.getElementById('playerResolution').textContent = '';
     if (!pendingSeek && settings.remember && entry.key) pendingSeek = Number(readStored(storage, PLAYER_PROGRESS_KEY, {})[entry.key]?.time) || 0;
     controls.hidden = Boolean(entry.embedUrl); hint.hidden = !entry.embedUrl;
@@ -270,21 +275,28 @@ export function createPlayerController({ video, frame, panel, controls, status, 
       return;
     }
     $('playerRetry').hidden = true; $('playerRemember').checked = Boolean(settings.remember);
-    video.volume = settings.volume; video.muted = Boolean(settings.muted); video.playbackRate = settings.rate;
+    video.volume = settings.volume; video.muted = Boolean(settings.muted);
+    video.defaultPlaybackRate = rateBeforeLoad; video.playbackRate = rateBeforeLoad;
     video.preservesPitch = true;
     $('playerPip').disabled = !(document.pictureInPictureEnabled && video.requestPictureInPicture);
     $('playerFullscreen').disabled = false;
     say(entry.backend === 'blue-m' ? '正在連接藍色 M 內播串流…' : '正在連線至片源…');
     const Hls = getHls();
     if (/\.m3u8(?:$|\?)/i.test(entry.url) && Hls?.isSupported?.()) {
-      hls = new Hls({ lowLatencyMode: false, liveDurationInfinity: true, enableWorker: true, backBufferLength: 15, maxBufferLength: 20, maxMaxBufferLength: 40, maxBufferSize: 32 * 1024 * 1024, manifestLoadingTimeOut: 6000, manifestLoadingMaxRetry: 1, fragLoadingTimeOut: 8000, fragLoadingMaxRetry: 1, abrEwmaDefaultEstimate: 1500000, capLevelToPlayerSize: true });
+      hls = new Hls({
+        lowLatencyMode: false, liveDurationInfinity: true, enableWorker: true,
+        startPosition: pendingSeek > 0 && entry.originalItem ? pendingSeek : -1,
+        backBufferLength: 15, maxBufferLength: 24, maxMaxBufferLength: 45, maxBufferSize: 32 * 1024 * 1024,
+        manifestLoadingTimeOut: 5500, manifestLoadingMaxRetry: 1, fragLoadingTimeOut: 10000, fragLoadingMaxRetry: 1,
+        abrEwmaDefaultEstimate: 1500000, capLevelToPlayerSize: true, capLevelOnFPSDrop: true,
+      });
       const engine = hls;
       for (const event of ['MANIFEST_PARSED', 'LEVEL_SWITCHED', 'AUDIO_TRACKS_UPDATED', 'AUDIO_TRACK_SWITCHED', 'SUBTITLE_TRACKS_UPDATED']) {
         if (Hls.Events[event]) engine.on(Hls.Events[event], () => { if (isCurrent(token)) { syncTracks(); syncTransport(); } });
       }
       engine.subtitleDisplay = false;
       engine.on(Hls.Events.ERROR, (_event, data) => {
-        if (!isCurrent(token) || !data.fatal) return;
+        if (!isCurrent(token) || fatal || !data.fatal) return;
         if (data.type === Hls.ErrorTypes.MEDIA_ERROR && mediaRecoveries++ < 1) {
           say('正在恢復影音解碼…'); engine.recoverMediaError();
         } else if (data.type === Hls.ErrorTypes.NETWORK_ERROR && recoveries < 1
@@ -301,12 +313,23 @@ export function createPlayerController({ video, frame, panel, controls, status, 
     } else if (/\.m3u8(?:$|\?)/i.test(entry.url) && !video.canPlayType('application/vnd.apple.mpegurl')) {
       fail('此裝置尚未載入 HLS 播放支援，請重新連線或重新整理。');
     } else video.src = entry.url;
+    if (!fatal && autoplay && entry.originalItem) {
+      warmTimer = setTimeout(() => {
+        if (isCurrent(token) && !hasStarted && !userPaused && !fatal) onSlow(entry);
+      }, 3500);
+    }
     if (!fatal && autoplay) readyTimer = setTimeout(() => {
       if (!isCurrent(token) || hasStarted || userPaused) return;
       if(entry.backend==='source-media'){
         say('正在取得影片資料，請稍候…');
         readyTimer=setTimeout(()=>{if(isCurrent(token)&&!hasStarted&&!userPaused)fail('片源啟播逾時，正在檢查其他訊號。');},17000);
-      }else if (entry.canFallback) fail('片源啟播逾時，正在檢查其他訊號。');
+      } else if (entry.originalItem && !hasStandby(entry)) {
+        // Unchecked catalog rows are not proof of a second working transport.
+        say('首段影片載入較慢，正在檢查同集備援…');
+        readyTimer = setTimeout(() => {
+          if (isCurrent(token) && !hasStarted && !userPaused) fail('片源讀取逾時，正在切換同集訊號。');
+        }, 10500);
+      } else if (entry.canFallback || hasStandby(entry)) fail('片源啟播逾時，正在檢查其他訊號。');
       else {
         // Do not abort the only viable connection just because it needs more
         // than nine seconds on a tethered network. It still has a hard limit.
@@ -318,7 +341,7 @@ export function createPlayerController({ video, frame, panel, controls, status, 
     if (!fatal && autoplay) void play();
   }
   const retry = () => {
-    if (!entry) return;
+    if (!entry) { onRetry?.(0); return; }
     const position = isDirect() ? Math.max(lastGoodPosition, pendingSeek, Number(video.currentTime) || 0) : 0;
     if (onRetry) onRetry(position); else open(entry, position);
   };
@@ -337,6 +360,7 @@ export function createPlayerController({ video, frame, panel, controls, status, 
       say('正在影視內重新連接同一個 YouTube 直播頻道…');
       return;
     }
+    if (isDirect() && entry.originalItem && hasStandby(entry)) { fail(message); return; }
     if (isDirect() && !entry.rebuilt) {
       const position = Math.max(lastGoodPosition, pendingSeek, Number(video.currentTime) || 0);
       onEvidence(entry, 'stall', { reason: 'rebuild-buffer' });
@@ -358,7 +382,11 @@ export function createPlayerController({ video, frame, panel, controls, status, 
     if (Math.abs(video.volume - desired) > 0.02) say('此裝置的音量由系統控制，請使用音量鍵。');
     syncTransport();
   });
-  $('playerSpeed').addEventListener('change', event => { video.playbackRate = clamp(event.target.value, 0.5, 2); });
+  $('playerSpeed').addEventListener('change', event => {
+    rateBeforeLoad = clamp(event.target.value, 0.5, 2);
+    video.defaultPlaybackRate = rateBeforeLoad;
+    video.playbackRate = rateBeforeLoad;
+  });
   $('playerBack').addEventListener('click', () => seek(video.currentTime - 10));
   $('playerForward').addEventListener('click', () => seek(video.currentTime + 10));
   $('playerLive').addEventListener('click', () => seek(hls?.liveSyncPosition));
@@ -368,7 +396,11 @@ export function createPlayerController({ video, frame, panel, controls, status, 
   $('playerPrevious').addEventListener('click', () => { if (entry?.index > 0) onEpisode(entry.index - 1); });
   $('playerNext').addEventListener('click', () => { if (entry?.index < (entry.episodes?.length || 0) - 1) onEpisode(entry.index + 1); });
   $('playerQuality').addEventListener('change', event => {
-    if (hls) { hls.currentLevel = Number(event.target.value); syncTracks(); return; }
+    if (hls) {
+      // Change at a fragment boundary instead of flushing the playing frame.
+      selectedLevel = Number(event.target.value);
+      hls.nextLevel = selectedLevel; syncTracks(); return;
+    }
     const match = /^mp4:(\d+)$/.exec(event.target.value), variant = match && entry?.variants?.[Number(match[1])];
     if (variant && variant.url !== entry.url) open({ ...entry, url: variant.url }, video.currentTime, !video.paused);
   });
@@ -402,28 +434,53 @@ export function createPlayerController({ video, frame, panel, controls, status, 
   });
   for (const event of ['play', 'pause', 'durationchange', 'loadedmetadata', 'progress', 'seeked']) video.addEventListener(event, syncTransport);
   video.addEventListener('volumechange', () => { if (isDirect()) { settings.volume = video.volume; settings.muted = video.muted; rememberSettings(); syncTransport(); } });
-  video.addEventListener('ratechange', () => { if (isDirect()) { settings.rate = video.playbackRate; rememberSettings(); syncTransport(); } });
+  video.addEventListener('ratechange', () => {
+    if (isDirect() && video.readyState > 0) {
+      rateBeforeLoad = settings.rate = video.playbackRate;
+      rememberSettings(); syncTransport();
+    }
+  });
+  video.addEventListener('seeking', () => {
+    if (!isDirect() || fatal) return;
+    seekStarted = performance.now(); lastMediaTime = -1; lastProgressAt = seekStarted;
+    if (Number.isFinite(video.currentTime)) lastGoodPosition = video.currentTime;
+  });
+  video.addEventListener('seeked', () => {
+    seekStarted = null; lastProgressAt = performance.now(); lastMediaTime = -1;
+    if (isDirect() && !fatal && Number.isFinite(video.currentTime)) lastGoodPosition = video.currentTime;
+  });
   function resumeWhenReady() {
     if (!isDirect()) return;
-    if (pendingSeek > 0 && Number.isFinite(video.duration) && seek(Math.min(pendingSeek, Math.max(0, video.duration - 8)))) pendingSeek = 0;
+    if (pendingSeek > 0 && Number.isFinite(video.duration) && video.duration > 0
+        && seek(Math.min(pendingSeek, Math.max(0, video.duration - 0.25)))) pendingSeek = 0;
     syncTracks();
   }
-  video.addEventListener('loadedmetadata', resumeWhenReady);
+  video.addEventListener('loadedmetadata', () => {
+    if (isDirect() && video.playbackRate !== rateBeforeLoad) video.playbackRate = rateBeforeLoad;
+    resumeWhenReady();
+  });
   video.addEventListener('durationchange', resumeWhenReady);
   video.addEventListener('canplay', () => { if (isDirect()) { resumeWhenReady(); syncTracks(); if (video.paused && !fatal) say('已暫停'); } });
-  video.addEventListener('playing', () => { if (isDirect()) observedPlaying(); });
+  video.addEventListener('playing', () => { if (isDirect() && !fatal && !video.paused) observedPlaying(); });
   video.addEventListener('pause', () => { if (isDirect() && !fatal && !video.ended && !video.error && video.readyState >= 2) { userPaused = hasStarted; if (userPaused) onIntent('pause'); clearTimeout(stallTimer); say('已暫停'); } saveProgress(); });
   video.addEventListener('waiting', () => {
     if (!isDirect() || fatal || userPaused) return;
     say('緩衝中…');
     if (hasStarted && !stallTimer) {
-      const token = generation;if(!video.seeking)onEvidence(entry, 'stall');
+      const token = generation;
+      if (!video.seeking) {
+        stalls++; onEvidence(entry, 'stall');
+        if (entry.originalItem) {
+          clearTimeout(warmTimer);
+          warmTimer = setTimeout(() => { if (isCurrent(token) && !userPaused && !fatal && video.readyState < 3) onSlow(entry); }, 1800);
+        }
+      }
       const wait=entry.backend==='source-media'?20000:6000;
       stallTimer = setTimeout(() => { stallTimer = null; if (isCurrent(token) && !userPaused && video.readyState < 3) stalled('片源持續緩衝，正在檢查其他訊號。'); }, wait);
     }
   });
   video.addEventListener('ended', () => { if (isDirect()) { say(entry.index < (entry.episodes?.length || 0) - 1 ? '本集播放完畢，可點選下一集。' : '播放完畢'); saveProgress(); } });
-  video.addEventListener('error', () => { if (isDirect()) fail('片源或影音格式暫時無法播放。請重新連線或切換訊號源。'); });
+  video.addEventListener('error', () => { if (isDirect() && video.error) fail('片源或影音格式暫時無法播放。請重新連線或切換訊號源。'); });
   video.addEventListener('resize', syncTracks);
   video.addEventListener('timeupdate', () => { syncTransport(); if (Date.now() - lastSave > 5000) { lastSave = Date.now(); saveProgress(); } });
   video.textTracks?.addEventListener('addtrack', syncTracks);
@@ -442,6 +499,11 @@ export function createPlayerController({ video, frame, panel, controls, status, 
     const time = youtube ? Number(youtube.getCurrentTime?.() || 0) : video.currentTime;
     const youtubeState = youtube?.getPlayerState?.();
     const now = performance.now(), delta = time - lastMediaTime;
+    if (isDirect() && video.seeking && seekStarted !== null && now - seekStarted >= 10000) {
+      seekStarted = null;
+      stalled('跳轉逾時，正在嘗試同集片源。'); return;
+    }
+    if (isDirect() && video.videoHeight > 0) lastHeight = video.videoHeight;
     if (lastMediaTime >= 0 && delta > 0.05 && delta < 5) {
       lastProgressAt = now;
       // A preroll may advance a clock while the iframe still reports -1.
@@ -450,12 +512,15 @@ export function createPlayerController({ video, frame, panel, controls, status, 
       else stableProgress = 0;
       if (isDirect()) lastGoodPosition = time;
       if (!evidenceSent && stableProgress >= 1 && (youtube || video.videoHeight > 0)) {
-        evidenceSent = true; onEvidence(entry, 'playing', { startupMs: Math.round(now - startedAt), height: video.videoHeight || 0 });
+        evidenceSent = true; onEvidence(entry, 'playing', { startupMs: firstFrameMs || Math.round(now - startedAt), height: video.videoHeight || 0 });
       }
       if (stableProgress >= 90) { entry.rebuilt = false; entry.youtubeReloaded = false; }
     } else if (delta >= 5 || delta < 0 || video.seeking) lastProgressAt = now;
     lastMediaTime = time;
     if (navigator.onLine === false) { fail('網路已中斷，等待連線恢復。'); return; }
+    if (!hasStarted && isDirect() && entry.originalItem && now - startedAt >= 8000 && hasStandby(entry)) {
+      fail('已找到同集備援，正在切換片源。'); return;
+    }
     const ended = youtube ? youtubeState === 0 : video.ended;
     if (entry.embedUrl && !hasStarted && now - startedAt >= 30000 && now - lastProgressAt >= 6000)
       stalled('官方播放器連線逾時，正在重新檢查同一頻道。');
@@ -484,7 +549,9 @@ export function createPlayerController({ video, frame, panel, controls, status, 
     const finite = value => Number.isFinite(Number(value)) ? Number(value) : 0;
     if (youtube) return { active: true, time: finite(youtube.getCurrentTime?.()), paused: youtube.getPlayerState?.() !== 1, youtubeState: youtube.getPlayerState?.() ?? -1 };
     return { active: true, backend: entry.backend || 'direct', time: finite(video.currentTime), paused: video.paused,
-      width: video.videoWidth, height: video.videoHeight, frames: finite(video.getVideoPlaybackQuality?.().totalVideoFrames ?? video.webkitDecodedFrameCount), ready: video.readyState, error: video.error?.code || 0 };
+      firstFrameMs, stalls, audioBytes: finite(video.webkitAudioDecodedByteCount),
+      droppedFrames: finite(video.getVideoPlaybackQuality?.().droppedVideoFrames), rate: finite(video.playbackRate),
+      width: video.videoWidth, height: video.videoHeight || lastHeight, frames: finite(video.getVideoPlaybackQuality?.().totalVideoFrames ?? video.webkitDecodedFrameCount), ready: video.readyState, error: video.error?.code || 0 };
   }
   return { open, close: stop, retry, seek, saveProgress, play, pause, snapshot };
 }

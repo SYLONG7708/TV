@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { mergeLegacySeeds } from './legacy-playback-repairs.mjs';
@@ -90,6 +91,18 @@ export async function buildPagesShell({ dataRoot, codeRoot, output, dataRevision
   if (!html.includes("const DATA_REVISION = 'gh-pages';")) throw new Error('Data revision marker missing');
   html = html.replace("const DATA_REVISION = 'gh-pages';", `const DATA_REVISION = '${dataRevision}';`);
   html = html.replace("const CODE_REVISION = 'local';", `const CODE_REVISION = '${codeRevision}';`);
+  // Keep Android's pinned engines on the Pages origin too. The upstream
+  // hashes remain authoritative. Source-only fixtures may omit these assets.
+  for (const file of ['hls.min.js', 'pako.min.js']) {
+    const relative = 'docs/assets/' + file;
+    if (!selected.has(relative)) continue;
+    const bytes = await fs.readFile(path.join(output, relative));
+    const integrity = 'sha384-' + createHash('sha384').update(bytes).digest('base64');
+    const tag = html.match(/<script src="https:\/\/cdn\.jsdelivr\.net\/npm\/[^"]+"[^>]*><\/script>/g)
+      ?.find(value => value.includes('/dist/' + file + '"'));
+    if (!tag || !tag.includes('integrity="' + integrity + '"')) throw new Error('Player library integrity mismatch for ' + file);
+    html = html.replace(tag, tag.replace(/src="[^"]+"/, 'src="../assets/' + file + '?v=' + codeRevision + '"'));
+  }
   // A cached module from an earlier deployment must not mix with a newly loaded player.
   html = html.replace(/(['"])\.\/([a-z0-9-]+\.(?:mjs|css))\1/g, (_all, quote, file) => `${quote}./${file}?v=${codeRevision}${quote}`);
   await fs.writeFile(htmlPath, updatePolicy(html).html, 'utf8');

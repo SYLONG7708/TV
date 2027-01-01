@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="Content-Security-Policy" data-oktv-csp content="default-src 'self'; script-src 'self' 'sha256-C+TCvdbHb/D1dxwAaIYNZ3AUWN7gpjTvM7p1hLQhyVs=' https://cdn.jsdelivr.net https://www.youtube.com; style-src 'self' 'sha256-espkF4pVwtnSOb5hvDumVNHfVQ/83x3JfrOf/xLJ5yY='; img-src 'self' data: https:; media-src 'self' blob: https:; connect-src 'self' https:; frame-src https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self' blob:; font-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'" />
+    <meta http-equiv="Content-Security-Policy" data-oktv-csp content="default-src 'self'; script-src 'self' 'sha256-1pAw3CrNnv5C4grtJ1Ut+9VWL15Iug8dmTXrLdW2SHg=' https://cdn.jsdelivr.net https://www.youtube.com; style-src 'self' 'sha256-espkF4pVwtnSOb5hvDumVNHfVQ/83x3JfrOf/xLJ5yY='; img-src 'self' data: https:; media-src 'self' blob: https:; connect-src 'self' https:; frame-src https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self' blob:; font-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
@@ -1108,7 +1108,7 @@
           <iframe id="playerFrame" class="player-frame hidden" title="直播播放器" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" sandbox="allow-scripts allow-same-origin allow-popups" referrerpolicy="strict-origin-when-cross-origin"></iframe>
           <button class="player-chrome-reveal" type="button" aria-label="顯示播放器控制"></button>
         </div>
-        <div class="player-status"><span id="playerStatus" role="status">等待播放</span><span class="player-resolution" id="playerResolution"></span><button class="player-window-button" id="playerRetry" type="button" hidden>重新連線</button></div>
+        <div class="player-status"><span id="playerStatus" role="status">等待播放</span><span class="player-resolution" id="playerResolution"></span><button class="player-window-button" id="playerRetry" type="button" hidden>重新連線</button><button class="player-window-button" id="playerOther" type="button" hidden></button></div>
         <p class="player-embed-hint" id="playerEmbedHint" hidden>放大後控制列會自動隱藏，點一下畫面即可顯示縮回及關閉按鈕。聲音、字幕與畫質請使用官方播放器內的控制，實際選項依頻道與裝置提供。</p>
         <div class="player-controls" id="playerControls" hidden>
           <div class="player-seek-row"><input id="playerSeek" aria-label="播放進度" type="range" min="0" max="0" step="0.1" value="0" disabled><span class="player-time" id="playerTime">00:00 / --:--</span></div>
@@ -1132,12 +1132,13 @@
     <script type="module" data-csp-hash>
       import { cleanTitle, titleQuality, workIdentity, sameDetailIdentity } from './title-quality.mjs';
       import { createPlayerController } from './player-controls.mjs';
-      import { sourcePlaybackUrl } from './source-media.mjs';
+      import { sourcePlaybackUrl, needsSourceMedia } from './source-media.mjs';
+      import { firstReady, inspectPlaylist, isPlaylist, createVodSelector } from './vod-selection.mjs';
       import { createPlayerPresentation } from './player-presentation.mjs';
       import { createSheetNavigation } from './sheet-navigation.mjs';
       import { createSafeStorage } from './safe-storage.mjs';
       import { PUBLIC_SOURCE_PREFIX, normalizePublicSources, mergePublicLive, publicHttpsUrl, liveChannelIdentity } from './public-sources.mjs';
-      import { createSignalPriority, matchingEpisodes, startupVariants, playbackTitle, samePlaybackWork, signalKey } from './signal-priority.mjs';
+      import { createSignalPriority, matchingEpisodes, startupVariants, playbackTitle, samePlaybackWork, signalKey, episodeIdentity } from './signal-priority.mjs';
       import { createAutomaticPlayback } from './automatic-playback.mjs';
       import { installCarIntegration } from './car-integration.mjs';
       import { createDownloadedCache } from './downloaded-cache.mjs';
@@ -1161,7 +1162,7 @@
       const ONLINE_DATA_BASE = 'https://sylong7708.github.io/TV/docs/data/';
       const DATA_REVISION = 'gh-pages';
       const CODE_REVISION = 'local';
-      const PLAYER_REVISION = '20261009.2';
+      const PLAYER_REVISION = '20270101.1';
       let runtimeDataRevision = DATA_REVISION;
       const downloadedCache = createDownloadedCache();
       let downloadedFallbackAt = 0;
@@ -1277,11 +1278,46 @@
       let activeEpisodeContext = null;
       let activeEpisodeIndex = 0;
       let activeLiveId = '';
+      let detailController = null;
+      const playerStatus = document.querySelector('#playerStatus');
+      const playerOther = document.querySelector('#playerOther');
+      let otherAction = null;
+      playerOther.addEventListener('click', () => otherAction?.());
+      function clearOtherAction() {
+        otherAction = null; playerOther.hidden = true; playerOther.textContent = '';
+      }
+      function offerOtherEdition() {
+        clearOtherAction();
+        const item = activeEpisodeContext;
+        if (!item || activeLiveId) return;
+        const latest = item.kind === 'variety' ? latestBroadcast(item.episodes || []) : null;
+        if (latest && latest.index !== activeEpisodeIndex) {
+          playerOther.textContent = '改看最新一期 · ' + displayText(latest.name);
+          otherAction = () => openEpisode(item, latest.index);
+        } else if (item.kind === 'movie' && item.year) {
+          // A conflicting year requires a fresh user selection, never silent substitution.
+          const title = row => {
+            const name = compactSearchText(row.title);
+            return row.year && name.endsWith(row.year) && name.length > 4 ? name.slice(0, -4) : name;
+          };
+          const key = title(item);
+          const options = [...state.itemById.values()].filter(row => row.kind === 'movie' && row.year && row.year !== item.year
+            && itemIsAdult(row) === itemIsAdult(item) && key.length >= 2 && title(row) === key);
+          const next = signalPriority.rank(options.map(row => ({ itemId: row.id, sourceId: row.sourceId, sampleUrl: row.episodes?.[0]?.url, row })))[0]?.row;
+          if (next) {
+            playerOther.textContent = '查看同名作品 · ' + next.year + ' 年';
+            otherAction = () => { closePlayer(); void openDetail(next.id); };
+          }
+        }
+        playerOther.hidden = !otherAction;
+      }
       const playback = createPlayerController({
         video: player, frame: playerFrame, panel: playerSheet.querySelector('.sheet-panel'),
         controls: document.querySelector('#playerControls'), status: document.querySelector('#playerStatus'), hint: document.querySelector('#playerEmbedHint'),
         onEpisode: index => { if (activeEpisodeContext?.episodes?.[index]) openEpisode(activeEpisodeContext, index); },
         onFailure: (entry, detail) => automaticPlayback.failed(entry, detail.position, detail),
+        onSlow: entry => automaticPlayback.standby(entry),
+        hasStandby: entry => automaticPlayback.hasStandby(entry),
         onRetry: position => automaticPlayback.retry(position),
         onIntent: action => automaticPlayback.intent(action),
         onEvidence: (entry, event, detail) => {
@@ -1294,24 +1330,53 @@
           console.info('yingshi-playback', JSON.stringify(evidence));
         },
       });
+      async function resolveEpisodeSignals(candidate, signal) {
+          if (candidate.resolved || !candidate.item) return [candidate];
+          const hydrated = await hydrateItemDetail(candidate.item, signal);
+          if (signal.aborted || itemIsAdult(hydrated) !== itemIsAdult(candidate.original)) return [];
+          if (!samePlaybackWork(hydrated, candidate.original, candidate.episode, compactSearchText, itemDuplicateKey)) return [];
+          return matchingEpisodes(hydrated, candidate.episode, candidate.original, candidate.index)
+            .flatMap(episode => startupVariants(episode).map(variant => ({ ...candidate, item: null, resolved: true, url: sourcePlaybackUrl(variant.url || episode.url,location.href),
+              sourceId: variant.sourceId || hydrated.sourceId, sourceName: variant.sourceName || (!variant.height && variant.label) || hydrated.sourceName,
+              variants: (episode.variants || []).filter(v => publicHttpsUrl(v.url)) })));
+      }
       const automaticPlayback = createAutomaticPlayback({
         rank: rows => signalPriority.rank(rows),
         discover: (options, signal) => discoverPlaybackCandidates(options, signal),
         waiting: detail => {
-          document.querySelector('#playerStatus').textContent = detail.reason === 'offline'
+          document.querySelector('#playerRetry').hidden = false;
+          if (detail.reason !== 'offline') offerOtherEdition();
+          playerStatus.textContent = detail.reason === 'offline'
             ? '網路已中斷，恢復連線後會自動續播。'
-            : `來源暫時無法連線，${Math.round(detail.retryMs / 1000)} 秒後自動重新檢查。`;
+            : `目前沒有可用訊號，可重新連線或返回。${Math.round(detail.retryMs / 1000)} 秒後自動重新檢查。`;
         },
-        resolve: async (candidate, signal) => {
-          if (candidate.resolved || !candidate.item) return [candidate];
-          const hydrated = await hydrateItemDetail(candidate.item, signal);
-          if (!samePlaybackWork(hydrated, candidate.original, candidate.episode, compactSearchText, itemDuplicateKey)) return [];
-          return matchingEpisodes(hydrated, candidate.episode, candidate.original, candidate.index)
-            .flatMap(episode => startupVariants(episode).map(variant => ({ ...candidate, item: null, resolved: true, url: sourcePlaybackUrl(variant.url || episode.url,location.href),
-              sourceId: hydrated.sourceId, sourceName: hydrated.sourceName,
-              variants: (episode.variants || []).filter(v => publicHttpsUrl(v.url)) })));
+        resolve: resolveEpisodeSignals,
+        selectVod: (value, signal, refresh) => createVodSelector({
+          rank: rows => signalPriority.rank(rows),
+          resolve: resolveEpisodeSignals,
+          probe: async (entry, requestSignal) => {
+            if (needsSourceMedia(entry.url)) return typeof window.CarBridge?.resolveSourceMedia === 'function' ? 'native' : 'failed';
+            if (!publicHttpsUrl(entry.url)) return 'failed';
+            if (isPlaylist(entry.url) && window.Hls?.isSupported?.()) {
+              return inspectPlaylist(entry.url, requestSignal, fetch, 3200, value.attempts > 0);
+            }
+            return 'direct';
+          },
+          onMiss: () => {
+            if (signal.aborted) return;
+            if (value.loading && !value.attemptId) playerStatus.textContent = '正在比對同一部、同一集的其他片源…';
+            void refresh();
+          },
+          onProbe: (entry, outcome) => {
+            if (navigator.onLine !== false) signalPriority.record(entry, outcome === 'unreachable' ? outcome : 'failure');
+          },
+        })(value, signal),
+        searching: value => {
+          clearOtherAction();
+          playerStatus.textContent = value.attempts ? '正在切換同集片源，保留播放進度…' : '正在檢查本集片源…';
         },
         start: (entry, info) => {
+          clearOtherAction();
           state.playerUrl = entry.embedUrl || entry.url;
           playerTitle.textContent = displayText(info.title);
           playerMeta.textContent = displayText([info.meta, entry.sourceName, info.attempt > 1 ? `已自動切換第 ${info.attempt} 個訊號` : '自動優選訊號'].filter(Boolean).join(' / '));
@@ -1722,6 +1787,11 @@
           const prepared = prepareCatalogItem({ ...row, title: quality.title, _searchFallback: Boolean(row._searchFallback) });
           const existing = state.itemById.get(prepared.id);
           if (existing) {
+            if (options.playbackLookup && !itemIdentityMatches(prepared, existing)) continue;
+            // A compact search row must never erase an already loaded episode list.
+            if (existing.episodes?.length && !prepared.episodes?.length && itemIdentityMatches(prepared, existing)) {
+              prepared.episodes = existing.episodes; prepared.lazyEpisodes = false;
+            }
             Object.assign(existing, prepared);
             prepareCatalogItem(existing);
           } else {
@@ -1862,6 +1932,7 @@
         if (!item?.detailPath) return item;
         const indexedDetailPath = await indexedDetailPathFor(item);
         const found = await detailItemAtPath(item, indexedDetailPath, signal);
+        if (signal?.aborted) throw new DOMException('Detail cancelled', 'AbortError');
         if (!found) throw new Error('detail-item-not-found');
         Object.assign(item, found, { title: cleanTitle(found.title), lazyEpisodes: false });
         prepareCatalogItem(item);
@@ -2218,7 +2289,6 @@
         吗: '嗎',
         启: '啟',
         吴: '吳',
-        员: '員',
         呗: '唄',
         员: '員',
         呛: '嗆',
@@ -3263,7 +3333,6 @@
         订: '訂',
         讣: '訃',
         计: '計',
-        讯: '訊',
         讧: '訌',
         讨: '討',
         让: '讓',
@@ -4567,7 +4636,7 @@
 
       function signalSourcesFor(item) {
         const entries = Array.isArray(item?.signalSources) && item.signalSources.length ? item.signalSources : [signalSourceEntry(item)];
-        return signalPriority.rank(entries.map(entry => ({ ...entry, url: state.itemById.get(entry.itemId)?.episodes?.[0]?.url || '' })));
+        return signalPriority.rank(entries.map(entry => ({ ...entry, sampleUrl: state.itemById.get(entry.itemId)?.episodes?.[0]?.url || '' })));
       }
 
       function signalSourceLabel(item) {
@@ -5720,23 +5789,41 @@
           const rightEmbedded = Array.isArray(right.episodes) ? right.episodes.length : 0;
           return rightEmbedded - leftEmbedded || Number(Boolean(right.detailPath)) - Number(Boolean(left.detailPath));
         });
+        detailController?.abort();
+        const controller = detailController = new AbortController();
         const failures = [];
         let identityMismatch = false;
-        for (const candidate of candidates.slice(0, AUTO_SIGNAL_FALLBACK_LIMIT)) {
+        const tryRows = rows => firstReady(rows, async (candidate, signal) => {
           try {
-            const hydrated = await hydrateItemDetail(candidate);
-            if (!Array.isArray(hydrated.episodes) || !hydrated.episodes.length) {
-              failures.push(signalSourceLabel(candidate) || candidate.sourceName || candidate.id);
-              continue;
+            const hydrated = await hydrateItemDetail(candidate, signal);
+            if (signal.aborted) return null;
+            if (!hydrated.episodes?.length || itemDuplicateKey(hydrated) !== itemDuplicateKey(item)
+              || itemIsAdult(hydrated) !== itemIsAdult(item)) {
+              failures.push(candidate.id); return null;
             }
-            hydrated.signalSources = signals;
-            hydrated.signalCount = signals.length;
-            delete hydrated.playbackError;
             return hydrated;
           } catch (error) {
             if (error?.message === 'detail-identity-mismatch') identityMismatch = true;
-            failures.push(signalSourceLabel(candidate) || candidate.sourceName || candidate.id);
+            if (!signal.aborted) failures.push(candidate.id);
+            return null;
           }
+        }, controller.signal);
+        const initial = candidates.slice(0, AUTO_SIGNAL_FALLBACK_LIMIT);
+        let selected = await tryRows(initial);
+        if (!selected && !controller.signal.aborted && allowAlternates) {
+          // Even a poster with no readable detail page can have a valid peer.
+          const found = await discoverPlaybackCandidates({ originalItem: item }, controller.signal);
+          const attempted = new Set(initial.map(row => row.id));
+          const peers = signalPriority.rank(found).filter(row => !attempted.has(row.itemId)).map(row => row.item);
+          for (const peer of peers) if (!signals.some(row => row.itemId === peer.id)) signals.push(signalSourceEntry(peer));
+          selected = await tryRows(peers.slice(0, AUTO_SIGNAL_FALLBACK_LIMIT));
+        }
+        if (controller.signal.aborted) return null;
+        if (selected) {
+          selected.signalSources = signals;
+          selected.signalCount = signals.length;
+          delete selected.playbackError;
+          return selected;
         }
         item.signalSources = signals;
         item.signalCount = signals.length;
@@ -5758,7 +5845,7 @@
         detailBody.scrollTop = 0;
         openSheet(detailSheet);
         const resolved = await resolvePlayableSignal(item);
-        if (state.activeItem?.id === item.id) {
+        if (resolved && state.activeItem?.id === item.id) {
           state.activeItem = resolved;
           detailTitle.textContent = displayText(resolved.title);
           detailMeta.textContent = displayText(
@@ -5822,7 +5909,7 @@
             detailMeta.textContent = displayText([signalSourceLabel(next), next.year, next.area, next.categoryName].filter(Boolean).join(' / '));
             renderDetailLoading(next);
             const resolved = await resolvePlayableSignal(next, { allowAlternates: false });
-            if (state.activeItem?.id === next.id) {
+            if (resolved && state.activeItem?.id === next.id) {
               state.activeItem = resolved;
               renderDetailBody(resolved, 0, scrollState);
             }
@@ -5830,6 +5917,9 @@
         });
         detailBody.querySelectorAll('[data-episode-page]').forEach((button) => {
           button.addEventListener('click', () => renderDetailBody(item, Number(button.dataset.episodePage || 0)));
+        });
+        detailBody.querySelector('[data-latest-episode]')?.addEventListener('click', event => {
+          openEpisode(item, Number(event.currentTarget.dataset.latestEpisode));
         });
         detailBody.querySelectorAll('[data-episode]').forEach((button) => {
           button.addEventListener('click', () => {
@@ -5852,6 +5942,15 @@
         `;
       }
 
+      function latestBroadcast(episodes) {
+        let latest = null;
+        episodes.forEach((episode, index) => {
+          const date = episodeIdentity(episode.name).match(/^date:(\d{8}):/i)?.[1];
+          if (date && (!latest || date > latest.date)) latest = { date, index, name: episode.name };
+        });
+        return latest?.index > 0 ? latest : null;
+      }
+
       function renderDetailBody(item, page = 0, scrollState = {}) {
         const previousY = scrollState.y ?? detailBody.scrollTop;
         const previousX = scrollState.x ?? detailBody.querySelector('.signal-strip')?.scrollLeft ?? 0;
@@ -5861,6 +5960,7 @@
         const safePage = Math.min(Math.max(Number(page) || 0, 0), pages - 1);
         const start = safePage * EPISODES_PER_PAGE;
         const rows = (item.episodes || []).slice(start, start + EPISODES_PER_PAGE);
+        const latest = item.kind === 'variety' ? latestBroadcast(item.episodes || []) : null;
         detailBody.innerHTML = `
           <div class="detail-grid">
             ${renderPosterArt(item)}
@@ -5873,6 +5973,7 @@
           ${item.rights ? `<p class="item-meta">${displayHtml(item.rights.attribution)} · ${displayHtml(item.rights.changes)} <a href="${escapeHtml(publicHttpsUrl(item.rights.originalPage))}" target="_blank" rel="noopener noreferrer">官方原片</a> · <a href="${escapeHtml(publicHttpsUrl(item.rights.licenseUrl))}" target="_blank" rel="noopener noreferrer">${displayHtml(item.rights.licenseLabel)}</a></p>` : ''}
           ${renderSignalSourceControls(item)}
           <section class="section-head"><h2>播放</h2><span>${total} 集</span></section>
+          ${latest ? `<button type="button" class="signal-chip" data-latest-episode="${latest.index}">播放最新一期 · ${displayHtml(latest.name)}</button>` : ''}
           ${renderEpisodePager(item, safePage)}
           <div class="episode-grid">
             ${
@@ -5894,7 +5995,7 @@
 
       async function discoverPlaybackCandidates(options, signal) {
         const item = options.originalItem, episode = options.requestedEpisode, index = options.index;
-        if (!item || !episode || signal.aborted) return [];
+        if (!item || signal.aborted) return [];
         const matches = row => samePlaybackWork(row, item, episode, compactSearchText, itemDuplicateKey)
           && itemIsAdult(row) === itemIsAdult(item);
         const manifest = state.queryIndex.manifest;
@@ -5919,7 +6020,7 @@
                 const { bucket, part } = rows[cursor++];
                 try {
                   const payload = await loadQueryShard(scope, bucket, controller.signal, part);
-                  if (!signal.aborted) registerCatalogItems(expandQueryShard(payload).filter(matches), { searchResult: true });
+                  if (!signal.aborted) registerCatalogItems(expandQueryShard(payload).filter(matches), { searchResult: true, playbackLookup: true });
                 } catch { /* Existing candidates remain usable if one index edge is unavailable. */ }
               }
             }));
@@ -5927,7 +6028,7 @@
         } finally { clearTimeout(timer); signal.removeEventListener('abort', abort); }
         if (signal.aborted) return [];
         return [...state.itemById.values()].filter(matches).map(peer => ({ item: peer, original: item,
-          episode, index, itemId: peer.id, sourceId: peer.sourceId, sourceName: peer.sourceName }));
+          episode, index, itemId: peer.id, sourceId: peer.sourceId, sourceName: peer.sourceName, sampleUrl: peer.episodes?.[0]?.url }));
       }
 
       function openEpisode(item, index) {
@@ -5938,8 +6039,16 @@
         activeLiveId = '';
         const variants = (episode.variants || []).filter(v => publicHttpsUrl(v.url));
         const peers = [item, ...signalSourcesFor(item).map(signal => state.itemById.get(signal.itemId)).filter(peer => peer && peer.id !== item.id)];
+        if (item.kind === 'variety' && episodeIdentity(episode.name).startsWith('date:')) {
+          const known = new Set(peers.map(row => row.id));
+          for (const row of state.itemById.values()) {
+            if (row.kind !== 'variety' || known.has(row.id) || itemIsAdult(row) !== itemIsAdult(item)) continue;
+            if (samePlaybackWork(row, item, episode, compactSearchText, itemDuplicateKey)) peers.push(row);
+          }
+        }
         const candidates = peers.filter(peer => samePlaybackWork(peer, item, episode, compactSearchText, itemDuplicateKey)).map(peer => ({
           item: peer, original: item, episode, index, itemId: peer.id, sourceId: peer.sourceId, sourceName: peer.sourceName,
+          sampleUrl: peer === item ? episode.url : peer.episodes?.[0]?.url,
         }));
         openPlayer(item.title, episode.name, episode.url, '', { key: `${item.id}:${index}`, episodes: item.episodes, index, variants, candidates,
           originalItem: item, requestedEpisode: episode });
@@ -5948,7 +6057,10 @@
       function openPlayer(title, meta, url, embedUrl = '', options = {}) {
         const verifiedEmbedUrl = embedUrl ? safeEmbedUrl(embedUrl) : '';
         const verifiedMediaUrl = embedUrl ? '' : sourcePlaybackUrl(url,location.href);
+        const canDiscover = !embedUrl && options.originalItem && options.requestedEpisode && options.candidates?.length;
         closeDetail(false);
+        clearOtherAction();
+        if (!options.originalItem) activeEpisodeContext = null;
         automaticPlayback.close();
         playback.close();
         playerTitle.textContent = displayText(title);
@@ -5957,10 +6069,23 @@
             ? '已阻擋不安全或不支援的播放網址'
             : displayText(meta);
         state.playerUrl = verifiedEmbedUrl || verifiedMediaUrl;
+        if (canDiscover) {
+          playerMeta.textContent = displayText(meta);
+          document.querySelector('#playerControls').hidden = true;
+          document.querySelector('#playerResolution').textContent = '';
+          document.querySelector('#playerRetry').hidden = true;
+          document.querySelector('#playerEmbedHint').hidden = true;
+          player.classList.remove('hidden');
+          playerStatus.textContent = '正在檢查本集片源…';
+        }
         playerSheet.querySelector('.sheet-panel').scrollTop = 0;
         openSheet(playerSheet);
 
         if (!state.playerUrl) {
+          if (canDiscover) {
+            void automaticPlayback.open(options.candidates, { ...options, title, meta });
+            return;
+          }
           document.querySelector('#playerStatus').textContent = '已阻擋不安全或不支援的播放網址';
           document.querySelector('#playerControls').hidden = true;
           document.querySelector('#playerEmbedHint').hidden = true;
@@ -5982,6 +6107,7 @@
       }
 
       function closePlayer() {
+        clearOtherAction();
         void playerPresentation.exit();
         automaticPlayback.close();
         playback.close();
@@ -6161,6 +6287,7 @@
       function closeSheet(sheet) { sheetNavigation.close(sheet); }
 
       function closeDetail(close = true) {
+        detailController?.abort(); detailController = null;
         if (close) closeSheet(detailSheet);
       }
 
