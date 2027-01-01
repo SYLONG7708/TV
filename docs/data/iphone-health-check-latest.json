@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T00:33:34.991Z",
+  "checkedAt": "2027-01-01T06:38:02.117Z",
   "inputs": {
     "catalogPath": "D:\\a\\TV\\TV\\docs\\data\\iphone-vod-catalog.json",
     "livePath": "D:\\a\\TV\\TV\\docs\\data\\live-channels.json"
@@ -7,8 +7,8 @@
   "summary": {
     "sources": {
       "total": 91,
-      "ok": 72,
-      "failed": 19
+      "ok": 71,
+      "failed": 20
     },
     "posters": {
       "total": 11,
@@ -31,6 +31,19 @@
   "failed": [
     {
       "kind": "source",
+      "id": "all-on-demand-sources-滴滴资源-https-api-ddapi-cc-api-php-provide-vod-56",
+      "name": "滴滴资源｜追劇",
+      "type": 1,
+      "url": "https://api.ddapi.cc/api.php/provide/vod/",
+      "indexed": true,
+      "adult": true,
+      "ok": false,
+      "status": 200,
+      "elapsedMs": 2843,
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "kind": "source",
       "id": "juwan-adapter-43bed8818b867693f99b",
       "name": "王子影視（適配）",
       "type": 3,
@@ -39,7 +52,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 0,
+      "elapsedMs": 1,
       "error": "spider api=Failed to parse URL from csp_AppGet; ext=undefined"
     },
     {
@@ -52,7 +65,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 100,
+      "elapsedMs": 173,
       "error": "spider api=Failed to parse URL from csp_XYQHiker; ext=206"
     },
     {
@@ -65,7 +78,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 159,
+      "elapsedMs": 80,
       "error": "fetch failed"
     },
     {
@@ -78,7 +91,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 147,
+      "elapsedMs": 20,
       "error": "fetch failed"
     },
     {
@@ -91,7 +104,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 135,
+      "elapsedMs": 3,
       "error": "fetch failed"
     },
     {
@@ -104,7 +117,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 475,
+      "elapsedMs": 430,
       "error": "spider api=Failed to parse URL from csp_XBPQ; ext=206"
     },
     {
@@ -117,7 +130,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 64,
+      "elapsedMs": 92,
       "error": "spider api=Failed to parse URL from csp_XYQHiker; ext=206"
     },
     {
@@ -130,7 +143,7 @@
       "adult": false,
       "ok": false,
       "status": 500,
-      "elapsedMs": 724,
+      "elapsedMs": 750,
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
@@ -143,7 +156,7 @@
       "adult": true,
       "ok": false,
       "status": 0,
-      "elapsedMs": 46,
+      "elapsedMs": 47,
       "error": "fetch failed"
     },
     {
@@ -182,7 +195,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 71,
+      "elapsedMs": 67,
       "error": "fetch failed"
     },
     {
@@ -195,8 +208,8 @@
       "adult": true,
       "ok": false,
       "status": 200,
-      "elapsedMs": 494,
-      "error": "Unexpected token '<', \"<!-- 92961\"... is not valid JSON"
+      "elapsedMs": 681,
+      "error": "Unexpected token '<', \"<!-- 10316\"... is not valid JSON"
     },
     {
       "kind": "source",
@@ -208,8 +221,8 @@
       "adult": true,
       "ok": false,
       "status": 200,
-      "elapsedMs": 491,
-      "error": "Unexpected token '<', \"<!-- 21313\"... is not valid JSON"
+      "elapsedMs": 762,
+      "error": "Unexpected token '<', \"<!-- 17220\"... is not valid JSON"
     },
     {
       "kind": "source",
@@ -221,7 +234,7 @@
       "adult": false,
       "ok": false,
       "status": 403,
-      "elapsedMs": 67,
+      "elapsedMs": 162,
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
@@ -234,7 +247,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 2,
+      "elapsedMs": 93,
       "error": "fetch failed"
     },
     {
@@ -247,7 +260,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 0,
+      "elapsedMs": 2,
       "error": "fetch failed"
     },
     {
@@ -260,7 +273,7 @@
       "adult": true,
       "ok": false,
       "status": 502,
-      "elapsedMs": 480,
+      "elapsedMs": 399,
       "error": "Unexpected token '<', \"<html>\r\n<h\"... is not valid JSON"
     },
     {
@@ -273,7 +286,7 @@
       "adult": true,
       "ok": false,
       "status": 0,
-      "elapsedMs": 2381,
+      "elapsedMs": 2471,
       "error": "fetch failed"
     }
   ],
@@ -301,7 +314,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 237,
+      "elapsedMs": 297,
       "error": ""
     },
     {
@@ -314,7 +327,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 834,
+      "elapsedMs": 748,
       "error": ""
     },
     {
@@ -327,7 +340,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 793,
+      "elapsedMs": 945,
       "error": ""
     },
     {
@@ -340,7 +353,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 164,
+      "elapsedMs": 230,
       "error": ""
     },
     {
@@ -353,7 +366,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 972,
+      "elapsedMs": 948,
       "error": ""
     },
     {
@@ -366,7 +379,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 352,
+      "elapsedMs": 414,
       "error": ""
     },
     {
@@ -379,7 +392,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 258,
+      "elapsedMs": 310,
       "error": ""
     },
     {
@@ -392,7 +405,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 939,
+      "elapsedMs": 1114,
       "error": ""
     },
     {
@@ -405,7 +418,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 392,
+      "elapsedMs": 386,
       "error": ""
     },
     {
@@ -418,7 +431,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 241,
+      "elapsedMs": 279,
       "error": ""
     },
     {
@@ -431,7 +444,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 741,
+      "elapsedMs": 914,
       "error": ""
     },
     {
@@ -444,7 +457,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 268,
+      "elapsedMs": 233,
       "error": ""
     },
     {
@@ -457,7 +470,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 574,
+      "elapsedMs": 544,
       "error": ""
     },
     {
@@ -470,7 +483,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 239,
+      "elapsedMs": 285,
       "error": ""
     },
     {
@@ -483,7 +496,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 193,
+      "elapsedMs": 183,
       "error": ""
     },
     {
@@ -496,7 +509,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 203,
+      "elapsedMs": 174,
       "error": ""
     },
     {
@@ -509,7 +522,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 650,
+      "elapsedMs": 726,
       "error": ""
     },
     {
@@ -522,7 +535,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 354,
+      "elapsedMs": 383,
       "error": ""
     },
     {
@@ -535,7 +548,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 169,
+      "elapsedMs": 268,
       "error": ""
     },
     {
@@ -548,7 +561,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 195,
+      "elapsedMs": 318,
       "error": ""
     },
     {
@@ -561,7 +574,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 238,
+      "elapsedMs": 1202,
       "error": ""
     },
     {
@@ -574,7 +587,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1118,
+      "elapsedMs": 889,
       "error": ""
     },
     {
@@ -587,7 +600,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 282,
+      "elapsedMs": 266,
       "error": ""
     },
     {
@@ -600,7 +613,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 310,
+      "elapsedMs": 324,
       "error": ""
     },
     {
@@ -613,7 +626,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 478,
+      "elapsedMs": 659,
       "error": ""
     },
     {
@@ -626,7 +639,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 173,
+      "elapsedMs": 292,
       "error": ""
     },
     {
@@ -639,7 +652,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 280,
+      "elapsedMs": 385,
       "error": ""
     },
     {
@@ -652,7 +665,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 125,
+      "elapsedMs": 134,
       "error": ""
     },
     {
@@ -665,7 +678,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 253,
+      "elapsedMs": 336,
       "error": ""
     },
     {
@@ -678,7 +691,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 260,
+      "elapsedMs": 294,
       "error": ""
     },
     {
@@ -691,7 +704,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 342,
+      "elapsedMs": 411,
       "error": ""
     },
     {
@@ -704,7 +717,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 272,
+      "elapsedMs": 832,
       "error": ""
     },
     {
@@ -717,7 +730,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 163,
+      "elapsedMs": 165,
       "error": ""
     },
     {
@@ -730,7 +743,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 600,
+      "elapsedMs": 598,
       "error": ""
     },
     {
@@ -743,7 +756,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 272,
+      "elapsedMs": 215,
       "error": ""
     },
     {
@@ -756,7 +769,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1068,
+      "elapsedMs": 1262,
       "error": ""
     },
     {
@@ -769,7 +782,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 138,
+      "elapsedMs": 178,
       "error": ""
     },
     {
@@ -782,7 +795,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 474,
+      "elapsedMs": 484,
       "error": ""
     },
     {
@@ -795,7 +808,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 186,
+      "elapsedMs": 205,
       "error": ""
     },
     {
@@ -808,7 +821,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1041,
+      "elapsedMs": 1054,
       "error": ""
     },
     {
@@ -821,7 +834,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1556,
+      "elapsedMs": 1164,
       "error": ""
     },
     {
@@ -834,7 +847,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 391,
+      "elapsedMs": 368,
       "error": ""
     },
     {
@@ -847,7 +860,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 215,
+      "elapsedMs": 457,
       "error": ""
     },
     {
@@ -858,10 +871,10 @@
       "url": "https://api.ddapi.cc/api.php/provide/vod/",
       "indexed": true,
       "adult": true,
-      "ok": true,
+      "ok": false,
       "status": 200,
-      "elapsedMs": 204,
-      "error": ""
+      "elapsedMs": 2843,
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
       "kind": "source",
@@ -873,7 +886,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 914,
+      "elapsedMs": 1017,
       "error": ""
     },
     {
@@ -886,7 +899,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 278,
+      "elapsedMs": 393,
       "error": ""
     },
     {
@@ -899,7 +912,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 337,
+      "elapsedMs": 640,
       "error": ""
     },
     {
@@ -912,7 +925,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 336,
+      "elapsedMs": 298,
       "error": ""
     },
     {
@@ -938,7 +951,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1086,
+      "elapsedMs": 997,
       "error": ""
     },
     {
@@ -951,7 +964,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 191,
+      "elapsedMs": 353,
       "error": ""
     },
     {
@@ -964,7 +977,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 302,
+      "elapsedMs": 322,
       "error": ""
     },
     {
@@ -977,7 +990,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 725,
+      "elapsedMs": 478,
       "error": ""
     },
     {
@@ -990,7 +1003,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 338,
+      "elapsedMs": 288,
       "error": ""
     },
     {
@@ -1003,7 +1016,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1315,
+      "elapsedMs": 1216,
       "error": ""
     },
     {
@@ -1016,7 +1029,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1916,
+      "elapsedMs": 902,
       "error": ""
     },
     {
@@ -1029,7 +1042,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1374,
+      "elapsedMs": 1257,
       "error": ""
     },
     {
@@ -1042,7 +1055,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 348,
+      "elapsedMs": 436,
       "error": ""
     },
     {
@@ -1055,7 +1068,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 967,
+      "elapsedMs": 1225,
       "error": ""
     },
     {
@@ -1068,7 +1081,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 294,
+      "elapsedMs": 434,
       "error": ""
     },
     {
@@ -1081,7 +1094,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1350,
+      "elapsedMs": 1223,
       "error": ""
     },
     {
@@ -1094,7 +1107,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 284,
+      "elapsedMs": 250,
       "error": ""
     },
     {
@@ -1107,7 +1120,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 238,
+      "elapsedMs": 290,
       "error": ""
     },
     {
@@ -1120,7 +1133,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 615,
+      "elapsedMs": 619,
       "error": ""
     },
     {
@@ -1133,7 +1146,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 238,
+      "elapsedMs": 421,
       "error": ""
     },
     {
@@ -1146,7 +1159,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 429,
+      "elapsedMs": 1069,
       "error": ""
     },
     {
@@ -1159,7 +1172,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 512,
+      "elapsedMs": 973,
       "error": ""
     },
     {
@@ -1172,7 +1185,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 434,
+      "elapsedMs": 986,
       "error": ""
     },
     {
@@ -1185,7 +1198,7 @@
       "adult": false,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1711,
+      "elapsedMs": 1919,
       "error": ""
     },
     {
@@ -1198,7 +1211,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 0,
+      "elapsedMs": 1,
       "error": "spider api=Failed to parse URL from csp_AppGet; ext=undefined"
     },
     {
@@ -1211,7 +1224,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 100,
+      "elapsedMs": 173,
       "error": "spider api=Failed to parse URL from csp_XYQHiker; ext=206"
     },
     {
@@ -1224,7 +1237,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 159,
+      "elapsedMs": 80,
       "error": "fetch failed"
     },
     {
@@ -1237,7 +1250,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 147,
+      "elapsedMs": 20,
       "error": "fetch failed"
     },
     {
@@ -1250,7 +1263,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 135,
+      "elapsedMs": 3,
       "error": "fetch failed"
     },
     {
@@ -1263,7 +1276,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 475,
+      "elapsedMs": 430,
       "error": "spider api=Failed to parse URL from csp_XBPQ; ext=206"
     },
     {
@@ -1276,7 +1289,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 64,
+      "elapsedMs": 92,
       "error": "spider api=Failed to parse URL from csp_XYQHiker; ext=206"
     },
     {
@@ -1289,7 +1302,7 @@
       "adult": false,
       "ok": false,
       "status": 500,
-      "elapsedMs": 724,
+      "elapsedMs": 750,
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
@@ -1302,7 +1315,7 @@
       "adult": false,
       "ok": true,
       "status": 206,
-      "elapsedMs": 126,
+      "elapsedMs": 169,
       "error": ""
     },
     {
@@ -1315,7 +1328,7 @@
       "adult": true,
       "ok": false,
       "status": 0,
-      "elapsedMs": 46,
+      "elapsedMs": 47,
       "error": "fetch failed"
     },
     {
@@ -1354,7 +1367,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 71,
+      "elapsedMs": 67,
       "error": "fetch failed"
     },
     {
@@ -1367,7 +1380,7 @@
       "adult": true,
       "ok": true,
       "status": 200,
-      "elapsedMs": 1070,
+      "elapsedMs": 997,
       "error": ""
     },
     {
@@ -1380,8 +1393,8 @@
       "adult": true,
       "ok": false,
       "status": 200,
-      "elapsedMs": 494,
-      "error": "Unexpected token '<', \"<!-- 92961\"... is not valid JSON"
+      "elapsedMs": 681,
+      "error": "Unexpected token '<', \"<!-- 10316\"... is not valid JSON"
     },
     {
       "kind": "source",
@@ -1393,8 +1406,8 @@
       "adult": true,
       "ok": false,
       "status": 200,
-      "elapsedMs": 491,
-      "error": "Unexpected token '<', \"<!-- 21313\"... is not valid JSON"
+      "elapsedMs": 762,
+      "error": "Unexpected token '<', \"<!-- 17220\"... is not valid JSON"
     },
     {
       "kind": "source",
@@ -1406,7 +1419,7 @@
       "adult": false,
       "ok": false,
       "status": 403,
-      "elapsedMs": 67,
+      "elapsedMs": 162,
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
@@ -1419,7 +1432,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 2,
+      "elapsedMs": 93,
       "error": "fetch failed"
     },
     {
@@ -1432,7 +1445,7 @@
       "adult": false,
       "ok": false,
       "status": 0,
-      "elapsedMs": 0,
+      "elapsedMs": 2,
       "error": "fetch failed"
     },
     {
@@ -1445,7 +1458,7 @@
       "adult": true,
       "ok": false,
       "status": 502,
-      "elapsedMs": 480,
+      "elapsedMs": 399,
       "error": "Unexpected token '<', \"<html>\r\n<h\"... is not valid JSON"
     },
     {
@@ -1458,7 +1471,7 @@
       "adult": true,
       "ok": false,
       "status": 0,
-      "elapsedMs": 2381,
+      "elapsedMs": 2471,
       "error": "fetch failed"
     },
     {
@@ -1479,7 +1492,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 200,
-      "elapsedMs": 321,
+      "elapsedMs": 376,
       "error": ""
     },
     {
@@ -1500,7 +1513,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 200,
-      "elapsedMs": 323,
+      "elapsedMs": 416,
       "error": ""
     },
     {
@@ -1521,7 +1534,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 326,
+      "elapsedMs": 377,
       "error": ""
     },
     {
@@ -1542,7 +1555,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 316,
+      "elapsedMs": 401,
       "error": ""
     },
     {
@@ -1563,7 +1576,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 323,
+      "elapsedMs": 387,
       "error": ""
     },
     {
@@ -1584,7 +1597,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 309,
+      "elapsedMs": 381,
       "error": ""
     },
     {
@@ -1605,7 +1618,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 307,
+      "elapsedMs": 412,
       "error": ""
     },
     {
@@ -1626,7 +1639,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 324,
+      "elapsedMs": 374,
       "error": ""
     },
     {
@@ -1647,7 +1660,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 321,
+      "elapsedMs": 386,
       "error": ""
     },
     {
@@ -1668,7 +1681,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 329,
+      "elapsedMs": 401,
       "error": ""
     },
     {
@@ -1689,7 +1702,7 @@
       "ok": true,
       "status": 206,
       "playStatus": 206,
-      "elapsedMs": 329,
+      "elapsedMs": 395,
       "error": ""
     },
     {
@@ -1706,7 +1719,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 182,
+      "elapsedMs": 311,
       "error": ""
     },
     {
@@ -1723,7 +1736,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 170,
+      "elapsedMs": 255,
       "error": ""
     },
     {
@@ -1740,7 +1753,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 158,
+      "elapsedMs": 276,
       "error": ""
     },
     {
@@ -1757,7 +1770,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 170,
+      "elapsedMs": 283,
       "error": ""
     },
     {
@@ -1774,7 +1787,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 151,
+      "elapsedMs": 406,
       "error": ""
     },
     {
@@ -1791,7 +1804,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 163,
+      "elapsedMs": 290,
       "error": ""
     },
     {
@@ -1808,7 +1821,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 161,
+      "elapsedMs": 264,
       "error": ""
     },
     {
@@ -1825,7 +1838,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 155,
+      "elapsedMs": 378,
       "error": ""
     },
     {
@@ -1842,7 +1855,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 167,
+      "elapsedMs": 308,
       "error": ""
     },
     {
@@ -1859,7 +1872,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 157,
+      "elapsedMs": 313,
       "error": ""
     },
     {
@@ -1876,7 +1889,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 165,
+      "elapsedMs": 295,
       "error": ""
     },
     {
@@ -1893,7 +1906,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 160,
+      "elapsedMs": 310,
       "error": ""
     },
     {
@@ -1910,7 +1923,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 102,
+      "elapsedMs": 178,
       "error": ""
     },
     {
@@ -1927,7 +1940,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 92,
+      "elapsedMs": 150,
       "error": ""
     },
     {
@@ -1944,7 +1957,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 98,
+      "elapsedMs": 165,
       "error": ""
     },
     {
@@ -1961,7 +1974,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 104,
+      "elapsedMs": 195,
       "error": ""
     },
     {
@@ -1978,7 +1991,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 89,
+      "elapsedMs": 121,
       "error": ""
     },
     {
@@ -1995,7 +2008,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 114,
+      "elapsedMs": 156,
       "error": ""
     },
     {
@@ -2012,7 +2025,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 107,
+      "elapsedMs": 177,
       "error": ""
     },
     {
@@ -2029,7 +2042,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 99,
+      "elapsedMs": 157,
       "error": ""
     },
     {
@@ -2046,7 +2059,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 99,
+      "elapsedMs": 101,
       "error": ""
     },
     {
@@ -2063,7 +2076,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 104,
+      "elapsedMs": 180,
       "error": ""
     },
     {
@@ -2080,7 +2093,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 95,
+      "elapsedMs": 154,
       "error": ""
     },
     {
@@ -2097,7 +2110,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 119,
+      "elapsedMs": 208,
       "error": ""
     },
     {
@@ -2114,7 +2127,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 106,
+      "elapsedMs": 175,
       "error": ""
     },
     {
@@ -2131,7 +2144,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 101,
+      "elapsedMs": 195,
       "error": ""
     },
     {
@@ -2148,7 +2161,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 124,
+      "elapsedMs": 227,
       "error": ""
     },
     {
@@ -2165,7 +2178,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 103,
+      "elapsedMs": 111,
       "error": ""
     },
     {
@@ -2182,7 +2195,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 124,
+      "elapsedMs": 143,
       "error": ""
     },
     {
@@ -2199,7 +2212,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 99,
+      "elapsedMs": 158,
       "error": ""
     },
     {
@@ -2216,7 +2229,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 100,
+      "elapsedMs": 219,
       "error": ""
     },
     {
@@ -2233,7 +2246,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 104,
+      "elapsedMs": 158,
       "error": ""
     },
     {
@@ -2250,7 +2263,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 98,
+      "elapsedMs": 119,
       "error": ""
     },
     {
@@ -2267,7 +2280,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 108,
+      "elapsedMs": 96,
       "error": ""
     },
     {
@@ -2284,7 +2297,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 88,
+      "elapsedMs": 153,
       "error": ""
     },
     {
@@ -2301,7 +2314,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 98,
+      "elapsedMs": 166,
       "error": ""
     },
     {
@@ -2318,7 +2331,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 104,
+      "elapsedMs": 200,
       "error": ""
     },
     {
@@ -2335,7 +2348,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 88,
+      "elapsedMs": 162,
       "error": ""
     },
     {
@@ -2352,7 +2365,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 105,
+      "elapsedMs": 159,
       "error": ""
     },
     {
@@ -2369,7 +2382,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 93,
+      "elapsedMs": 157,
       "error": ""
     },
     {
@@ -2386,7 +2399,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 97,
+      "elapsedMs": 227,
       "error": ""
     },
     {
@@ -2403,7 +2416,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 108,
+      "elapsedMs": 193,
       "error": ""
     },
     {
@@ -2420,7 +2433,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 115,
+      "elapsedMs": 162,
       "error": ""
     },
     {
@@ -2437,7 +2450,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 99,
+      "elapsedMs": 165,
       "error": ""
     },
     {
@@ -2454,7 +2467,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 87,
+      "elapsedMs": 151,
       "error": ""
     },
     {
@@ -2471,7 +2484,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 98,
+      "elapsedMs": 139,
       "error": ""
     },
     {
@@ -2488,7 +2501,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 112,
+      "elapsedMs": 138,
       "error": ""
     },
     {
@@ -2505,7 +2518,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 129,
+      "elapsedMs": 138,
       "error": ""
     },
     {
@@ -2522,7 +2535,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 107,
+      "elapsedMs": 149,
       "error": ""
     },
     {
@@ -2539,7 +2552,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 115,
+      "elapsedMs": 227,
       "error": ""
     },
     {
@@ -2556,7 +2569,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 101,
+      "elapsedMs": 142,
       "error": ""
     },
     {
@@ -2573,7 +2586,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 106,
+      "elapsedMs": 165,
       "error": ""
     },
     {
@@ -2590,7 +2603,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 97,
+      "elapsedMs": 274,
       "error": ""
     },
     {
@@ -2607,7 +2620,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 97,
+      "elapsedMs": 135,
       "error": ""
     },
     {
@@ -2624,7 +2637,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 96,
+      "elapsedMs": 157,
       "error": ""
     },
     {
@@ -2641,7 +2654,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 94,
+      "elapsedMs": 133,
       "error": ""
     },
     {
@@ -2658,7 +2671,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 99,
+      "elapsedMs": 252,
       "error": ""
     },
     {
@@ -2675,7 +2688,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 85,
+      "elapsedMs": 161,
       "error": ""
     },
     {
@@ -2692,7 +2705,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 85,
+      "elapsedMs": 168,
       "error": ""
     },
     {
@@ -2709,7 +2722,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 102,
+      "elapsedMs": 98,
       "error": ""
     },
     {
@@ -2726,7 +2739,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 118,
+      "elapsedMs": 152,
       "error": ""
     },
     {
@@ -2743,7 +2756,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 106,
+      "elapsedMs": 227,
       "error": ""
     },
     {
@@ -2760,7 +2773,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 97,
+      "elapsedMs": 179,
       "error": ""
     },
     {
@@ -2777,7 +2790,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 103,
+      "elapsedMs": 156,
       "error": ""
     },
     {
@@ -2794,7 +2807,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 112,
+      "elapsedMs": 282,
       "error": ""
     },
     {
@@ -2811,7 +2824,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 106,
+      "elapsedMs": 208,
       "error": ""
     },
     {
@@ -2828,7 +2841,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 106,
+      "elapsedMs": 167,
       "error": ""
     },
     {
@@ -2845,7 +2858,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 117,
+      "elapsedMs": 118,
       "error": ""
     },
     {
@@ -2862,7 +2875,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 110,
+      "elapsedMs": 144,
       "error": ""
     },
     {
@@ -2879,7 +2892,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 105,
+      "elapsedMs": 214,
       "error": ""
     },
     {
@@ -2896,7 +2909,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 86,
+      "elapsedMs": 265,
       "error": ""
     },
     {
@@ -2913,7 +2926,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 110,
+      "elapsedMs": 140,
       "error": ""
     },
     {
@@ -2930,7 +2943,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 116,
+      "elapsedMs": 144,
       "error": ""
     },
     {
@@ -2947,7 +2960,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 116,
+      "elapsedMs": 139,
       "error": ""
     },
     {
@@ -2964,7 +2977,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 116,
+      "elapsedMs": 161,
       "error": ""
     },
     {
@@ -2981,7 +2994,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 115,
+      "elapsedMs": 127,
       "error": ""
     },
     {
@@ -2998,7 +3011,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 107,
+      "elapsedMs": 175,
       "error": ""
     },
     {
@@ -3015,7 +3028,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 103,
+      "elapsedMs": 141,
       "error": ""
     },
     {
@@ -3032,7 +3045,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 98,
+      "elapsedMs": 116,
       "error": ""
     },
     {
@@ -3049,7 +3062,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 109,
+      "elapsedMs": 138,
       "error": ""
     },
     {
@@ -3066,7 +3079,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 112,
+      "elapsedMs": 200,
       "error": ""
     },
     {
@@ -3083,7 +3096,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 89,
+      "elapsedMs": 134,
       "error": ""
     },
     {
@@ -3100,7 +3113,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 81,
+      "elapsedMs": 194,
       "error": ""
     },
     {
@@ -3117,7 +3130,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 102,
+      "elapsedMs": 203,
       "error": ""
     },
     {
@@ -3134,7 +3147,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 109,
+      "elapsedMs": 221,
       "error": ""
     },
     {
@@ -3151,7 +3164,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 100,
+      "elapsedMs": 140,
       "error": ""
     },
     {
@@ -3168,7 +3181,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 109,
+      "elapsedMs": 226,
       "error": ""
     },
     {
@@ -3185,7 +3198,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 125,
+      "elapsedMs": 162,
       "error": ""
     },
     {
@@ -3202,7 +3215,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 107,
+      "elapsedMs": 105,
       "error": ""
     },
     {
@@ -3219,7 +3232,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 96,
+      "elapsedMs": 118,
       "error": ""
     },
     {
@@ -3236,7 +3249,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 101,
+      "elapsedMs": 94,
       "error": ""
     },
     {
@@ -3253,7 +3266,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 110,
+      "elapsedMs": 102,
       "error": ""
     },
     {
@@ -3270,7 +3283,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 104,
+      "elapsedMs": 137,
       "error": ""
     },
     {
@@ -3287,7 +3300,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 87,
+      "elapsedMs": 245,
       "error": ""
     },
     {
@@ -3304,7 +3317,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 101,
+      "elapsedMs": 163,
       "error": ""
     },
     {
@@ -3321,7 +3334,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 103,
+      "elapsedMs": 195,
       "error": ""
     },
     {
@@ -3338,7 +3351,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 105,
+      "elapsedMs": 239,
       "error": ""
     },
     {
@@ -3355,7 +3368,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 121,
+      "elapsedMs": 174,
       "error": ""
     },
     {
@@ -3372,7 +3385,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 99,
+      "elapsedMs": 213,
       "error": ""
     },
     {
@@ -3389,7 +3402,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 98,
+      "elapsedMs": 209,
       "error": ""
     },
     {
@@ -3406,7 +3419,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 103,
+      "elapsedMs": 163,
       "error": ""
     },
     {
@@ -3423,7 +3436,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 103,
+      "elapsedMs": 149,
       "error": ""
     },
     {
@@ -3440,7 +3453,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 95,
+      "elapsedMs": 145,
       "error": ""
     },
     {
@@ -3457,7 +3470,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 99,
+      "elapsedMs": 113,
       "error": ""
     },
     {
@@ -3474,7 +3487,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 97,
+      "elapsedMs": 105,
       "error": ""
     },
     {
@@ -3491,7 +3504,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 101,
+      "elapsedMs": 192,
       "error": ""
     },
     {
@@ -3508,7 +3521,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 123,
+      "elapsedMs": 258,
       "error": ""
     },
     {
@@ -3525,7 +3538,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 215,
+      "elapsedMs": 188,
       "error": ""
     },
     {
@@ -3542,7 +3555,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 212,
+      "elapsedMs": 244,
       "error": ""
     },
     {
@@ -3559,7 +3572,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 333,
+      "elapsedMs": 459,
       "error": ""
     },
     {
@@ -3576,7 +3589,7 @@
       "maxBandwidth": 6221313,
       "variants": 10,
       "status": 200,
-      "elapsedMs": 85,
+      "elapsedMs": 285,
       "error": ""
     },
     {
@@ -3593,7 +3606,7 @@
       "maxBandwidth": 6221313,
       "variants": 10,
       "status": 200,
-      "elapsedMs": 657,
+      "elapsedMs": 553,
       "error": ""
     },
     {
@@ -3610,7 +3623,7 @@
       "maxBandwidth": 6221313,
       "variants": 10,
       "status": 200,
-      "elapsedMs": 240,
+      "elapsedMs": 448,
       "error": ""
     },
     {
@@ -3627,7 +3640,7 @@
       "maxBandwidth": 6221313,
       "variants": 10,
       "status": 200,
-      "elapsedMs": 802,
+      "elapsedMs": 931,
       "error": ""
     },
     {
@@ -3644,7 +3657,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 192,
+      "elapsedMs": 1039,
       "error": ""
     },
     {
@@ -3661,7 +3674,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 169,
+      "elapsedMs": 395,
       "error": ""
     },
     {
@@ -3678,7 +3691,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 550,
+      "elapsedMs": 957,
       "error": ""
     },
     {
@@ -3695,7 +3708,7 @@
       "maxBandwidth": 0,
       "variants": 0,
       "status": 200,
-      "elapsedMs": 325,
+      "elapsedMs": 310,
       "error": ""
     },
     {
@@ -3712,7 +3725,7 @@
       "maxBandwidth": 4540800,
       "variants": 4,
       "status": 200,
-      "elapsedMs": 589,
+      "elapsedMs": 757,
       "error": ""
     },
     {
@@ -3729,7 +3742,7 @@
       "maxBandwidth": 7003216,
       "variants": 3,
       "status": 200,
-      "elapsedMs": 962,
+      "elapsedMs": 828,
       "error": ""
     },
     {
@@ -3746,7 +3759,7 @@
       "maxBandwidth": 3256000,
       "variants": 4,
       "status": 200,
-      "elapsedMs": 1160,
+      "elapsedMs": 1463,
       "error": ""
     },
     {
@@ -3763,7 +3776,7 @@
       "maxBandwidth": 3256000,
       "variants": 4,
       "status": 200,
-      "elapsedMs": 979,
+      "elapsedMs": 1043,
       "error": ""
     },
     {
@@ -3780,7 +3793,7 @@
       "maxBandwidth": 11545600,
       "variants": 5,
       "status": 200,
-      "elapsedMs": 413,
+      "elapsedMs": 426,
       "error": ""
     }
   ]
