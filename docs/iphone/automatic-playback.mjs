@@ -109,7 +109,12 @@ export function createAutomaticPlayback({ rank, resolve, start, exhausted, selec
         return;
       }
       if (!current(value, token)) return;
-      exhausted({ attempts: value.attempts, detailFailures: value.detailFailures });
+      exhausted({ attempts: value.attempts, detailFailures: value.detailFailures }, {
+        options: value.options,
+        urls: [...value.seen, ...value.rejected].filter(url => /^https?:\/\//i.test(url)),
+        complete: value.discovered && !value.queue.length && !value.prepared && !value.preparing,
+        signal: value.controller.signal,
+      });
       schedule(value, 'sources');
     } finally { if (value === session) value.loading = false; }
   }

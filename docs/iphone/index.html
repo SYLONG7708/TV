@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="Content-Security-Policy" data-oktv-csp content="default-src 'self'; script-src 'self' 'sha256-1pAw3CrNnv5C4grtJ1Ut+9VWL15Iug8dmTXrLdW2SHg=' https://cdn.jsdelivr.net https://www.youtube.com; style-src 'self' 'sha256-espkF4pVwtnSOb5hvDumVNHfVQ/83x3JfrOf/xLJ5yY='; img-src 'self' data: https:; media-src 'self' blob: https:; connect-src 'self' https:; frame-src https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self' blob:; font-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'" />
+    <meta http-equiv="Content-Security-Policy" data-oktv-csp content="default-src 'self'; script-src 'self' 'sha256-H+CyiL38iH8llbf/hressncv0qV9vVHaV9CjWbPaK/A=' https://cdn.jsdelivr.net https://www.youtube.com; style-src 'self' 'sha256-espkF4pVwtnSOb5hvDumVNHfVQ/83x3JfrOf/xLJ5yY='; img-src 'self' data: https:; media-src 'self' blob: https:; connect-src 'self' https:; frame-src https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self' blob:; font-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
@@ -1142,8 +1142,13 @@
       import { createAutomaticPlayback } from './automatic-playback.mjs';
       import { installCarIntegration } from './car-integration.mjs';
       import { createDownloadedCache } from './downloaded-cache.mjs';
+      import { createAvailability, SIX_HOURS } from './availability.mjs';
       const appStorage = createSafeStorage();
       const signalPriority = createSignalPriority({ storage: appStorage });
+      const availability = createAvailability({ storage: appStorage, workId: itemDuplicateKey, episodeId: episodeIdentity,
+        hash: signalKey, lastSuccess: url => signalPriority.evidence({ url }).local.lastSuccess || 0 });
+      let revealUnavailable = false, revealEpisodes = false, episodePage = 0, expiryTimer;
+      let availabilityDirty = false;
       const CAR_APP = Boolean(window.CarBridge) || new URLSearchParams(location.search).get('car_apk') === '1';
       function notifyCarBridge(method, detail) { try { window.CarBridge?.[method]?.(String(detail || '')); } catch {} }
       notifyCarBridge('onBootStarted', 'cloud-data-only');
@@ -1162,7 +1167,7 @@
       const ONLINE_DATA_BASE = 'https://sylong7708.github.io/TV/docs/data/';
       const DATA_REVISION = 'gh-pages';
       const CODE_REVISION = 'local';
-      const PLAYER_REVISION = '20270101.1';
+      const PLAYER_REVISION = '20270101.2';
       let runtimeDataRevision = DATA_REVISION;
       const downloadedCache = createDownloadedCache();
       let downloadedFallbackAt = 0;
@@ -1322,7 +1327,10 @@
         onIntent: action => automaticPlayback.intent(action),
         onEvidence: (entry, event, detail) => {
           signalPriority.record(entry.sourceMediaOriginalUrl ? {...entry,url:entry.sourceMediaOriginalUrl} : entry.blueMOriginalUrl ? { ...entry, url: entry.blueMOriginalUrl, embedUrl: entry.blueMOriginalEmbed } : entry, event, detail);
-          if (event === 'playing') automaticPlayback.succeeded(entry);
+          if (event === 'playing') {
+            automaticPlayback.succeeded(entry);
+            if (availability.played(entry.originalItem, entry.requestedEpisode, entry.index)) availabilityChanged();
+          }
           const reason = String(detail?.reason || '');
           const evidence = { event, ...detail, category: /網路|斷線/.test(reason) ? 'offline' : /緩衝|rebuild-buffer/.test(reason) ? 'buffer' : /格式|影音/.test(reason) ? 'media' : 'source' };
           delete evidence.reason;
@@ -1382,7 +1390,8 @@
           playerMeta.textContent = displayText([info.meta, entry.sourceName, info.attempt > 1 ? `已自動切換第 ${info.attempt} 個訊號` : '自動優選訊號'].filter(Boolean).join(' / '));
           playback.open({ ...info, ...entry, title: info.title, key: info.key, canFallback: automaticPlayback.snapshot()?.remaining > 0 }, info.position || 0);
         },
-        exhausted: detail => {
+        exhausted: (detail, context) => {
+          void temporarilyHide(context);
           document.querySelector('#playerStatus').textContent = navigator.onLine === false
             ? '網路已中斷，連線恢復後可按重新連線。'
             : `已檢查 ${detail.attempts} 個播放訊號，目前無可用來源。沒有播放其他影片。`;
@@ -4704,10 +4713,79 @@
         return rows;
       }
 
+      function availabilityPeers(item) {
+        return item.signalSources?.length ? item.signalSources.map(s => s.itemId === item.id ? item : state.itemById.get(s.itemId)) : [item];
+      }
+
+      function adjacentEpisode(item, index, step) {
+        if (!item?.episodes?.length) return -1;
+        const peers = availability.active() ? availabilityPeers(item) : null;
+        for (let i = index + step; item.episodes[i]; i += step) {
+          if (!peers || !availability.hiddenEpisode(item, item.episodes[i], i, peers)) return i;
+        }
+        return -1;
+      }
+
+      function scheduleExpiry() {
+        clearTimeout(expiryTimer);
+        const expiry = availability.nextExpiry();
+        if (Number.isFinite(expiry)) expiryTimer = setTimeout(() => {
+          availability.prune(); availabilityChanged();
+        }, Math.max(10, expiry - Date.now() + 1));
+      }
+
+      function refreshAvailability() {
+        if (!availabilityDirty || playerSheet.classList.contains('is-open')) return;
+        availabilityDirty = false;
+        if (state.renderLayoutKey || (state.tab === 'rank' && screen.querySelector('.rank-list'))) render();
+        if (detailSheet.classList.contains('is-open') && state.activeItem?.episodes?.length)
+          renderDetailBody(state.activeItem, episodePage);
+      }
+
+      function availabilityChanged() {
+        revealUnavailable = revealEpisodes = false;
+        availabilityDirty = true;
+        clearViewCache(); scheduleExpiry(); refreshAvailability();
+      }
+
+      async function temporarilyHide({ options, urls, complete, signal }) {
+        if (!complete || !options.originalItem || !options.requestedEpisode || !urls.length || navigator.onLine === false) return;
+        const at = Date.now(), controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 3500);
+        try {
+          // A captive portal can return HTTP 200. Require a real deployment response.
+          const response = await fetch(ONLINE_DATA_BASE + 'deployment-state.json?online=' + at,
+            { cache: 'no-store', signal: controller.signal });
+          if (!response.ok || !/^[a-f0-9]{40}$/.test((await response.json())?.codeCommit || '')) return;
+          if (!availability.failed({ item: options.originalItem, episode: options.requestedEpisode,
+            index: options.index, urls, online: navigator.onLine !== false, exhausted: complete, at })) return;
+          availabilityChanged();
+          if (!signal.aborted && automaticPlayback.snapshot()?.waiting)
+            playerStatus.textContent = '所有已找到的片源都無法播放，已暫時隱藏 6 小時。可按重新連線，恢復播放後會立即顯示。';
+        } catch { /* No independent connectivity evidence: leave the listing alone. */ }
+        finally { clearTimeout(timer); }
+      }
+
+      function unavailableControl(rows) {
+        if (!rows.hiddenCount) return '';
+        return '<button type="button" class="signal-chip" data-show-unavailable>' +
+          (revealUnavailable ? '收起暫時隱藏的影片' : '顯示暫時隱藏的 ' + rows.hiddenCount + ' 部') + '</button>';
+      }
+
+      screen.addEventListener('click', event => {
+        if (!event.target.closest('[data-show-unavailable]')) return;
+        revealUnavailable = !revealUnavailable;
+        clearViewCache(); render();
+      });
+
       function visibleItems() {
         const cacheKey = viewCacheKey('visible');
         if (state.viewCache.has(cacheKey)) return state.viewCache.get(cacheKey);
-        const rows = uniqueItems(sortedItems(sourceItems()));
+        const grouped = uniqueItems(sortedItems(sourceItems()));
+        const visible = availability.active() ? grouped.filter(item => item.kind !== 'movie' ||
+          !availability.hiddenWork(item, availabilityPeers(item))) : grouped;
+        const rows = revealUnavailable ? grouped : visible;
+        Object.defineProperty(rows, 'hiddenCount', { value: grouped.length - visible.length });
         state.viewCache.set(cacheKey, rows);
         return rows;
       }
@@ -5415,6 +5493,7 @@
         document.querySelector('#vodSectionHead').innerHTML = `
           <div><h1>${displayHtml(title)}</h1><span>${countLabel}</span></div>
           ${searchProgressMarkup()}
+          ${unavailableControl(allRows)}
         `;
         document.querySelector('#vodGrid').innerHTML =
           rows.map(renderPoster).join('') ||
@@ -5628,6 +5707,7 @@
           <section class="section-head search-section-head">
             <div><h1>排行</h1><span>${rows.length} / ${allRows.length} 部內容，觀看人數與評分排序</span></div>
             ${searchProgressMarkup()}
+            ${unavailableControl(allRows)}
           </section>
           <section class="rank-list">
             ${rows.map(renderRankRow).join('') || emptyState(emptyMessage)}
@@ -5836,6 +5916,7 @@
       }
 
       async function openDetail(id) {
+        revealEpisodes = false; episodePage = 0;
         const item = state.itemById.get(id);
         if (!item) return;
         state.activeItem = item;
@@ -5855,21 +5936,21 @@
         }
       }
 
-      function episodePageCount(item) {
-        return Math.max(1, Math.ceil((item.episodes?.length || 0) / EPISODES_PER_PAGE));
+      function episodePageCount(item, total = item.episodes?.length || 0) {
+        return Math.max(1, Math.ceil(total / EPISODES_PER_PAGE));
       }
 
-      function renderEpisodePager(item, page) {
-        const total = item.episodes?.length || 0;
-        const pages = episodePageCount(item);
+      function renderEpisodePager(item, page, listed) {
+        const total = listed.length;
+        const pages = episodePageCount(item, total);
         if (pages <= 1) return '';
         return `
           <div class="episode-toolbar">
             <small>${displayHtml(`共 ${total} 集，每頁 20 集`)}</small>
             <div class="episode-pages" aria-label="集數分頁">
               ${Array.from({ length: pages }, (_, index) => {
-                const start = index * EPISODES_PER_PAGE + 1;
-                const end = Math.min(total, (index + 1) * EPISODES_PER_PAGE);
+                const start = listed[index * EPISODES_PER_PAGE].index + 1;
+                const end = listed[Math.min(total, (index + 1) * EPISODES_PER_PAGE) - 1].index + 1;
                 return `<button class="${index === page ? 'is-active' : ''}" type="button" data-episode-page="${index}">${displayHtml(`${start}-${end} 集`)}</button>`;
               }).join('')}
             </div>
@@ -5956,10 +6037,17 @@
         const previousX = scrollState.x ?? detailBody.querySelector('.signal-strip')?.scrollLeft ?? 0;
         const previousPagerX = scrollState.pagerX ?? detailBody.querySelector('.episode-pages')?.scrollLeft ?? 0;
         const total = item.episodes?.length || 0;
-        const pages = episodePageCount(item);
+        const indexed = (item.episodes || []).map((episode, index) => ({ episode, index }));
+        const peers = availabilityPeers(item);
+        const available = availability.active() ? indexed.filter(({ episode, index }) =>
+          !availability.hiddenEpisode(item, episode, index, peers)) : indexed;
+        const hiddenCount = total - available.length;
+        const listed = revealEpisodes || (revealUnavailable && item.kind === 'movie' && total === 1) ? indexed : available;
+        const pages = episodePageCount(item, listed.length);
         const safePage = Math.min(Math.max(Number(page) || 0, 0), pages - 1);
         const start = safePage * EPISODES_PER_PAGE;
-        const rows = (item.episodes || []).slice(start, start + EPISODES_PER_PAGE);
+        episodePage = safePage;
+        const rows = listed.slice(start, start + EPISODES_PER_PAGE);
         const latest = item.kind === 'variety' ? latestBroadcast(item.episodes || []) : null;
         detailBody.innerHTML = `
           <div class="detail-grid">
@@ -5972,14 +6060,16 @@
           </div>
           ${item.rights ? `<p class="item-meta">${displayHtml(item.rights.attribution)} · ${displayHtml(item.rights.changes)} <a href="${escapeHtml(publicHttpsUrl(item.rights.originalPage))}" target="_blank" rel="noopener noreferrer">官方原片</a> · <a href="${escapeHtml(publicHttpsUrl(item.rights.licenseUrl))}" target="_blank" rel="noopener noreferrer">${displayHtml(item.rights.licenseLabel)}</a></p>` : ''}
           ${renderSignalSourceControls(item)}
-          <section class="section-head"><h2>播放</h2><span>${total} 集</span></section>
-          ${latest ? `<button type="button" class="signal-chip" data-latest-episode="${latest.index}">播放最新一期 · ${displayHtml(latest.name)}</button>` : ''}
-          ${renderEpisodePager(item, safePage)}
+          <section class="section-head"><h2>播放</h2><span>${listed.length} 集</span></section>
+          ${hiddenCount && !(revealUnavailable && item.kind === 'movie' && total === 1)
+            ? `<button type="button" class="signal-chip" data-show-episodes>${revealEpisodes ? '收起失效集數' : '顯示暫時隱藏的 ' + hiddenCount + ' 集'}</button>` : ''}
+          ${latest && listed.some(row => row.index === latest.index) ? `<button type="button" class="signal-chip" data-latest-episode="${latest.index}">播放最新一期 · ${displayHtml(latest.name)}</button>` : ''}
+          ${renderEpisodePager(item, safePage, listed)}
           <div class="episode-grid">
             ${
               rows.length
                 ? rows
-                    .map((episode, index) => `<button type="button" data-episode="${start + index}">${displayHtml(episode.name || `第 ${start + index + 1} 集`)}</button>`)
+                    .map(({ episode, index }) => `<button type="button" data-episode="${index}">${displayHtml(episode.name || `第 ${index + 1} 集`)}</button>`)
                     .join('')
                 : `<span>${displayHtml(item.playbackError || '目前沒有有效播放訊號；可嘗試上方其他訊號源。')}</span>`
             }
@@ -5990,6 +6080,10 @@
         if (signalStrip) signalStrip.scrollLeft = previousX;
         const episodePages = detailBody.querySelector('.episode-pages');
         if (episodePages) episodePages.scrollLeft = previousPagerX;
+        detailBody.querySelector('[data-show-episodes]')?.addEventListener('click', () => {
+          revealEpisodes = !revealEpisodes;
+          renderDetailBody(item, safePage);
+        });
         bindDetailEpisodeControls(item);
       }
 
@@ -6051,7 +6145,7 @@
           sampleUrl: peer === item ? episode.url : peer.episodes?.[0]?.url,
         }));
         openPlayer(item.title, episode.name, episode.url, '', { key: `${item.id}:${index}`, episodes: item.episodes, index, variants, candidates,
-          originalItem: item, requestedEpisode: episode });
+          adjacent: (i, step) => adjacentEpisode(item, i, step), originalItem: item, requestedEpisode: episode });
       }
 
       function openPlayer(title, meta, url, embedUrl = '', options = {}) {
@@ -6113,6 +6207,7 @@
         playback.close();
         state.playerUrl = '';
         closeSheet(playerSheet);
+        refreshAvailability();
       }
 
       function openSourceSheet() {
@@ -6320,10 +6415,36 @@
         closePlayer, clearViewCache, resetVisibleLimit, render, openDetail, openEpisode, openPlayer,
         closeOverlays: () => document.querySelectorAll('.sheet.is-open').forEach(closeSheet),
         search: scheduleSearchRender, searchLoad: triggerSearchIndexLoad, visibleItems,
-        rank: rows => signalPriority.rank(rows), session: () => automaticPlayback.snapshot(), currentEpisode: () => activeEpisodeIndex, currentLive: () => activeLiveId });
+        rank: rows => signalPriority.rank(rows), session: () => automaticPlayback.snapshot(), adjacent: adjacentEpisode, currentEpisode: () => activeEpisodeIndex, currentLive: () => activeLiveId });
       if (CAR_APP) document.querySelector('.player-file').firstChild.textContent = '載入／貼上字幕 ';
-      getJson('https://raw.githubusercontent.com/SYLONG7708/TV/main/docs/iphone/signal-health.json', null, { timeoutMs: 4000 }).then(report => { signalPriority.setCloud(report); clearViewCache(); });
+      let nextHealthCheck = 0, checkingHealth = false, healthTimer;
+      async function refreshHealth() {
+        if (checkingHealth || navigator.onLine === false || Date.now() < nextHealthCheck) return;
+        checkingHealth = true;
+        nextHealthCheck = Date.now() + 15 * 60000;
+        try {
+          for (const url of ['https://raw.githubusercontent.com/SYLONG7708/TV/main/docs/iphone/signal-health.json',
+              'https://sylong7708.github.io/TV/docs/iphone/signal-health.json']) {
+            const report = await getJson(url, null, { timeoutMs: 4000 });
+            const age = Date.now() - Date.parse(report?.checkedAt);
+            if (report?.schemaVersion !== 1 || !Number.isFinite(age) || age < -300000 || age >= 36 * 3600000) continue;
+            nextHealthCheck = Date.now() + SIX_HOURS;
+            if (availability.cloud(report)) { signalPriority.setCloud(report); availabilityChanged(); }
+            break;
+          }
+        } finally {
+          checkingHealth = false;
+          clearTimeout(healthTimer);
+          healthTimer = setTimeout(() => {
+            if (!document.hidden) void refreshHealth();
+          }, Math.max(1000, nextHealthCheck - Date.now() + 10));
+        }
+      }
+      void refreshHealth();
+      document.addEventListener('visibilitychange', () => { if (!document.hidden) void refreshHealth(); });
+      window.addEventListener('online', () => { void refreshHealth(); });
 
+      scheduleExpiry();
       if (DATA_REVISION === 'gh-pages') {
         const rememberedRevision = appStorage.getItem('oktv:last-cloud-revision');
         if (/^[a-f0-9]{40}$/.test(rememberedRevision || '')) runtimeDataRevision = rememberedRevision;

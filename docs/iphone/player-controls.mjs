@@ -134,8 +134,13 @@ export function createPlayerController({ video, frame, panel, controls, status, 
     $('playerTime').textContent = display; seek.setAttribute('aria-valuetext', display);
     $('playerBack').disabled = $('playerForward').disabled = seek.disabled;
     $('playerLive').hidden = finite || !hls?.liveSyncPosition;
-    $('playerPrevious').disabled = !entry.episodes?.length || entry.index < 1;
-    $('playerNext').disabled = !entry.episodes?.length || entry.index >= entry.episodes.length - 1;
+    $('playerPrevious').disabled = adjacent(-1) < 0;
+    $('playerNext').disabled = adjacent(1) < 0;
+  }
+  function adjacent(step) {
+    if (!entry?.episodes?.length) return -1;
+    const index = entry.adjacent ? entry.adjacent(entry.index, step) : entry.index + step;
+    return entry.episodes[index] ? index : -1;
   }
   function seek(time) {
     if (!isDirect()) return false;
@@ -393,8 +398,8 @@ export function createPlayerController({ video, frame, panel, controls, status, 
   $('playerSeek').addEventListener('input', event => { dragging = true; $('playerTime').textContent = formatTime(Number(event.target.value)); });
   $('playerSeek').addEventListener('change', event => { seek(Number(event.target.value)); dragging = false; syncTransport(); });
   $('playerRetry').addEventListener('click', retry);
-  $('playerPrevious').addEventListener('click', () => { if (entry?.index > 0) onEpisode(entry.index - 1); });
-  $('playerNext').addEventListener('click', () => { if (entry?.index < (entry.episodes?.length || 0) - 1) onEpisode(entry.index + 1); });
+  $('playerPrevious').addEventListener('click', () => { const index = adjacent(-1); if (index >= 0) onEpisode(index); });
+  $('playerNext').addEventListener('click', () => { const index = adjacent(1); if (index >= 0) onEpisode(index); });
   $('playerQuality').addEventListener('change', event => {
     if (hls) {
       // Change at a fragment boundary instead of flushing the playing frame.

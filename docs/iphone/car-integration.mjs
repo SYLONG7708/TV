@@ -81,7 +81,8 @@ export function installCarIntegration(api) {
             if (!row) return report(action, false, 'end_of_channels');
             playLive(row);
           } else {
-            const next = (api.currentEpisode?.() ?? voiceEpisode) + delta;
+            const current = api.currentEpisode?.() ?? voiceEpisode;
+            const next = api.adjacent ? api.adjacent(state.activeItem, current, delta) : current + delta;
             if (!state.activeItem?.episodes?.[next]) return report(action, false, 'end_of_episodes');
             await playVod(state.activeItem, next);
           }

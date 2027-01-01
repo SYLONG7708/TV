@@ -115,6 +115,7 @@ export function createSignalPriority({ storage, now = Date.now } = {}) {
     // A successful sample from a provider is only a modest prior, not proof
     // that another movie on that provider works.
     if (source.tested > 0) value += 12 * (Number(source.verified || 0) / source.tested) - 6;
+    if (source.api === 'failed' && !remote.verified && !local.lastSuccess) value -= source.apiFailures >= 2 ? 22 : 7;
     return value;
   }
   function rank(candidates) {
